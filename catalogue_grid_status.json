@@ -10,24 +10,24 @@
     "tricot": 13,
     "broderie": 9,
     "papier": 13,
-    "bois": 19,
+    "bois": 21,
     "dessin": 10,
-    "peinture": 12,
+    "peinture": 13,
     "origami": 9,
     "scrapbooking": 9,
     "bijoux": 10,
     "modelage": 11,
-    "macrame": 10,
+    "macrame": 11,
     "resine": 9,
     "jardinage": 12,
     "cuisine_creative": 10,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 20,
+    "decoration": 22,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 18,
+    "astronomie": 20,
     "echecs": 9
   },
   "cells": [
@@ -547,7 +547,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "bois-intermediaire-moyen-porte-cles",
-        "robot-bois-db1b590e0979c9"
+        "robot-bois-db1b590e0979c9",
+        "robot-bois-d3ad00d003a224"
       ],
       "status": "complete"
     },
@@ -579,7 +580,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "bois-confirme-moyen-mini-etagere"
+        "bois-confirme-moyen-mini-etagere",
+        "robot-bois-3af3a809793291"
       ],
       "status": "complete"
     },
@@ -725,7 +727,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "peinture-intermediaire-court-galet",
-        "robot-peinture-b453a23c50624c"
+        "robot-peinture-b453a23c50624c",
+        "robot-peinture-215acb5732b25b"
       ],
       "status": "complete"
     },
@@ -1179,7 +1182,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "macrame-intermediaire-court-plume"
+        "macrame-intermediaire-court-plume",
+        "robot-macrame-3e633dc9524a60"
       ],
       "status": "complete"
     },
@@ -1730,7 +1734,8 @@
       "creation_ids": [
         "deco-intermediaire-court-rosace",
         "robot-decoration-3606add6bc247e",
-        "robot-decoration-aa0349e76f77a3"
+        "robot-decoration-aa0349e76f77a3",
+        "robot-decoration-6ea176e2864182"
       ],
       "status": "complete"
     },
@@ -1754,7 +1759,8 @@
         "deco-intermediaire-long-boite-ombre",
         "robot-decoration-01de1c093c0856",
         "robot-decoration-e292b92dbd0507",
-        "robot-decoration-8606da2d14bbd9"
+        "robot-decoration-8606da2d14bbd9",
+        "robot-decoration-aeab7f5d703096"
       ],
       "status": "complete"
     },
@@ -2145,7 +2151,9 @@
       "creation_ids": [
         "astro-confirme-moyen-projecteur-constellation",
         "robot-astronomie-b6a20f50bca715",
-        "robot-astronomie-97833451097f3f"
+        "robot-astronomie-97833451097f3f",
+        "robot-astronomie-fb22273fa63549",
+        "robot-astronomie-8d2801861ced57"
       ],
       "status": "complete"
     },
