@@ -15508,6 +15508,343 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-11d841bc4c27f2",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Galet décoratif à motifs géométriques — variation : flower",
+      "tags": [
+        "peinture",
+        "galet",
+        "motif",
+        "inspiration en ligne",
+        "flower"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min + séchage",
+      "age": "Dès 10 ans",
+      "materials": [
+        "Galet propre et sec : 1, environ 80 × 55 mm",
+        "Peinture acrylique : 3 couleurs, 2 ml chacune",
+        "Pinceaux fins : 2",
+        "Vernis acrylique à l'eau : 2 ml"
+      ],
+      "steps": [
+        "Laver le galet à l'eau et le laisser sécher complètement.",
+        "Tracer légèrement un rectangle central de 40 × 25 mm et deux triangles latéraux.",
+        "Peindre les formes en couches fines, en laissant sécher entre couleurs.",
+        "Ajouter de petits points réguliers avec l'extrémité du pinceau.",
+        "Laisser sécher à cœur selon l'étiquette de la peinture.",
+        "Appliquer une couche de vernis compatible et laisser sécher.",
+        "Variation décorative facultative : reprendre le thème « flower » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une peinture adaptée au support et vernir seulement après séchage complet. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Galet 80 × 55 mm; motif inscrit dans un rectangle 40 × 25 mm centré.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 80,
+          "height_mm": 55,
+          "label": "Galet, enveloppe 80 × 55 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 20,
+          "y_mm": 15,
+          "width_mm": 40,
+          "height_mm": 25,
+          "label": "Zone de motif 40 × 25 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "DIY Diamond Painting Tote Bag Kit - 5D Rhinestone Art, Potted Flowers Pattern, Reusable Shopping Bag - umlconnector.com",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkE1MFlWcTBVS0FqTVRUMVRTMjFNMlk2cHZ6dWJKd0RFdmhCM3NHdWxFbzNXSUVHamUyY0pjSFdOcmFIcUlvVTY5MGlMZEZjUzJ0cGU0NEs3dVBfTXcwcnNNY2dNQkNTLTZILU5Ha0VaOFo2WUlRaWdCV0VSd09KWDg5dUFJVGlDZFBhWHVrYlJ2ZXRDNlhOb1VsU2FGd0k?oc=5",
+        "publisher": "umlconnector.com",
+        "published_at": "2026-11-29T09:01:00+00:00",
+        "discovered_at": "2026-11-29T14:19:50.414965+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-8b119217d68388",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Fleur en spirales de papier roulé — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch",
+      "tags": [
+        "papier",
+        "quilling",
+        "spirale",
+        "fleur",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch"
+      ],
+      "minutes": 25,
+      "level": "Confirmé",
+      "time": "25 min",
+      "age": "Dès 12 ans",
+      "materials": [
+        "Bandes quilling : 6 de 3 × 300 mm",
+        "Carton support : 100 × 100 mm",
+        "Colle blanche : 2 ml",
+        "Outil à quilling : 1"
+      ],
+      "steps": [
+        "Enrouler chaque bande de 300 mm sur l'outil sans serrer.",
+        "Relâcher chaque spirale dans un gabarit de 12 mm et coller son extrémité.",
+        "Pincer quatre spirales d'un côté pour former des gouttes; pincer les deux autres aux deux extrémités.",
+        "Tracer un cercle guide de 60 mm au centre du support.",
+        "Disposer les six éléments en fleur dans le cercle et coller avec une petite goutte.",
+        "Laisser sécher à plat quinze minutes.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser le même gabarit pour les six spirales afin d'obtenir une fleur symétrique. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Support 100 × 100 mm; guide de composition Ø 60 mm; 6 bandes de 3 × 300 mm; spirales Ø 12 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 100,
+          "label": "Support carré"
+        },
+        {
+          "type": "circle",
+          "x_mm": 20,
+          "y_mm": 20,
+          "diameter_mm": 60,
+          "label": "Guide de composition Ø 60 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2lGV19QX3FkeW1aOUZHUmExRFhuM2o2eFVwN2RiS1lmQ0x4R0s0UTFEWnQ3UEhDWEhZdGNnTy1FNXRtQ3ZNcGtsSl9YZXUzei1uVzhjS1ZVbXpKbDl5SVMtVnA5WHRueS1EZkVMWGlyNDM4b0tJNmN6c3FrbGF6MmZyb3RaTnB0NG1vdFNwMGtIcFZ1UF9NTnhMck4wYjA2Yk9VUlhiM2E1bG8?oc=5",
+        "publisher": "Choose Chicago",
+        "published_at": "2026-11-29T07:18:40+00:00",
+        "discovered_at": "2026-11-29T14:19:50.415150+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-481a58f4e4f089",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Triptyque abstrait harmonisé — variation : 葵区秋山町 伊呂波町 堤町 ３町がアートで共演 ３０人 絵画や手芸出品－静岡 - 静岡新聞DIGITAL",
+      "tags": [
+        "peinture",
+        "triptyque",
+        "composition",
+        "inspiration en ligne",
+        "葵区秋山町 伊呂波町 堤町 ３町がアートで共演 ３０人 絵画や手芸出品－静岡 - 静岡新聞digital"
+      ],
+      "minutes": 150,
+      "level": "Confirmé",
+      "time": "2 h 30 + séchage",
+      "age": "Dès 16 ans",
+      "materials": [
+        "Toiles : 3, chacune 150 × 200 mm",
+        "Acrylique : 5 couleurs, 10 ml chacune",
+        "Pinceaux et couteau à peindre : 4 outils",
+        "Ruban de masquage : 1 m"
+      ],
+      "steps": [
+        "Placer les trois toiles avec un écart de 15 mm et tracer une ligne d'horizon commune à 100 mm du bas.",
+        "Choisir une palette de trois couleurs principales et deux neutres.",
+        "Peindre un fond commun sur les trois panneaux en gardant la continuité des formes.",
+        "Ajouter des formes abstraites principales, en faisant traverser une forme sur les jonctions.",
+        "Créer des accents de texture avec un couteau à peindre, sans recouvrir tout le fond.",
+        "Retirer le ruban avant séchage complet si la peinture en permet le retrait, puis sécher à plat.",
+        "Variation décorative facultative : reprendre le thème « 葵区秋山町 伊呂波町 堤町 ３町がアートで共演 ３０人 絵画や手芸出品－静岡 - 静岡新聞DIGITAL » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Photographier la composition à distance et vérifier l'équilibre général avant les derniers accents. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Triptyque de 3 panneaux 150 × 200 mm, séparés de 15 mm; alignement horizontal commun.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 200,
+          "label": "Panneau 1 150 × 200 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 165,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 200,
+          "label": "Panneau 2"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 330,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 200,
+          "label": "Panneau 3"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "葵区秋山町 伊呂波町 堤町 ３町がアートで共演 ３０人 絵画や手芸出品－静岡 - 静岡新聞DIGITAL",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BZmFrZFNob2VkVVBtRkx3V2xvaVhrRTE2NkhhdUFRQ2dvc2NmY3NTcmFFT1ZBMmdVYk10dEg3eDNTNEU0YmpHUW1Ob01XUQ?oc=5",
+        "publisher": "静岡新聞DIGITAL",
+        "published_at": "2026-11-28T21:00:00+00:00",
+        "discovered_at": "2026-11-29T14:19:50.416567+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-dcfc662cfcd0c8",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Étoile décorative suspendue en papier — variation : Así es la decoración de Navidad que Tania Llasera ha puesto este año en",
+      "tags": [
+        "décoration",
+        "papier",
+        "étoile",
+        "suspension",
+        "inspiration en ligne",
+        "así es la decoración de navidad que tania llasera ha puesto este año en"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans",
+      "materials": [
+        "Papier cartonné : 1 carré de 150 × 150 mm",
+        "Fil coton : 200 mm",
+        "Colle : 2 ml",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une étoile à cinq branches de 120 mm de diamètre dans le carré.",
+        "Découper l'étoile en suivant le contour.",
+        "Marquer un pli léger entre chaque pointe et creux pour donner du volume.",
+        "Percer un trou de 3 mm dans une pointe à 8 mm du bord.",
+        "Passer le fil et nouer une boucle de suspension.",
+        "Ouvrir les plis avec douceur pour que l'étoile garde son volume.",
+        "Variation décorative facultative : reprendre le thème « Así es la decoración de Navidad que Tania Llasera ha puesto este año en » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un papier assez épais pour que les branches ne retombent pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carré papier 150 × 150 mm; étoile à cinq branches Ø 120 mm; trou Ø 3 mm à 8 mm d'une pointe.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Feuille support"
+        },
+        {
+          "type": "circle",
+          "x_mm": 15,
+          "y_mm": 15,
+          "diameter_mm": 120,
+          "label": "Diamètre maximal de l'étoile"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Así es la decoración de Navidad que Tania Llasera ha puesto este año en su salón: mucho color, brillo y manualidades en familia - Decoesfera",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQazZjeFVWbUprZUZIcHRRYllEVGxVUVBWTHpqbFZtdENkeml4WUNHMTUzYk5tQzFhcFIyUWNxYzB1dkdIVk9xUTk0bnlxT1B5UlEzNVBoMDJQYy1jQjktR20zZlZQUTN5ZEtVbGlDQ0tMNDgyUEsxeGgwRDJXbkhzMlhncHFTeXgzOWN1LXBfVzhSeFVPNERWTVBjM2VnRjFJeXc5Y2FRbWlxemFNSzNHeDZ5bzlYWHBNbHpCSnVaTEg5X3FMeTZmY3gxRUg0NjFSS3VVdlU3VUJ0ZVNGMnhBb2tIVdIB6AFBVV95cUxPVEF0M2tOMWdGdXlpTWIxekZ2dnFVODA3TXdyX1RLSzlJM2lqY2JMZjFhVEt0RWcyaWhFMDdLTVpyRHNUWHFkdWpuYjFhQUVNTHU1dTVaaHpFVnpGV1pPelVacjVHVjZNMmM4R0JoWHlwSC01ZXU5eWdieGhxMXpwMFJfZk95UkZFSzA3QU8yNVdPZnRSRkZ2bWFlclBycXJfZWtOZy1oS1RkWDl6SFVkdHJnR1VtcTBHZXBzdWV6LW5RTko1THZ5aHVQN2o0ZXA0dk4xd21XamZNRnJGTGdBYnJPemJHa3d2?oc=5",
+        "publisher": "Decoesfera",
+        "published_at": "2026-11-28T10:00:26+00:00",
+        "discovered_at": "2026-11-29T14:19:50.417772+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-013ded28f9c4e6",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Rosace de papier pour paquet cadeau — variation : El mercadillo navideño perfecto para este fin de semana en Zaragoza: art — variation : maison",
+      "tags": [
+        "décoration",
+        "papier",
+        "rosace",
+        "cadeau",
+        "inspiration en ligne",
+        "el mercadillo navideño perfecto para este fin de semana en zaragoza: art",
+        "maison"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 9 ans",
+      "materials": [
+        "Papier décoratif : 2 bandes de 200 × 40 mm",
+        "Colle : 2 ml",
+        "Fil : 150 mm",
+        "Ciseaux : 1 paire",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Plier chaque bande en accordéon avec des plis de 10 mm.",
+        "Coller les deux bandes bout à bout pour former une bande longue.",
+        "Coller les deux extrémités ensemble afin de former un anneau accordéon.",
+        "Aplatir l'anneau en rosace en poussant son centre vers la table.",
+        "Nouer le fil autour du centre ou coller un petit disque de papier de 20 mm sur chaque face.",
+        "Laisser sécher avant de fixer la rosace au paquet.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo navideño perfecto para este fin de semana en Zaragoza: art » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « maison » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Maintenir le centre aplati pendant le séchage pour éviter que la rosace se rouvre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "2 bandes 200 × 40 mm; plis tous les 10 mm; disque central Ø 20 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 200,
+          "height_mm": 40,
+          "label": "Bande plissée — couper 2"
+        },
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 50,
+          "diameter_mm": 20,
+          "label": "Disque de maintien — 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Programme Salon de la Décoration et de l’Artisanat d’Art - Ville de Rueil-Malmaison",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEFsSjJmOXg2Ti1aVmM3T3hjd3liR3VhNmp6LTdNS1ZENTFTRm5TdS03RHkzakFCWFg5QXF6RXBqRVM1TzRzX3N4Z3FrNEdONEx2M2U5VERmYjBMZTB2QXIwLWI2UE5XdEtEeGJOeFZjc3FCV1hlU3lDNmxTam1PT0N5VHVENmh1ZkpJRHIteGpGdl9LSWdaSG1sbGY?oc=5",
+        "publisher": "Ville de Rueil-Malmaison",
+        "published_at": "2026-09-25T07:00:00+00:00",
+        "discovered_at": "2026-11-29T14:19:50.424547+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

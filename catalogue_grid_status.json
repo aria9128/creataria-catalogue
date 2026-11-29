@@ -9,10 +9,10 @@
     "crochet": 10,
     "tricot": 13,
     "broderie": 9,
-    "papier": 13,
+    "papier": 14,
     "bois": 21,
     "dessin": 10,
-    "peinture": 13,
+    "peinture": 15,
     "origami": 9,
     "scrapbooking": 9,
     "bijoux": 10,
@@ -23,7 +23,7 @@
     "cuisine_creative": 10,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 22,
+    "decoration": 24,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
@@ -471,7 +471,8 @@
       "creation_ids": [
         "papier-confirme-court-quilling",
         "robot-papier-0cf2921da41ac8",
-        "robot-papier-03989573599576"
+        "robot-papier-03989573599576",
+        "robot-papier-8b119217d68388"
       ],
       "status": "complete"
     },
@@ -728,7 +729,8 @@
       "creation_ids": [
         "peinture-intermediaire-court-galet",
         "robot-peinture-b453a23c50624c",
-        "robot-peinture-215acb5732b25b"
+        "robot-peinture-215acb5732b25b",
+        "robot-peinture-11d841bc4c27f2"
       ],
       "status": "complete"
     },
@@ -779,7 +781,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "peinture-confirme-long-fresque"
+        "peinture-confirme-long-fresque",
+        "robot-peinture-481a58f4e4f089"
       ],
       "status": "complete"
     },
@@ -1702,7 +1705,8 @@
         "deco-debutant-court-etoile",
         "robot-decoration-b80f8e193b2456",
         "robot-decoration-e5aa0dc7ef7bc2",
-        "robot-decoration-7171c308765b51"
+        "robot-decoration-7171c308765b51",
+        "robot-decoration-dcfc662cfcd0c8"
       ],
       "status": "complete"
     },
@@ -1735,7 +1739,8 @@
         "deco-intermediaire-court-rosace",
         "robot-decoration-3606add6bc247e",
         "robot-decoration-aa0349e76f77a3",
-        "robot-decoration-6ea176e2864182"
+        "robot-decoration-6ea176e2864182",
+        "robot-decoration-013ded28f9c4e6"
       ],
       "status": "complete"
     },
