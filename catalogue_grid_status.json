@@ -8,9 +8,9 @@
     "couture": 15,
     "crochet": 10,
     "tricot": 13,
-    "broderie": 9,
+    "broderie": 10,
     "papier": 14,
-    "bois": 21,
+    "bois": 22,
     "dessin": 10,
     "peinture": 15,
     "origami": 9,
@@ -27,7 +27,7 @@
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 20,
+    "astronomie": 22,
     "echecs": 9
   },
   "cells": [
@@ -378,7 +378,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "broderie-confirmé-under_30-7"
+        "broderie-confirmé-under_30-7",
+        "robot-broderie-ca26ea6da84646"
       ],
       "status": "complete"
     },
@@ -506,7 +507,8 @@
         "bois-debutant-court-support-photo",
         "robot-bois-058b27e188c1c2",
         "robot-bois-aa764c7eaef694",
-        "robot-bois-2785a95d76a61b"
+        "robot-bois-2785a95d76a61b",
+        "robot-bois-cfd9e9027df1c9"
       ],
       "status": "complete"
     },
@@ -2144,7 +2146,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "astro-confirme-court-carte-constellation"
+        "astro-confirme-court-carte-constellation",
+        "robot-astronomie-419287aa738b64"
       ],
       "status": "complete"
     },
@@ -2158,7 +2161,8 @@
         "robot-astronomie-b6a20f50bca715",
         "robot-astronomie-97833451097f3f",
         "robot-astronomie-fb22273fa63549",
-        "robot-astronomie-8d2801861ced57"
+        "robot-astronomie-8d2801861ced57",
+        "robot-astronomie-87387dab3ed6c8"
       ],
       "status": "complete"
     },
