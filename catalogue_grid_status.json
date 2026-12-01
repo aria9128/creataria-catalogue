@@ -8,9 +8,9 @@
     "couture": 15,
     "crochet": 10,
     "tricot": 13,
-    "broderie": 10,
+    "broderie": 12,
     "papier": 14,
-    "bois": 22,
+    "bois": 23,
     "dessin": 10,
     "peinture": 15,
     "origami": 9,
@@ -23,11 +23,11 @@
     "cuisine_creative": 10,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 24,
+    "decoration": 26,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 22,
+    "astronomie": 24,
     "echecs": 9
   },
   "cells": [
@@ -328,7 +328,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "broderie-débutant-to_60-2"
+        "broderie-débutant-to_60-2",
+        "robot-broderie-a3a05546ac1682"
       ],
       "status": "complete"
     },
@@ -389,7 +390,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "broderie-confirmé-to_60-8"
+        "broderie-confirmé-to_60-8",
+        "robot-broderie-5f67c2614c1e21"
       ],
       "status": "complete"
     },
@@ -508,7 +510,8 @@
         "robot-bois-058b27e188c1c2",
         "robot-bois-aa764c7eaef694",
         "robot-bois-2785a95d76a61b",
-        "robot-bois-cfd9e9027df1c9"
+        "robot-bois-cfd9e9027df1c9",
+        "robot-bois-9dfd7dc41664e7"
       ],
       "status": "complete"
     },
@@ -1708,7 +1711,8 @@
         "robot-decoration-b80f8e193b2456",
         "robot-decoration-e5aa0dc7ef7bc2",
         "robot-decoration-7171c308765b51",
-        "robot-decoration-dcfc662cfcd0c8"
+        "robot-decoration-dcfc662cfcd0c8",
+        "robot-decoration-0b07002ebde3e6"
       ],
       "status": "complete"
     },
@@ -1742,7 +1746,8 @@
         "robot-decoration-3606add6bc247e",
         "robot-decoration-aa0349e76f77a3",
         "robot-decoration-6ea176e2864182",
-        "robot-decoration-013ded28f9c4e6"
+        "robot-decoration-013ded28f9c4e6",
+        "robot-decoration-9ab104a34b8eec"
       ],
       "status": "complete"
     },
@@ -2104,7 +2109,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "astro-debutant-long-mobile-planetes",
-        "robot-astronomie-decf99d2a68a10"
+        "robot-astronomie-decf99d2a68a10",
+        "robot-astronomie-230a2d65538dc9"
       ],
       "status": "complete"
     },
@@ -2136,7 +2142,8 @@
       "creation_ids": [
         "astro-intermediaire-long-model-lune",
         "robot-astronomie-512f62ee92edba",
-        "robot-astronomie-22715c004ff01f"
+        "robot-astronomie-22715c004ff01f",
+        "robot-astronomie-38a92d7c208b33"
       ],
       "status": "complete"
     },
