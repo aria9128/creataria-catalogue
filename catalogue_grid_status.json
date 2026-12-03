@@ -6,16 +6,16 @@
   "minimum_creations_per_family": 5,
   "family_counts": {
     "couture": 15,
-    "crochet": 10,
+    "crochet": 11,
     "tricot": 13,
     "broderie": 12,
-    "papier": 14,
+    "papier": 15,
     "bois": 23,
     "dessin": 10,
     "peinture": 15,
     "origami": 9,
     "scrapbooking": 9,
-    "bijoux": 10,
+    "bijoux": 11,
     "modelage": 11,
     "macrame": 11,
     "resine": 9,
@@ -23,11 +23,11 @@
     "cuisine_creative": 10,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 26,
+    "decoration": 27,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 24,
+    "astronomie": 26,
     "echecs": 9
   },
   "cells": [
@@ -204,7 +204,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "crochet-confirme-moyen-amigurumi"
+        "crochet-confirme-moyen-amigurumi",
+        "robot-crochet-6ec687551ebee0"
       ],
       "status": "complete"
     },
@@ -421,7 +422,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "papier-debutant-moyen-carte"
+        "papier-debutant-moyen-carte",
+        "robot-papier-b2bb8af1bb160a"
       ],
       "status": "complete"
     },
@@ -1028,7 +1030,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "bijoux-intermediaire-long-broderie-perles"
+        "bijoux-intermediaire-long-broderie-perles",
+        "robot-bijoux-05a07d69ac2df5"
       ],
       "status": "complete"
     },
@@ -1794,7 +1797,8 @@
       "creation_ids": [
         "deco-confirme-moyen-cadre-miroir",
         "robot-decoration-99829b31f01488",
-        "robot-decoration-7c616c04d9ca92"
+        "robot-decoration-7c616c04d9ca92",
+        "robot-decoration-2d51f08adc3b37"
       ],
       "status": "complete"
     },
@@ -2110,7 +2114,9 @@
       "creation_ids": [
         "astro-debutant-long-mobile-planetes",
         "robot-astronomie-decf99d2a68a10",
-        "robot-astronomie-230a2d65538dc9"
+        "robot-astronomie-230a2d65538dc9",
+        "robot-astronomie-87af837639498c",
+        "robot-astronomie-da3ebdf60152f2"
       ],
       "status": "complete"
     },

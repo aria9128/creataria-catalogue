@@ -16569,6 +16569,426 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-crochet-6ec687551ebee0",
+      "family_id": "crochet",
+      "kind": "project",
+      "category": "crochet",
+      "title": "Petit amigurumi boule articulée — variation : FESC encerra oficina de crochê com exposição de artesanato em São Carlos",
+      "tags": [
+        "crochet",
+        "amigurumi",
+        "jouet",
+        "inspiration en ligne",
+        "fesc encerra oficina de crochê com exposição de artesanato em são carlos"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 16 ans; pour un jouet destiné à un jeune enfant, broder les yeux et éviter les petites pièces détachables",
+      "materials": [
+        "Coton mercerisé : 45 m",
+        "Crochet 2,5 mm : 1",
+        "Ouate : 20 g",
+        "Aiguille à laine : 1",
+        "Fil contrastant : 2 m"
+      ],
+      "steps": [
+        "Faire un anneau magique avec 6 mailles serrées.",
+        "Augmenter de 6 mailles à chaque tour jusqu'à 36 mailles, en répartissant uniformément.",
+        "Crocheter 6 tours sans augmentation.",
+        "Diminuer de 6 mailles à chaque tour jusqu'à 18; rembourrer sans trop tendre l'ouvrage.",
+        "Continuer les diminutions jusqu'à 6 mailles, fermer et rentrer le fil.",
+        "Broder deux yeux espacés de 12 mm et une bouche avec le fil contrastant.",
+        "Variation décorative facultative : reprendre le thème « FESC encerra oficina de crochê com exposição de artesanato em São Carlos » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser des marqueurs de début de tour et compter les mailles; une tension serrée évite que le rembourrage apparaisse. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Boule finie diamètre 55 mm; diamètre maximal du corps 60 mm; yeux brodés espacés de 12 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 60,
+          "label": "Corps, diamètre maximal 60 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "FESC encerra oficina de crochê com exposição de artesanato em São Carlos - Região em Destake",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vMk95X3VFT0g0T3FTU040VFJTVmh1YUJSUGdoSC1seWhJbk1saXhLQXg3TDBPM29YdThrR2pBaG9La1hCMHhFR1ZCYUtMVkdkUC00MElFV0ExbzNlLVdFYUwtWTFKcU1YWHBaX0xRdw?oc=5",
+        "publisher": "Região em Destake",
+        "published_at": "2026-12-03T01:09:36+00:00",
+        "discovered_at": "2026-12-03T05:08:15.313528+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-b2bb8af1bb160a",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Carte pliée avec fenêtre ronde — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch",
+      "tags": [
+        "papier",
+        "carte",
+        "pliage",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch"
+      ],
+      "minutes": 40,
+      "level": "Débutant",
+      "time": "40 min",
+      "age": "Dès 8 ans",
+      "materials": [
+        "Carte 200 g/m² : 1 feuille A4",
+        "Papier contrastant : 90 × 130 mm",
+        "Colle en bâton : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Plier la feuille A4 en deux dans la largeur pour obtenir une carte de 148 × 210 mm.",
+        "Tracer un cercle de 60 mm de diamètre sur le devant, centré à 52,5 mm du pli et à 74 mm du haut.",
+        "Découper la fenêtre ronde avec des ciseaux fins.",
+        "Coller le papier contrastant à l'intérieur de la couverture derrière la fenêtre.",
+        "Laisser sécher à plat cinq minutes, puis écrire le message à l'intérieur.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Mettre peu de colle autour de la fenêtre pour éviter les vagues. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carte ouverte 210 × 148 mm, pli à 105 mm; fenêtre Ø 60 mm, centrée dans la couverture.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 210,
+          "height_mm": 148,
+          "label": "Carte ouverte — pli à 105 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 22.5,
+          "y_mm": 44,
+          "diameter_mm": 60,
+          "label": "Fenêtre — reporter sur le panneau droit"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlJPMzNIeFJaZDFGM1NBMGNUY3Jrd1dvR2ZDLXQyY0ZVd0VoY1Qxay1IcHdxYlBsWGNoeHYzZ3ZPVHRHWkJqbms1VzNURUw5dGtKaDZHMVYtMWtoY2xkcmhmX3hFNUFFSS1fa09vNXdNbmpXSmZhaXhGMUZNZWVYeGlaOU1QZjV6V21penZKWTNNZ2QyY0RybHVGbnNLaDNlQXV2dHBvZjUzUHM?oc=5",
+        "publisher": "Choose Chicago",
+        "published_at": "2026-12-02T23:30:18+00:00",
+        "discovered_at": "2026-12-03T05:08:15.314113+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-87af837639498c",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Mobile décoratif du Soleil et des planètes — variation : Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos — variation : El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de — variation : Puntallana dará la bienvenida a la Navidad con una gran fiesta de gastro",
+      "tags": [
+        "astronomie",
+        "mobile",
+        "planètes",
+        "décoration",
+        "inspiration en ligne",
+        "guía por los mercados navideños de lugo: entre artesanía, moda, sorteos",
+        "el pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de",
+        "puntallana dará la bienvenida a la navidad con una gran fiesta de gastro"
+      ],
+      "minutes": 85,
+      "level": "Débutant",
+      "time": "1 h 25",
+      "age": "Dès 9 ans; suspension au plafond par un adulte",
+      "materials": [
+        "Carton léger : 9 disques de 40 à 100 mm",
+        "Fil coton : 5 m",
+        "Baguettes : 2 de 300 mm",
+        "Peinture : 8 couleurs, 5 ml chacune",
+        "Perforatrice : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Découper neuf disques de tailles différentes pour représenter le Soleil et huit planètes; le modèle n'est pas à l'échelle.",
+        "Peindre les disques et écrire au dos le nom de chaque astre.",
+        "Percer un trou de 3 mm près du bord de chaque disque et nouer un fil de longueur différente.",
+        "Lier les deux baguettes en croix par leur centre.",
+        "Accrocher le Soleil et les planètes aux baguettes en répartissant le poids pour équilibrer le mobile.",
+        "Faire poser la suspension par un adulte et vérifier qu'aucun fil ne s'emmêle.",
+        "Variation décorative facultative : reprendre le thème « Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Puntallana dará la bienvenida a la Navidad con una gran fiesta de gastro » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Les tailles et distances sont volontairement décoratives; ce mobile n'est pas une maquette à l'échelle. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "9 disques de Ø 40 à 100 mm; baguettes croisées de 300 mm; fils de 250 à 600 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 100,
+          "label": "Soleil — disque décoratif"
+        },
+        {
+          "type": "circle",
+          "x_mm": 110,
+          "y_mm": 0,
+          "diameter_mm": 60,
+          "label": "Planète — préparer 8 tailles variées"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 120,
+          "width_mm": 300,
+          "height_mm": 5,
+          "label": "Baguette — couper 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Puntallana dará la bienvenida a la Navidad con una gran fiesta de gastronomía, artesanía y música - tvlapalma.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVZ6eTgzYVpqWWdBYmtZR0FYQ2FlQnlIVVduamVzSDJmRWJfd1pldXZVckQwVENOSm9xRlh5UXg3NGFfU0hpeWlkOFpWU3Racm5ZcjhvcWNKNDFDMzI5dVJVQTRPYmwxVEpwYjhfRlhUN1liSWJiZ25tYVNzeUVIblBzX21FMHQ0NHQzZk9HWS1lcnl5VlE?oc=5",
+        "publisher": "tvlapalma.com",
+        "published_at": "2026-12-02T17:26:55+00:00",
+        "discovered_at": "2026-12-03T05:08:15.315880+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bijoux-05a07d69ac2df5",
+      "family_id": "bijoux",
+      "kind": "project",
+      "category": "bijoux",
+      "title": "Pendentif textile brodé de perles — variation : Oliva celebra un mercadillo navideño con artesanía, joyería y regalos or",
+      "tags": [
+        "bijoux",
+        "perles",
+        "broderie",
+        "pendentif",
+        "inspiration en ligne",
+        "oliva celebra un mercadillo navideño con artesanía, joyería y regalos or"
+      ],
+      "minutes": 100,
+      "level": "Intermédiaire",
+      "time": "1 h 40",
+      "age": "Dès 14 ans; aiguille fine sous supervision",
+      "materials": [
+        "Feutre rigide : 2 pièces de 35 × 45 mm",
+        "Perles rocailles : 40",
+        "Fil à broder : 1 m",
+        "Aiguille fine : 1",
+        "Cordon pendentif : 450 mm",
+        "Colle textile : 2 ml"
+      ],
+      "steps": [
+        "Dessiner au crayon un ovale de 25 × 35 mm au centre d'une pièce de feutre.",
+        "Coudre les perles en rangs courts autour de l'ovale, en fixant le fil au dos après chaque rang.",
+        "Remplir l'intérieur avec un motif symétrique en laissant 5 mm libres tout autour.",
+        "Placer les deux feutres envers contre envers et piquer un point feston régulier à 3 mm du bord.",
+        "Laisser une ouverture de 12 mm en haut, passer le cordon plié en boucle, puis terminer le point feston.",
+        "Ajouter une petite goutte de colle textile au nœud du cordon et laisser sécher selon l'étiquette.",
+        "Variation décorative facultative : reprendre le thème « Oliva celebra un mercadillo navideño con artesanía, joyería y regalos or » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Ne pas surcharger le bord en perles; laisser la marge nécessaire au point feston. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Deux pièces de feutre 35 × 45 mm; ovale décoratif 25 × 35 mm centré; marge de bord libre de 5 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 35,
+          "height_mm": 45,
+          "label": "Feutre — couper 2"
+        },
+        {
+          "type": "circle",
+          "x_mm": 5,
+          "y_mm": 5,
+          "diameter_mm": 25,
+          "label": "Repère ovale central — largeur indicative"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Oliva celebra un mercadillo navideño con artesanía, joyería y regalos originales ONC - Onda Naranja Cope",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNoNk05V1VvdXdSWXN1NFlVZW5jU0NQelp1SmJQVEQxSFZBNGFxY2FSbXFUUXpJelYwekV0bk1odEtPcHlKLWE3OWpmY2hhdXhDWDVkdlprVUFXTjQ5OTZNSUJzb3p6NlBfN3pmOWdveDRUclJkNlFYMGFNWUcyUF9ZYThmRzVnbkFfblZzOU4wLWctOFgyamh0aHNQcjZ1MWFrUE9ZYVczMFdJb1FvMWZUb05Ldw?oc=5",
+        "publisher": "Onda Naranja Cope",
+        "published_at": "2026-12-02T09:21:42+00:00",
+        "discovered_at": "2026-12-03T05:08:15.317796+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-da3ebdf60152f2",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Mobile décoratif du Soleil et des planètes — variation : Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos — variation : El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de — variation : Feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer",
+      "tags": [
+        "astronomie",
+        "mobile",
+        "planètes",
+        "décoration",
+        "inspiration en ligne",
+        "guía por los mercados navideños de lugo: entre artesanía, moda, sorteos",
+        "el pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de",
+        "feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer"
+      ],
+      "minutes": 85,
+      "level": "Débutant",
+      "time": "1 h 25",
+      "age": "Dès 9 ans; suspension au plafond par un adulte",
+      "materials": [
+        "Carton léger : 9 disques de 40 à 100 mm",
+        "Fil coton : 5 m",
+        "Baguettes : 2 de 300 mm",
+        "Peinture : 8 couleurs, 5 ml chacune",
+        "Perforatrice : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Découper neuf disques de tailles différentes pour représenter le Soleil et huit planètes; le modèle n'est pas à l'échelle.",
+        "Peindre les disques et écrire au dos le nom de chaque astre.",
+        "Percer un trou de 3 mm près du bord de chaque disque et nouer un fil de longueur différente.",
+        "Lier les deux baguettes en croix par leur centre.",
+        "Accrocher le Soleil et les planètes aux baguettes en répartissant le poids pour équilibrer le mobile.",
+        "Faire poser la suspension par un adulte et vérifier qu'aucun fil ne s'emmêle.",
+        "Variation décorative facultative : reprendre le thème « Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Les tailles et distances sont volontairement décoratives; ce mobile n'est pas une maquette à l'échelle. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "9 disques de Ø 40 à 100 mm; baguettes croisées de 300 mm; fils de 250 à 600 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 100,
+          "label": "Soleil — disque décoratif"
+        },
+        {
+          "type": "circle",
+          "x_mm": 110,
+          "y_mm": 0,
+          "diameter_mm": 60,
+          "label": "Planète — préparer 8 tailles variées"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 120,
+          "width_mm": 300,
+          "height_mm": 5,
+          "label": "Baguette — couper 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mercadillos, gastronomía y música - El Español",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2t1Zm1lRDh5YVRiVDZ4X0ZNSU1kTzU4dEVEeXZrTUxZSVFpZVFvdTI1OVBSWXNnM28zZzEwT0htRnpGV21nemhaSGdHVFktbjBKT0xvM1UteHdtbmRpdTNkQlNMRzRGV2t6TGd3cHBEam8yUEh2TlIzN0NTY01GMU8xVjJfWDEzNjFwdkk4YV9pczZkbmo1XzVmamdCQy1lVk5ISkhJdmJXN1dZTkoxNjJ2WGtQNVBYeHQ4RDJQQlJyNTY5UmV2UTc2MEFXTmx0dGt3NFJBbFdkS3UxTHJr0gHkAUFVX3lxTE9JTW44WDdXTTFsRDBLcDQtTnAtRlRlbmFERmozZEctLVUxdm5qOE8yMWVzUzY0V2dSMjlZOGZ2OUhmOThFUW0zeENXWHZQaF9QZFJ2WWphYV9CdzdEcGJkMHVvMmhfT05tcHRBVVQzRGZ2emluU3lGR3hFNDRvbTB5ZTlmQzNTZ0VlNlQzdTEweWl1VUhUQk5LUHZsR2J6ZVFOeGdZbnVJUm1YZ01fRndwdV9GeDFqeFRVemszNnhhYXRDcjBfbGN0WVM5Z2Iyd3NyVGpDcV9IR3RQYkxZS1J5OFlQVA?oc=5",
+        "publisher": "El Español",
+        "published_at": "2026-12-02T08:49:00+00:00",
+        "discovered_at": "2026-12-03T05:08:15.317992+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-2d51f08adc3b37",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Cadre de miroir décoré de motifs répétitifs — variation : coração — variation : coração",
+      "tags": [
+        "décoration",
+        "miroir",
+        "cadre",
+        "motif",
+        "inspiration en ligne",
+        "coração"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 14 ans; miroir incassable recommandé",
+      "materials": [
+        "Miroir acrylique : 100 × 150 mm",
+        "Carton rigide : 180 × 230 mm",
+        "Papier décoratif : 2 feuilles A5",
+        "Colle adaptée : 5 ml",
+        "Règle : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une ouverture de 100 × 150 mm au centre du carton, avec une marge de cadre de 40 mm.",
+        "Découper l'ouverture en arrondissant légèrement les angles.",
+        "Découper des motifs répétés dans le papier décoratif et les coller sur la face du cadre.",
+        "Fixer le miroir acrylique au dos avec une colle compatible, en laissant le film protecteur jusqu'au séchage.",
+        "Coller au dos une bande de carton de 20 × 150 mm comme pied chevalet, en laissant une charnière souple de 10 mm.",
+        "Retirer le film protecteur et vérifier la stabilité du cadre sur une table.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un miroir acrylique léger et une colle explicitement compatible avec ce matériau. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre extérieur 180 × 230 mm; ouverture intérieure centrée 100 × 150 mm; marge 40 mm; pied 20 × 150 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 230,
+          "label": "Contour extérieur du cadre"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 40,
+          "y_mm": 40,
+          "width_mm": 100,
+          "height_mm": 150,
+          "label": "Ouverture miroir"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 240,
+          "width_mm": 20,
+          "height_mm": 150,
+          "label": "Pied chevalet"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Natal feito à mão: feiras das Escolas Profissionais seguem com opções de presentes e decoração em São José - Prefeitura Municipal De São José",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbW5sR19aOERBUW1ob3g2QnNzbkJBWGlTN05ib0pLbHJRam9rMC0yUk1yeG11OFZqblRKcE5VbmN6Q3FLdVJtemJKcm00TWtQZTNRbkNBREt5dXZzc0diUzJOR2FxZko4LUlCWEhIaE9aSjFpRUtJNlZRSHJKUDMza25BTGF1WkF1UmtZdEo1aWVreXdWNENmWGlXQTZjQnNUUnpWeE5vU1ljN1plXzc4d09GWTl4MzhoVkVCX2VpM05HMm0xVUZvVGZXRkliZGJFbjQ2ZjhR?oc=5",
+        "publisher": "Prefeitura Municipal De São José",
+        "published_at": "2026-12-01T17:42:53+00:00",
+        "discovered_at": "2026-12-03T05:08:15.319255+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
