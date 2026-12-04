@@ -16989,6 +16989,665 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-tricot-a1d0646d4f0949",
+      "family_id": "tricot",
+      "kind": "project",
+      "category": "tricot",
+      "title": "Cordon tricoté à deux mailles — variation : ハート",
+      "tags": [
+        "tricot",
+        "cordon",
+        "i-cord",
+        "inspiration en ligne",
+        "ハート"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Fil moyen : 5 m",
+        "Aiguilles double pointe 4 mm : 2",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Monter 3 mailles sur une aiguille double pointe.",
+        "Tricoter les 3 mailles à l'endroit.",
+        "Sans tourner l'ouvrage, faire glisser les mailles à l'autre extrémité de l'aiguille.",
+        "Tirer doucement le fil derrière l'ouvrage et tricoter les 3 mailles à nouveau.",
+        "Répéter jusqu'à une longueur de 200 mm.",
+        "Passer le fil dans les 3 mailles, serrer et rentrer les extrémités.",
+        "Variation décorative facultative : reprendre le thème « ハート » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tirer le fil de manière régulière derrière les mailles; le cordon se ferme de lui-même après quelques rangs. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cordon tubulaire diamètre environ 5 mm, longueur 200 mm; 3 mailles de base.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 200,
+          "height_mm": 5,
+          "label": "Cordon 200 × 5 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "編み物の季節！好きな編み針はどっち？お店で試せる「#わたしの推し針宣言」キャンペーンをクラフトハートトーカイで開催 - オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yNTNUMkJ2cXBGUFVFMVIwV3N0aGU5d3l2aHJ5VzFXc2xnSkgxYmVLalhTd2p6bEJIckF0TG1zemZvcHFwSlZDaUpzOUNBOFpNUjhQbThiQlQ?oc=5",
+        "publisher": "オリコンニュース",
+        "published_at": "2026-12-04T05:16:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.603331+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-scrapbooking-bf0b3e3fe980b0",
+      "family_id": "scrapbooking",
+      "kind": "project",
+      "category": "scrapbooking",
+      "title": "Album thématique à onglets — variation : A Goutz, la 22e édition du marché de Noël de Passion et création-scrapbo",
+      "tags": [
+        "scrapbooking",
+        "album thématique à onglets",
+        "inspiration en ligne",
+        "a goutz, la 22e édition du marché de noël de passion et création-scrapbo"
+      ],
+      "minutes": 100,
+      "level": "Confirmé",
+      "time": "1 h 40",
+      "age": "Dès 12 ans; adapter les outils à l’âge et respecter les consignes des matériaux.",
+      "materials": [
+        "Carton : 1 feuille 300 × 210 mm",
+        "Papier décoratif : 2 feuilles A4",
+        "Colle papier : 5 ml",
+        "Règle et crayon : 1 de chaque"
+      ],
+      "steps": [
+        "Préparer 10 pages de 150 × 210 mm et quatre intercalaires de 150 × 230 mm; percer à 20 mm des bords; poser les onglets dépassant de 20 mm; relier avec deux anneaux.",
+        "Mesurer et tracer le patron principal de 300 × 210 mm à l’échelle 1:1; marquer tous les repères au crayon et vérifier les dimensions.",
+        "Faire un essai à blanc ou sur une chute; corriger l’alignement avant la coupe, le pliage, la couture ou le collage définitif.",
+        "Réaliser l’assemblage progressivement en contrôlant les mesures après chaque opération; respecter les temps de séchage ou de fixation indiqués sur les matériaux.",
+        "Égaliser les bords, rentrer les fils ou fixer les attaches, nettoyer la surface et vérifier la solidité avant usage.",
+        "Variation décorative facultative : reprendre le thème « A Goutz, la 22e édition du marché de Noël de Passion et création-scrapbo » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Valider la disposition sans colle et utiliser peu d’adhésif pour éviter que le papier gondole. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Patron principal 300 × 210 mm à l’échelle 1:1; reporter les repères cotés décrits dans les étapes.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 210,
+          "label": "Patron 1:1 300 × 210 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "A Goutz, la 22e édition du marché de Noël de Passion et création-scrapbooking attend le public - ladepeche.fr",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTjljOVFjcTFNaVFWS1pITWhrVGZXT1JpQ05VS2tTYWFFSjJCb0dzWFJBX2VjdVE4Wm5iZ1ZyNTlIcEQ5RlBUMzdRWEpUU3NGSkpMU05oSldvU0xZUi1JclAyX2dFVElvd3IyYjRZMHhyWmExbVRCakFpWTF2bnJvUlk3Qk12RXJZaktoQkNsRGtYQmU3VzlaSkM3NUl5OFRDMndydE13REFGR2xmRXc5S3hCUDNtajJzZmJiZWxWNHFzR04yOGIweEpFTUwyM1VndmhMV1N3NGM3QQ?oc=5",
+        "publisher": "ladepeche.fr",
+        "published_at": "2026-12-04T04:14:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.603780+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-d9a8128b3b66bc",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y — variation : Quince mercadillos para disfrutar de la Navidad de Vigo 2026: artesanía,",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "taboadela celebrará un mercadillo navideño con artesanía, gastronomía y",
+        "quince mercadillos para disfrutar de la navidad de vigo 2026: artesanía,"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Quince mercadillos para disfrutar de la Navidad de Vigo 2026: artesanía, » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Quince mercadillos para disfrutar de la Navidad de Vigo 2026: artesanía, moda, arte y gastronomía - El Español",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNGIzRFNMWEl5UFZfSFVfMDJIT1VLZVo4dzU4LW5OemV1UWVSNVRpdHRwQ2FheElwSXR1V3FXc1JadXotYUVQSnZPZWdXVThFcmx3QjNNOHhOcXpnOWhZaWpTNjZ1TlkwLXVwT0U1ZEpLclhNUGFKVmVfbHZLc1ZKcWhCYVIxTlduWVFSSVRtQ0ptM2JKVy1raC1YTjFmUzZyT3cyZjYyUWxXb1hNcjVGeElSUlByMDFFYTRkLTFtcENDNmdzeWRzMmx6WTVCUTM0SVlkTzZ0cHRuOHdQMGNxUWtn0gHnAUFVX3lxTE96eXJ3TzlsaHNVdTVld29ULTVub2N6WDBuSzdOQXc2SVp5dGVTU1c2dnotSXZOaWhTREVkbTE2aTh1VWM0N0N2YXFfUHdhWVZwQ0F2TDFZeTgwY3lQaW5mRElSSFIxMllPU3Z0eGk4U0VlTjFYaHBWcl9mTDdDa21TZTkxNzBwMERXMXdySWRJa3ZiUU54UEI1SGk2aXJPYU1seFVMSEdPZWpFbnhyRTJtV2VnWHQySXRUVXNXT09BdmZaRkVkLU5wcjFoanppQTRmRDVVS3dMYmlsQmN0aDc5UU9qbTFVUQ?oc=5",
+        "publisher": "El Español",
+        "published_at": "2026-12-04T04:00:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.604069+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-d283df2a4eff01",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Plaque décorative de porte en bois — variation : 28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル — variation : 恐竜の化石展示や木工クラフトを楽しむ 「あわジオフェスティバル2026」 淡路市 - Kiss PRESS(キッスプレス)",
+      "tags": [
+        "bois",
+        "plaque",
+        "peinture",
+        "décoration",
+        "inspiration en ligne",
+        "28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル",
+        "恐竜の化石展示や木工クラフトを楽しむ 「あわジオフェスティバル2026」 淡路市 - kiss press(キッスプレス)"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min + séchage",
+      "age": "Dès 8 ans; perçage par un adulte",
+      "materials": [
+        "Contreplaqué poncé : 180 × 80 × 6 mm",
+        "Peinture acrylique : 10 ml",
+        "Pinceau : 1",
+        "Ficelle : 300 mm",
+        "Papier abrasif fin : 1 feuille",
+        "Colle à bois : 2 ml"
+      ],
+      "steps": [
+        "Poncer les arêtes dans le sens du bois et enlever la poussière.",
+        "Appliquer une couche de fond sur la face et les chants; laisser sécher.",
+        "Peindre un motif simple ou inscrire un mot avec un pinceau fin.",
+        "Demander à un adulte de percer un trou de 4 mm à 10 mm du bord supérieur, au centre.",
+        "Passer la ficelle dans le trou et faire un nœud solide.",
+        "Laisser sécher complètement avant de suspendre la plaque.",
+        "Variation décorative facultative : reprendre le thème « 28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 恐竜の化石展示や木工クラフトを楽しむ 「あわジオフェスティバル2026」 淡路市 - Kiss PRESS(キッスプレス) » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester les couleurs sur une chute du même bois, car le grain peut les assombrir. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Plaque rectangulaire 180 × 80 mm, coins adoucis sur un rayon de 5 mm; trou Ø 4 mm centré à 10 mm du bord haut.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 80,
+          "label": "Plaque — 1 pièce, coins adoucis"
+        },
+        {
+          "type": "circle",
+          "x_mm": 88,
+          "y_mm": 10,
+          "diameter_mm": 4,
+          "label": "Trou de suspension Ø 4 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "恐竜の化石展示や木工クラフトを楽しむ 「あわジオフェスティバル2026」 淡路市 - Kiss PRESS(キッスプレス)",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wRWlPWHNUQlQ2OTI4Qm1vTG56d0tvSmpaLVdSTUF5X21udm9KVG5sQUszeVpLRWtMUGhRQU1tN191elk2enh6ZA?oc=5",
+        "publisher": "Kiss PRESS(キッスプレス)",
+        "published_at": "2026-12-04T03:34:05+00:00",
+        "discovered_at": "2026-12-04T05:59:59.604204+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-cuisine_creative-67619ba6675460",
+      "family_id": "cuisine_creative",
+      "kind": "project",
+      "category": "cuisine_creative",
+      "title": "Brochettes de fruits en dégradé de couleurs — variation : 【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『PERFECT BEER HALL』を満喫するコースが登",
+      "tags": [
+        "cuisine créative",
+        "fruits",
+        "brochettes",
+        "couleurs",
+        "inspiration en ligne",
+        "【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『perfect beer hall』を満喫するコースが登"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 12 ans; brochettes pointues sous supervision",
+      "materials": [
+        "Fraises : 100 g",
+        "Melon : 150 g",
+        "Raisin : 100 g",
+        "Ananas : 100 g",
+        "Piques en bois : 8",
+        "Yaourt nature pasteurisé : 80 g",
+        "Assiette : 1"
+      ],
+      "steps": [
+        "Se laver les mains et rincer les fruits entiers.",
+        "Un adulte coupe melon et ananas en cubes de 20 mm et retire les parties non comestibles.",
+        "Enfiler les fruits sur huit piques en alternant les couleurs sans dépasser les pointes.",
+        "Disposer les brochettes en éventail sur l'assiette.",
+        "Servir 80 g de yaourt à part comme accompagnement facultatif.",
+        "Servir aussitôt et garder les fruits restants réfrigérés.",
+        "Variation décorative facultative : reprendre le thème « 【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『PERFECT BEER HALL』を満喫するコースが登 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Pour les jeunes enfants, retirer les piques et couper les fruits en petits morceaux adaptés. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "8 brochettes; morceaux en cubes de 20 mm; éventail inscrit dans un demi-cercle Ø 240 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 20,
+          "label": "Brochette garnie — répéter 8"
+        },
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 30,
+          "diameter_mm": 240,
+          "label": "Zone de dressage en éventail"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『PERFECT BEER HALL』を満喫するコースが登場 - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rRi1iYmJEOGhBRkdySHNHeFQtQUtwRFdpWnkyQ0xoQnhYVUpwR0pwS2g1SDYzZEVqd3U4?oc=5",
+        "publisher": "Howl.Link",
+        "published_at": "2026-12-04T02:00:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.604530+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-e8576e9dcac892",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Cadre de miroir décoré de motifs répétitifs — variation : coração",
+      "tags": [
+        "décoration",
+        "miroir",
+        "cadre",
+        "motif",
+        "inspiration en ligne",
+        "coração"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 14 ans; miroir incassable recommandé",
+      "materials": [
+        "Miroir acrylique : 100 × 150 mm",
+        "Carton rigide : 180 × 230 mm",
+        "Papier décoratif : 2 feuilles A5",
+        "Colle adaptée : 5 ml",
+        "Règle : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une ouverture de 100 × 150 mm au centre du carton, avec une marge de cadre de 40 mm.",
+        "Découper l'ouverture en arrondissant légèrement les angles.",
+        "Découper des motifs répétés dans le papier décoratif et les coller sur la face du cadre.",
+        "Fixer le miroir acrylique au dos avec une colle compatible, en laissant le film protecteur jusqu'au séchage.",
+        "Coller au dos une bande de carton de 20 × 150 mm comme pied chevalet, en laissant une charnière souple de 10 mm.",
+        "Retirer le film protecteur et vérifier la stabilité du cadre sur une table.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un miroir acrylique léger et une colle explicitement compatible avec ce matériau. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre extérieur 180 × 230 mm; ouverture intérieure centrée 100 × 150 mm; marge 40 mm; pied 20 × 150 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 230,
+          "label": "Contour extérieur du cadre"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 40,
+          "y_mm": 40,
+          "width_mm": 100,
+          "height_mm": 150,
+          "label": "Ouverture miroir"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 240,
+          "width_mm": 20,
+          "height_mm": 150,
+          "label": "Pied chevalet"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Natal feito à mão: criatividade do público 60+ vira decoração em Cabo Frio - Prefeitura de Cabo Frio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQVJvUllCU29Ib0dMTERoRm5Sem1Qblp2T1dFZC10dE5ubzNCREF0NWprZ3I4ZDEwejFhdTZTRVdYMG9qbmpGWG9KOENnelo0NkF2RWROMTJPaGZDbnVuZEZaU2NyM3NIZllvWS1KX2Q4N2l3NkRkY1Vsb0wzNlp0WUFLZzFyTnhLUHlrRVk3WjBLc2xvZ1pnVmdCQUZ2a2FCcThlOUNrclc0S2llVHc?oc=5",
+        "publisher": "Prefeitura de Cabo Frio",
+        "published_at": "2026-12-03T14:52:20+00:00",
+        "discovered_at": "2026-12-04T05:59:59.608083+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-4fa618989455a3",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Boîte décorée en trompe-l'œil — variation : winter — variation : Peinture, photographie, sculpture, dessin, artisanat... Les talents loca",
+      "tags": [
+        "peinture",
+        "boîte",
+        "trompe-l'œil",
+        "inspiration en ligne",
+        "winter",
+        "peinture, photographie, sculpture, dessin, artisanat... les talents loca"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 16 ans",
+      "materials": [
+        "Boîte bois : 1, 120 × 80 × 50 mm",
+        "Gesso : 10 ml",
+        "Acrylique : 4 couleurs, 5 ml chacune",
+        "Pinceaux : 3",
+        "Vernis à l'eau compatible : 10 ml"
+      ],
+      "steps": [
+        "Poncer légèrement la boîte avec un abrasif fin et dépoussiérer.",
+        "Appliquer une couche de gesso et laisser sécher selon sa notice.",
+        "Tracer un cadre de 10 mm sur le couvercle et une petite zone d'ombre à 5 mm d'un côté.",
+        "Peindre un motif de livre empilé en respectant une source de lumière en haut à gauche.",
+        "Renforcer les ombres du côté opposé avec une teinte plus foncée.",
+        "Laisser sécher complètement puis appliquer le vernis compatible.",
+        "Variation décorative facultative : reprendre le thème « winter » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Peinture, photographie, sculpture, dessin, artisanat... Les talents loca » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester les couleurs et le vernis sous la boîte avant de finir la pièce. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Couvercle 120 × 80 mm; cadre peint à 10 mm du bord; ombre portée de 5 mm vers le bas/droite.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 80,
+          "label": "Couvercle 120 × 80 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 10,
+          "y_mm": 10,
+          "width_mm": 100,
+          "height_mm": 60,
+          "label": "Cadre intérieur 100 × 60 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Peinture, photographie, sculpture, dessin, artisanat... Les talents locaux bientôt distingués dans cette commune de Loire-Atlantique - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWTVkLWs0MV9IbEl3VTBhZ2ZSN1hGbTFMaFVZczZUdWdBSVBCRnZtNGtvSHNLZDAxWTlEVGtSWE42SWFmczZZOHI3SURjY0ZiZ2VNRHhVN2JEWFlwOUhVb1EwUC1ETzdGNTBYejkxanRLZkFvQXFiZEI0Qmh1QWR0MlBHS2xrNlpucHkwS2N1NUJ3REVZQjFTaVlwRE9MZzVHaU1qNGVnQjlwOGl3T3lfMDdhb1NGR3EyVk1qajRnZklfYThTVzB4ZFlOQy1QUnl2bDlLNHZHNXU0cnd1VVk0VDBrd2xhMjZpcmRjRXM2OXdtRGw5YXVKTWxmTWN5RDhGTG5hNklEeGM1WllJT3B2cy1UMUZ5ZHc1UTZxbVlnX3ctZml6TThmejJtNHlIWDA0QkZRbkZtQWRtZ1lzUV85bllNajNIUy11d243TVBtRUtzZF8xeXAw?oc=5",
+        "publisher": "Ouest-France",
+        "published_at": "2026-12-03T14:12:01+00:00",
+        "discovered_at": "2026-12-04T05:59:59.608305+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-0582f05e678ade",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Marque-page en placage de bois — variation : Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste",
+      "tags": [
+        "bois",
+        "placage",
+        "marque-page",
+        "ponçage",
+        "inspiration en ligne",
+        "hors champs - mathieu mottier annonce la création du haras du bois geste"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 12 ans; outils de coupe sous supervision",
+      "materials": [
+        "Placage bois souple : 150 × 30 × 0,6 mm",
+        "Papier abrasif grain 240 : 1 morceau",
+        "Huile de finition adaptée aux objets décoratifs : 2 ml",
+        "Chiffon : 1",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Tracer un rectangle de 140 × 25 mm sur le placage.",
+        "Découper avec des ciseaux robustes ou demander à un adulte d'utiliser un cutter sur tapis de coupe.",
+        "Poncer très légèrement les quatre bords dans le sens du fil.",
+        "Arrondir les deux coins d'une extrémité sur un rayon de 5 mm.",
+        "Appliquer une très fine couche de finition selon l'étiquette du produit et laisser sécher à plat.",
+        "Ne pas utiliser le marque-page avant séchage complet.",
+        "Variation décorative facultative : reprendre le thème « Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le placage est fragile : soutenir toute la longueur pendant la coupe et ne pas le plier à contre-fil. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Rectangle 140 × 25 mm; coins d'extrémité arrondis R5 mm; épaisseur de placage 0,6 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 25,
+          "label": "Marque-page — 1 pièce"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Hors champs - Mathieu Mottier annonce la création du Haras du Bois Gestel - LETROT",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYlMycXFDRlZqRTNjNTktamRpOHkzNXBDWjByVGJjY3dvUmZLMFl0T2VCSjZ0XzJybnMzRzExQlVRNjhRTnhwYWYyVThLZTNTWkI1WmFvT0hvSUFicUxrSlBvbDEtOEVmYzRnUi1TYS15TDBvNEVmZHBsZVhCQXc2dEp0MGtvaVV2T2ZRZV9kaE5rTmI3aU1zaV9rOW9wX2Js?oc=5",
+        "publisher": "LETROT",
+        "published_at": "2026-12-03T13:30:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.608695+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-cuisine_creative-7f29576f7c710e",
+      "family_id": "cuisine_creative",
+      "kind": "project",
+      "category": "cuisine_creative",
+      "title": "Sandwich mosaïque aux légumes — variation : グラタンやチキンなど冬の料理に 宮崎県産の日向夏やきんかんを使ったクラフトビール新登場（MRT宮崎放送） - Yahoo!ニュース",
+      "tags": [
+        "cuisine créative",
+        "sandwich",
+        "légumes",
+        "mosaïque",
+        "inspiration en ligne",
+        "グラタンやチキンなど冬の料理に 宮崎県産の日向夏やきんかんを使ったクラフトビール新登場（mrt宮崎放送） - yahoo!ニュース"
+      ],
+      "minutes": 40,
+      "level": "Débutant",
+      "time": "40 min",
+      "age": "Dès 7 ans; couteau manipulé par un adulte",
+      "materials": [
+        "Pain de mie complet : 4 tranches",
+        "Fromage frais pasteurisé : 80 g",
+        "Concombre : 80 g",
+        "Poivron doux : 60 g",
+        "Carotte : 50 g",
+        "Emporte-pièce carré : 1 de 20 mm",
+        "Assiette : 1"
+      ],
+      "steps": [
+        "Se laver les mains et rincer le concombre, le poivron et la carotte.",
+        "Tartiner chaque tranche de pain avec 20 g de fromage frais.",
+        "Un adulte coupe les légumes en petits carrés de 10 à 15 mm.",
+        "Répartir les carrés de légumes sur deux tranches en alternant les couleurs comme une mosaïque.",
+        "Refermer avec les deux autres tranches et couper chaque sandwich en quatre carrés égaux.",
+        "Servir immédiatement; garder les ingrédients périssables au réfrigérateur jusqu'au dressage.",
+        "Variation décorative facultative : reprendre le thème « グラタンやチキンなど冬の料理に 宮崎県産の日向夏やきんかんを使ったクラフトビール新登場（MRT宮崎放送） - Yahoo!ニュース » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Éponger le concombre après découpe pour éviter que le pain ne ramollisse. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "4 tranches de pain; garniture répartie sur une zone 90 × 90 mm; portions finales en carrés d'environ 45 × 45 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 90,
+          "height_mm": 90,
+          "label": "Tranche de pain — répéter 4"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 100,
+          "width_mm": 45,
+          "height_mm": 45,
+          "label": "Portion — découper chaque sandwich en 4"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "グラタンやチキンなど冬の料理に 宮崎県産の日向夏やきんかんを使ったクラフトビール新登場（MRT宮崎放送） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWEVqcFowVGN2bm5NOHRFS2tweWRFY2M1cHVlcEdMM2ZoNWR6OWxTRklRRk16N0c0LWR5d1JqRFVNYzh4SDZWNkFCRncyQ2NlTmlHVlhTTXFDMmk4enVUOVpzRW1mQXpqYmtRTHZ0UnZIVnBmMVFHbzdaQnpHNkk?oc=5",
+        "publisher": "Yahoo!ニュース",
+        "published_at": "2026-12-03T10:05:23+00:00",
+        "discovered_at": "2026-12-04T05:59:59.609680+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-25a02a6c636ae1",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Étoile décorative suspendue en papier — variation : ツリー — variation : El mercadillo de Sevilla que ofrece este sábado artesanía, decoración y — variation : O Barco apuesta por la artesanía con dos talleres gratuitos de decoració",
+      "tags": [
+        "décoration",
+        "papier",
+        "étoile",
+        "suspension",
+        "inspiration en ligne",
+        "ツリー",
+        "el mercadillo de sevilla que ofrece este sábado artesanía, decoración y",
+        "o barco apuesta por la artesanía con dos talleres gratuitos de decoració"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans",
+      "materials": [
+        "Papier cartonné : 1 carré de 150 × 150 mm",
+        "Fil coton : 200 mm",
+        "Colle : 2 ml",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une étoile à cinq branches de 120 mm de diamètre dans le carré.",
+        "Découper l'étoile en suivant le contour.",
+        "Marquer un pli léger entre chaque pointe et creux pour donner du volume.",
+        "Percer un trou de 3 mm dans une pointe à 8 mm du bord.",
+        "Passer le fil et nouer une boucle de suspension.",
+        "Ouvrir les plis avec douceur pour que l'étoile garde son volume.",
+        "Variation décorative facultative : reprendre le thème « ツリー » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo de Sevilla que ofrece este sábado artesanía, decoración y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « O Barco apuesta por la artesanía con dos talleres gratuitos de decoració » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un papier assez épais pour que les branches ne retombent pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carré papier 150 × 150 mm; étoile à cinq branches Ø 120 mm; trou Ø 3 mm à 8 mm d'une pointe.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Feuille support"
+        },
+        {
+          "type": "circle",
+          "x_mm": 15,
+          "y_mm": 15,
+          "diameter_mm": 120,
+          "label": "Diamètre maximal de l'étoile"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "O Barco apuesta por la artesanía con dos talleres gratuitos de decoración navideña - La Región",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVZGcU44d3cxdEFDR3lyS2U4bE53MkR3M3duakdWQlNfck5yWThnTUVmUDdEVFFrRUxSRjl3c0NKWTl1cmFnam01dDlpUjBOdjYxeTNLLUtTZWVWWGZjSVdxVnhWbnpJck1MS0dKNXh0b0kzMWx6Z3ZSNVdiZlRTaE9FT01YcFg1R1g4ZnljbmpncXVXMjdtdGNFSDNDaUdRUy1yY3JXbU9tTngyXzJZUzZMZHVFM3dOWEFMS3doVTNuN2s?oc=5",
+        "publisher": "La Región",
+        "published_at": "2026-12-03T02:25:00+00:00",
+        "discovered_at": "2026-12-04T05:59:59.610525+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

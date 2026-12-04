@@ -7,27 +7,27 @@
   "family_counts": {
     "couture": 15,
     "crochet": 11,
-    "tricot": 13,
+    "tricot": 14,
     "broderie": 12,
     "papier": 15,
-    "bois": 23,
+    "bois": 25,
     "dessin": 10,
-    "peinture": 15,
+    "peinture": 16,
     "origami": 9,
-    "scrapbooking": 9,
+    "scrapbooking": 10,
     "bijoux": 11,
     "modelage": 11,
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
-    "cuisine_creative": 10,
+    "cuisine_creative": 12,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 27,
+    "decoration": 29,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 26,
+    "astronomie": 27,
     "echecs": 9
   },
   "cells": [
@@ -287,7 +287,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "tricot-confirme-court-cordon"
+        "tricot-confirme-court-cordon",
+        "robot-tricot-a1d0646d4f0949"
       ],
       "status": "complete"
     },
@@ -524,7 +525,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "bois-debutant-moyen-plaque-porte",
-        "robot-bois-79076890e47b41"
+        "robot-bois-79076890e47b41",
+        "robot-bois-d283df2a4eff01"
       ],
       "status": "complete"
     },
@@ -544,7 +546,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "bois-intermediaire-court-marque-page"
+        "bois-intermediaire-court-marque-page",
+        "robot-bois-0582f05e678ade"
       ],
       "status": "complete"
     },
@@ -778,7 +781,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "peinture-confirme-moyen-boite",
-        "robot-peinture-eb8392fb4af9cf"
+        "robot-peinture-eb8392fb4af9cf",
+        "robot-peinture-4fa618989455a3"
       ],
       "status": "complete"
     },
@@ -969,7 +973,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "scrapbooking-confirmé-over_60-9"
+        "scrapbooking-confirmé-over_60-9",
+        "robot-scrapbooking-bf0b3e3fe980b0"
       ],
       "status": "complete"
     },
@@ -1448,7 +1453,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "cuisine-debutant-moyen-sandwich-mosaique"
+        "cuisine-debutant-moyen-sandwich-mosaique",
+        "robot-cuisine_creative-7f29576f7c710e"
       ],
       "status": "complete"
     },
@@ -1499,7 +1505,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "cuisine-confirme-court-brochettes-fruits"
+        "cuisine-confirme-court-brochettes-fruits",
+        "robot-cuisine_creative-67619ba6675460"
       ],
       "status": "complete"
     },
@@ -1715,7 +1722,8 @@
         "robot-decoration-e5aa0dc7ef7bc2",
         "robot-decoration-7171c308765b51",
         "robot-decoration-dcfc662cfcd0c8",
-        "robot-decoration-0b07002ebde3e6"
+        "robot-decoration-0b07002ebde3e6",
+        "robot-decoration-25a02a6c636ae1"
       ],
       "status": "complete"
     },
@@ -1798,7 +1806,8 @@
         "deco-confirme-moyen-cadre-miroir",
         "robot-decoration-99829b31f01488",
         "robot-decoration-7c616c04d9ca92",
-        "robot-decoration-2d51f08adc3b37"
+        "robot-decoration-2d51f08adc3b37",
+        "robot-decoration-e8576e9dcac892"
       ],
       "status": "complete"
     },
@@ -2175,7 +2184,8 @@
         "robot-astronomie-97833451097f3f",
         "robot-astronomie-fb22273fa63549",
         "robot-astronomie-8d2801861ced57",
-        "robot-astronomie-87387dab3ed6c8"
+        "robot-astronomie-87387dab3ed6c8",
+        "robot-astronomie-d9a8128b3b66bc"
       ],
       "status": "complete"
     },
