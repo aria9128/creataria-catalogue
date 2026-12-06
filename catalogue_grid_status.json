@@ -9,10 +9,10 @@
     "crochet": 11,
     "tricot": 14,
     "broderie": 12,
-    "papier": 15,
-    "bois": 25,
+    "papier": 16,
+    "bois": 27,
     "dessin": 10,
-    "peinture": 16,
+    "peinture": 18,
     "origami": 9,
     "scrapbooking": 10,
     "bijoux": 11,
@@ -23,11 +23,11 @@
     "cuisine_creative": 12,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 29,
+    "decoration": 30,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 27,
+    "astronomie": 29,
     "echecs": 9
   },
   "cells": [
@@ -465,7 +465,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "papier-intermediaire-long-pop-up"
+        "papier-intermediaire-long-pop-up",
+        "robot-papier-6fa63db133e955"
       ],
       "status": "complete"
     },
@@ -514,7 +515,8 @@
         "robot-bois-aa764c7eaef694",
         "robot-bois-2785a95d76a61b",
         "robot-bois-cfd9e9027df1c9",
-        "robot-bois-9dfd7dc41664e7"
+        "robot-bois-9dfd7dc41664e7",
+        "robot-bois-39723c78d1dea4"
       ],
       "status": "complete"
     },
@@ -547,7 +549,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "bois-intermediaire-court-marque-page",
-        "robot-bois-0582f05e678ade"
+        "robot-bois-0582f05e678ade",
+        "robot-bois-e5e444306fe028"
       ],
       "status": "complete"
     },
@@ -750,7 +753,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "peinture-intermédiaire-to_60-5"
+        "peinture-intermédiaire-to_60-5",
+        "robot-peinture-7cc60375ff40ca"
       ],
       "status": "complete"
     },
@@ -760,7 +764,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "peinture-intermediaire-long-panneau"
+        "peinture-intermediaire-long-panneau",
+        "robot-peinture-4c80de28eaba46"
       ],
       "status": "complete"
     },
@@ -1758,7 +1763,8 @@
         "robot-decoration-aa0349e76f77a3",
         "robot-decoration-6ea176e2864182",
         "robot-decoration-013ded28f9c4e6",
-        "robot-decoration-9ab104a34b8eec"
+        "robot-decoration-9ab104a34b8eec",
+        "robot-decoration-b4cee0fd54bebe"
       ],
       "status": "complete"
     },
@@ -2158,7 +2164,8 @@
         "astro-intermediaire-long-model-lune",
         "robot-astronomie-512f62ee92edba",
         "robot-astronomie-22715c004ff01f",
-        "robot-astronomie-38a92d7c208b33"
+        "robot-astronomie-38a92d7c208b33",
+        "robot-astronomie-0467127ec52e7a"
       ],
       "status": "complete"
     },
@@ -2185,7 +2192,8 @@
         "robot-astronomie-fb22273fa63549",
         "robot-astronomie-8d2801861ced57",
         "robot-astronomie-87387dab3ed6c8",
-        "robot-astronomie-d9a8128b3b66bc"
+        "robot-astronomie-d9a8128b3b66bc",
+        "robot-astronomie-89e8c72a4c65fb"
       ],
       "status": "complete"
     },

@@ -17648,6 +17648,550 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-b4cee0fd54bebe",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Rosace de papier pour paquet cadeau — variation : coração — variation : coração",
+      "tags": [
+        "décoration",
+        "papier",
+        "rosace",
+        "cadeau",
+        "inspiration en ligne",
+        "coração"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 9 ans",
+      "materials": [
+        "Papier décoratif : 2 bandes de 200 × 40 mm",
+        "Colle : 2 ml",
+        "Fil : 150 mm",
+        "Ciseaux : 1 paire",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Plier chaque bande en accordéon avec des plis de 10 mm.",
+        "Coller les deux bandes bout à bout pour former une bande longue.",
+        "Coller les deux extrémités ensemble afin de former un anneau accordéon.",
+        "Aplatir l'anneau en rosace en poussant son centre vers la table.",
+        "Nouer le fil autour du centre ou coller un petit disque de papier de 20 mm sur chaque face.",
+        "Laisser sécher avant de fixer la rosace au paquet.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Maintenir le centre aplati pendant le séchage pour éviter que la rosace se rouvre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "2 bandes 200 × 40 mm; plis tous les 10 mm; disque central Ø 20 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 200,
+          "height_mm": 40,
+          "label": "Bande plissée — couper 2"
+        },
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 50,
+          "diameter_mm": 20,
+          "label": "Disque de maintien — 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Artesanato ganha espaço como opção de presente e decoração de Natal - CBN",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSlNYMzJBRlc2aTdYbVE2NmJqTmlXR054VnJYNS1VMGRjN2Y5ZWFXZTdEMGlOVWJ1OVRNdXd3NWVkLTFadHFDVkFEOXlvbFh1R3NuM3JhUm15WVlKVEV5cWdrRWctTmVqNElKeC1DYnVQRmt6cUtaSWZobjlvazBYQmhBX1FaeGxUMWc4OUxYNFJ3alI4VGhGQjBnR0hlWXlEeUZDX3k4ekUwT3JwSmxpZ1ItbTViN2R3dEp5UzlB0gHMAUFVX3lxTE90SXNTRW1RSmFBSjdoMWZndlhKcjNlblN4MUVSSnFLNnJIMDBDU2pqRjBhdTc3dGh6aE42dkg3TG9TUTVmRWNubWRrdF9mODIwOEJvY1lYUmFJSTdsQmpWSG14eFpXS0ZYQmo0OF9DeWxqVE44ZlB0MC14R25oeHAyVzRfSDJWMWJYMmxsajRLM21tZzdtcVV1OHZkUFZhUHpKZDA4SHdaVDhZSXpwZlZRY2FJZ0dWbnpUdmxqZ3NSR3ZhNFZhYTFZcmNvVw?oc=5",
+        "publisher": "CBN",
+        "published_at": "2026-12-06T12:42:05+00:00",
+        "discovered_at": "2026-12-06T14:28:30.451626+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-7cc60375ff40ca",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Triptyque de paysages en glacis — variation : 障害者週間に合わせ絵画や工作約500点 福祉への理解深める「つながるアート展」 郡山市（ふくしまNEWS -KFBデジタル-） - Yahoo!",
+      "tags": [
+        "peinture",
+        "triptyque de paysages en glacis",
+        "inspiration en ligne",
+        "障害者週間に合わせ絵画や工作約500点 福祉への理解深める「つながるアート展」 郡山市（ふくしまnews -kfbデジタル-） - yahoo!"
+      ],
+      "minutes": 45,
+      "level": "Intermédiaire",
+      "time": "45 min",
+      "age": "Dès 12 ans; adapter l’outil et la supervision à l’âge et aux consignes du matériel.",
+      "materials": [
+        "Toiles 3×150×200 mm",
+        "acrylique 5 teintes, 10 ml chacune",
+        "médium à glacis selon fabricant"
+      ],
+      "steps": [
+        "Aligner les toiles avec 15 mm d’écart; tracer l’horizon à 100 mm; peindre le fond commun; superposer des glacis minces en respectant les délais de séchage; relier les formes d’un panneau à l’autre.",
+        "Mesurer et reporter le gabarit principal de 300 × 220 mm sur le support; vérifier les angles droits et les marges.",
+        "Réaliser d’abord un essai sur une chute ou une zone discrète, puis suivre la séquence de fabrication sans sauter le séchage ou l’assemblage.",
+        "Contrôler la symétrie et les dimensions finales à la règle; corriger les petits écarts avant la finition.",
+        "Nettoyer le poste, laisser sécher ou refroidir selon le matériau, puis vérifier que les éléments sont solidement fixés.",
+        "Variation décorative facultative : reprendre le thème « 障害者週間に合わせ絵画や工作約500点 福祉への理解深める「つながるアート展」 郡山市（ふくしまNEWS -KFBデジタル-） - Yahoo! » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Faire un essai à blanc avant le collage, la couture ou la finition définitive; mesurer deux fois avant la coupe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Gabarit principal rectangulaire 300 × 220 mm, échelle 1:1; reporter les dimensions indiquées dans les étapes et ajouter les marges spécifiées par le projet.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 220,
+          "label": "Gabarit 1:1 300 × 220 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "障害者週間に合わせ絵画や工作約500点 福祉への理解深める「つながるアート展」 郡山市（ふくしまNEWS -KFBデジタル-） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wNXZnSkVLUVo2Y0tOU1VYMW00MjlRTEdOMHdIMEg2WkN3R0I2TEZYcVlSWmZtWU9odFdRZEs0dlByYTM4WnZDaS1EMUhxc2FCZ0s5Wm4yRFVOcXNMVmNneE5kdVlOdnFlLVJMZk1FTWxoVnhnbHNOc2hTN0NFbk0?oc=5",
+        "publisher": "Yahoo!ニュース",
+        "published_at": "2026-12-06T08:59:26+00:00",
+        "discovered_at": "2026-12-06T14:28:30.452160+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-6fa63db133e955",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Carte pop-up à boîte centrale — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch",
+      "tags": [
+        "papier",
+        "carte",
+        "pop-up",
+        "pliage",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch"
+      ],
+      "minutes": 80,
+      "level": "Intermédiaire",
+      "time": "1 h 20",
+      "age": "Dès 11 ans",
+      "materials": [
+        "Carte 200 g/m² : 1 feuille A4",
+        "Papier décoratif : 1 feuille A5",
+        "Colle : 1",
+        "Règle : 1",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Plier la feuille A4 en deux dans la largeur.",
+        "Au centre du pli, tracer deux fentes de 40 mm, parallèles, espacées de 30 mm et perpendiculaires au pli.",
+        "Découper les fentes et pousser la languette vers l'intérieur en marquant ses deux côtés.",
+        "Ouvrir puis fermer lentement la carte pour contrôler la boîte en relief.",
+        "Coller un motif de 50 × 30 mm sur la face avant de la boîte mobile.",
+        "Décorer la couverture sans mettre de colle sur la charnière.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester le mécanisme sur une chute avant de découper la carte définitive. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carte ouverte 210 × 148 mm; fentes 40 mm séparées de 30 mm; boîte en relief 30 × 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 210,
+          "height_mm": 148,
+          "label": "Carte ouverte — pli central à 105 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 90,
+          "y_mm": 54,
+          "width_mm": 30,
+          "height_mm": 40,
+          "label": "Languette centrale entre les deux fentes"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWdWOHRHbXdpcTBCbFJDUU11QnJMOFZTczkzTmlFWHk1ak1oaGZOTDJJTExETkhrOEY1Q1NSYWxhb2RwVVAwSkMzdjJDeXNlQkNHY1JwZEctR0RMR3puUXNVY09WZnVLNlRyemJTcVFrMHFMNU1QSU1tM3VNZE12dkV6RUpmRE5ONG1mSTVkU1VaWHNIVlJad0hEV0x0SE5UMkhMcHFBdFA5bms?oc=5",
+        "publisher": "Choose Chicago",
+        "published_at": "2026-12-06T05:26:34+00:00",
+        "discovered_at": "2026-12-06T14:28:30.452392+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-e5e444306fe028",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Marque-page en placage de bois — variation : \"Je suis le Pinocchio de l’ébénisterie : quand j’étais loin d’un morceau",
+      "tags": [
+        "bois",
+        "placage",
+        "marque-page",
+        "ponçage",
+        "inspiration en ligne",
+        "\"je suis le pinocchio de l’ébénisterie : quand j’étais loin d’un morceau"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 12 ans; outils de coupe sous supervision",
+      "materials": [
+        "Placage bois souple : 150 × 30 × 0,6 mm",
+        "Papier abrasif grain 240 : 1 morceau",
+        "Huile de finition adaptée aux objets décoratifs : 2 ml",
+        "Chiffon : 1",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Tracer un rectangle de 140 × 25 mm sur le placage.",
+        "Découper avec des ciseaux robustes ou demander à un adulte d'utiliser un cutter sur tapis de coupe.",
+        "Poncer très légèrement les quatre bords dans le sens du fil.",
+        "Arrondir les deux coins d'une extrémité sur un rayon de 5 mm.",
+        "Appliquer une très fine couche de finition selon l'étiquette du produit et laisser sécher à plat.",
+        "Ne pas utiliser le marque-page avant séchage complet.",
+        "Variation décorative facultative : reprendre le thème « \"Je suis le Pinocchio de l’ébénisterie : quand j’étais loin d’un morceau » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le placage est fragile : soutenir toute la longueur pendant la coupe et ne pas le plier à contre-fil. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Rectangle 140 × 25 mm; coins d'extrémité arrondis R5 mm; épaisseur de placage 0,6 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 25,
+          "label": "Marque-page — 1 pièce"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "\"Je suis le Pinocchio de l’ébénisterie : quand j’étais loin d’un morceau de bois, je m’ennuyais\" : dans cette famille lotoise, il est la cinquième génération d'ébénistes - ladepeche.fr",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUVFxS2lxdEswQ0NLQTlXQk9SNldVY1huaWI1dktmem9UNzQtTy1VdDZoeDlBMENndDFkUG9pelMzOE9oVnNjTlYxZlpGTHBaM2pHX3hqZklMdk1oaDBidjJLckN6b2JjdjBJWWl4bVR0Q3ZPWDh6TXh4SmRCR3VyYWhYaW9EQ3ZfQkxZXzVNSjJicVZGcWlGYW1nSmVXUEpLTV9CbkpCMWlXeC10UXdnN2JsbngtaTZQMEFKVmVoTTJEMmZjdTY0ZEZGOFRhelJIM3RVWnBCYkctRmlhc3FNUDRtZjhPTHlvLWpvX25TU0RzekNiM3VKQ2kxWFdhTWV3OFdlRTg1MlpyemFUSlRaRS05QzJOeEtxczZhelpHQQ?oc=5",
+        "publisher": "ladepeche.fr",
+        "published_at": "2026-12-06T05:01:00+00:00",
+        "discovered_at": "2026-12-06T14:28:30.452507+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-4c80de28eaba46",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Panneau paysage en trois plans — variation : 『マインクラフト』の絵画全種一覧：サイズと作り方・レシピまとめ - games.gg",
+      "tags": [
+        "peinture",
+        "paysage",
+        "acrylique",
+        "inspiration en ligne",
+        "『マインクラフト』の絵画全種一覧：サイズと作り方・レシピまとめ - games.gg"
+      ],
+      "minutes": 100,
+      "level": "Intermédiaire",
+      "time": "1 h 40 + séchage",
+      "age": "Dès 12 ans",
+      "materials": [
+        "Panneau entoilé : 1, 200 × 250 mm",
+        "Acrylique : 5 couleurs, 5 ml chacune",
+        "Pinceaux plats et ronds : 3",
+        "Palette et eau : 1 de chaque"
+      ],
+      "steps": [
+        "Dessiner trois lignes horizontales aux hauteurs 80, 150 et 200 mm depuis le bas.",
+        "Peindre le ciel au-dessus de la première ligne et laisser sécher.",
+        "Peindre les montagnes du plan arrière entre les lignes 80 et 150 mm, avec des tons plus clairs.",
+        "Ajouter un plan de collines entre 150 et 200 mm avec une valeur moyenne.",
+        "Peindre le premier plan sous la ligne des 200 mm avec des tons plus foncés.",
+        "Ajouter quelques silhouettes simples au pinceau fin et laisser sécher complètement.",
+        "Variation décorative facultative : reprendre le thème « 『マインクラフト』の絵画全種一覧：サイズと作り方・レシピまとめ - games.gg » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "La profondeur apparaît quand les formes lointaines sont plus claires et moins détaillées. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Panneau paysage 200 × 250 mm; lignes de plans à 80, 150 et 200 mm depuis le bas.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 200,
+          "height_mm": 250,
+          "label": "Panneau 200 × 250 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 50,
+          "width_mm": 200,
+          "height_mm": 1,
+          "label": "Ligne de plan arrière y=50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 100,
+          "width_mm": 200,
+          "height_mm": 1,
+          "label": "Ligne médiane y=100 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 170,
+          "width_mm": 200,
+          "height_mm": 1,
+          "label": "Ligne premier plan y=170 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "『マインクラフト』の絵画全種一覧：サイズと作り方・レシピまとめ - games.gg",
+        "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQZkNJUHdjM2ZmTlJrYjhCMW9iV3g0ZGJqOGVpQzVrMHFLM3ZDeER6MFlfc3pBLV9BZDU5cHRuNFBIbHBVWjlhdVNNVWNva3ZTcjdjMGZPekw2d0FCeUtrdDNGa1ZsbW5PaEFjYU1BQTlacVkzWThwYkhOWmlYYi00UF9uYndnTDRvRnQ3cTc5N2licUt0ZWRjb0RPYjV2WFhSaHRfQkNmb1lzaFJlODZnSFVNbE1oZDhYWjhvTmZRM1A1NE9pQVhZa1lTRzZtQTZCVWs3dFVMRnloZXNKVkhNV19OM2d1dFVvVWRLMFprNjR4U19hOUJnb2l1bkRLNUVWLWY0eU1SY3ZwQVBLRm5ta0xuRFFIeFE5Y1pXUHFaQXQ4N182X0tac3hYbnNlQ0J1dlVuVlluYmNHS01kRVVSMmlJMmRwYVRQOTM2am1IZlRKM1hxcUg1S29Ic3RzaGhwaEVrWk9USzJBNEd5bWdyazVKdmN1VkV0cW5nanRXUkhmN2NtNkJmcFNCeENJVHBLMm00?oc=5",
+        "publisher": "games.gg",
+        "published_at": "2026-12-05T23:34:07+00:00",
+        "discovered_at": "2026-12-06T14:28:30.453214+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-39723c78d1dea4",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Support photo en pince à linge et bois — variation : lantern — variation : Maine Crafts Association awards Yuri Kobayashi with 2026 Maine Craft Art — variation : 「土木の日いいづかフェス」で橋の木工工作を体験する子ども（県飯塚県土整備事務所提供） - ［福岡県］土木の魅力伝える「絵本」 飯塚県土事務所がH — variation : Simple Wooden Craft Project to Make Tonight - Yahoo",
+      "tags": [
+        "bois",
+        "photo",
+        "pince",
+        "débutant",
+        "inspiration en ligne",
+        "lantern",
+        "maine crafts association awards yuri kobayashi with 2026 maine craft art",
+        "「土木の日いいづかフェス」で橋の木工工作を体験する子ども（県飯塚県土整備事務所提供） - ［福岡県］土木の魅力伝える「絵本」 飯塚県土事務所がh",
+        "simple wooden craft project to make tonight - yahoo"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans; colle chaude sous supervision adulte",
+      "materials": [
+        "Pince à linge en bois : 1",
+        "Petit bloc de bois poncé : 50 × 30 × 15 mm",
+        "Colle à bois : 2 ml",
+        "Peinture acrylique : 5 ml (facultatif)"
+      ],
+      "steps": [
+        "Vérifier que le bloc est poncé et sans écharde.",
+        "Décorer le bloc à la peinture et laisser sécher si nécessaire.",
+        "Déposer une fine ligne de colle à bois sur le côté plat de la pince.",
+        "Coller la pince debout au centre du bloc, ouverture vers le haut.",
+        "Laisser sécher selon l'emballage de la colle, puis glisser une photo dans la pince.",
+        "Variation décorative facultative : reprendre le thème « lantern » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Maine Crafts Association awards Yuri Kobayashi with 2026 Maine Craft Art » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 「土木の日いいづかフェス」で橋の木工工作を体験する子ども（県飯塚県土整備事務所提供） - ［福岡県］土木の魅力伝える「絵本」 飯塚県土事務所がH » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Simple Wooden Craft Project to Make Tonight - Yahoo » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Ne pas mettre de colle dans le mécanisme de la pince; une photo légère tient mieux qu'un carton épais. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Bloc support 50 × 30 × 15 mm; pince à linge standard environ 72 × 10 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 50,
+          "height_mm": 30,
+          "label": "Bloc support — 1 pièce"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 65,
+          "y_mm": 0,
+          "width_mm": 72,
+          "height_mm": 10,
+          "label": "Pince — repère d'encombrement"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Simple Wooden Craft Project to Make Tonight - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0hkS054S1p6S3RScFlpeTQxdGFWTUthSUd1UjI5M3NUejlmYXktc2NnNVZDWnMwMk9vclh1di1Sd29DUVJFNlFGcGRLRlNWZWU0YXlvM1puNnFibWlGcnkxa3BxbHdnTDF4dTR5My03eERlWXMyY2JVOHpEYWtkWkNDRHNpRjNLLUZzWW5NQ2VKSGM?oc=5",
+        "publisher": "Yahoo",
+        "published_at": "2026-12-05T20:00:00+00:00",
+        "discovered_at": "2026-12-06T14:28:30.453807+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-0467127ec52e7a",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Maquette Terre-Lune pour visualiser les phases — variation : El municipio ideal para recorrer a pie sus 7 'Aldeas de Navidad' y su gr — variation : Artesanía, gastronomía y tradición en las ferias de Navidad de Balaguer",
+      "tags": [
+        "astronomie",
+        "Terre",
+        "Lune",
+        "maquette",
+        "inspiration en ligne",
+        "el municipio ideal para recorrer a pie sus 7 'aldeas de navidad' y su gr",
+        "artesanía, gastronomía y tradición en las ferias de navidad de balaguer"
+      ],
+      "minutes": 95,
+      "level": "Intermédiaire",
+      "time": "1 h 35",
+      "age": "Dès 12 ans; LED basse tension",
+      "materials": [
+        "Carton base : 300 × 200 mm",
+        "Boule légère de 30 mm : 1",
+        "Boule de 100 mm : 1",
+        "Tige bois : 250 mm",
+        "Lampe LED froide : 1",
+        "Peinture : 3 couleurs",
+        "Pâte adhésive : 1 morceau"
+      ],
+      "steps": [
+        "Fixer la boule de 100 mm sur la base pour représenter la Terre et la boule de 30 mm sur la tige comme Lune.",
+        "Placer une LED froide à environ 250 mm de la Terre pour représenter le Soleil; ne pas utiliser de flamme.",
+        "Dans une pièce assombrie, tenir la maquette de Lune à hauteur de la Terre et la déplacer autour d'elle.",
+        "Observer la partie éclairée depuis la position de la Terre à huit positions de la Lune.",
+        "Dessiner sur la base les huit apparences observées et leur position orbitale.",
+        "Écrire que la maquette n'est pas à l'échelle des diamètres ni des distances.",
+        "Variation décorative facultative : reprendre le thème « El municipio ideal para recorrer a pie sus 7 'Aldeas de Navidad' y su gr » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Artesanía, gastronomía y tradición en las ferias de Navidad de Balaguer » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "La phase vient de la portion éclairée visible depuis la Terre; ne pas confondre avec l'ombre de la Terre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Base 300 × 200 mm; Terre Ø 100 mm; Lune Ø 30 mm; tige 250 mm; distance de démonstration 250 mm, non à l'échelle réelle.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 200,
+          "label": "Base de démonstration"
+        },
+        {
+          "type": "circle",
+          "x_mm": 100,
+          "y_mm": 50,
+          "diameter_mm": 100,
+          "label": "Terre — maquette Ø 100 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 230,
+          "y_mm": 85,
+          "diameter_mm": 30,
+          "label": "Lune — maquette Ø 30 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Artesanía, gastronomía y tradición en las ferias de Navidad de Balaguer y Àger - Segre.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmkyRlB6OWo5d0VuYkdHU1g4UUhoRzZlMDZfTVc1LW90SVZ2eExCd1hHd1hjUHBUSnJUY3ZhcTc5QXZlUl9SMTAxa1FsWHJ5b3JKc3FsLWJveTdadjVfbDRKX0JsVDZfSTRva3g0bXAzTnpGY1U4VklFR0lvT1dXbVdyR2hjdlJWMGtoUHJXQnYwUHN0X01JMTJhc1RJaG5va1NVTWI5UmU1cVFfSHVzNWNMT2xyZHpVOExuYUtseGJCVDNuemYxVVFn?oc=5",
+        "publisher": "Segre.com",
+        "published_at": "2026-12-05T04:18:39+00:00",
+        "discovered_at": "2026-12-06T14:28:30.454923+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-89e8c72a4c65fb",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : El mercadillo de Navidad vuelve a Las Rozas con puestos de artesanía y g",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "el mercadillo de navidad vuelve a las rozas con puestos de artesanía y g"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo de Navidad vuelve a Las Rozas con puestos de artesanía y g » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El mercadillo de Navidad vuelve a Las Rozas con puestos de artesanía y gastronomía - InfoLasRozas.com",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3lXNnFSM1ZBaGN0X1NxeVV3RGpId3AyX04yekdZZkFKRGNUUDBoR1BGYlBmVUdaMGY4Ukh4dmJTSzd2U003V1hkaGRBb3ZfeDJtd3ZNcTQ1dTFCcmdYWnJvNHpEZHVPOUNSbmZvWXJiaVNnaEtHNG1oemtWVWJ3czcyUnVhOHhvRWduRUlCRkRRY2d0NGtHcXJHNUREWGdmU1JjellYWDMwZG9FcEtYQXZOajEzMzdrWExfZktWQ205bVhPUHpxR0cyWV80ajVRUENKeGZMQ19QUGFQU0E?oc=5",
+        "publisher": "InfoLasRozas.com",
+        "published_at": "2026-12-02T10:03:00+00:00",
+        "discovered_at": "2026-12-06T14:28:30.458178+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
