@@ -18192,6 +18192,420 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-6d01de2c9dff9d",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Portfolio d'observation du ciel sur quatre semaines — variation : Gastronomía, artesanía y actividades infantiles en este mercado navideño",
+      "tags": [
+        "astronomie",
+        "portfolio",
+        "observation",
+        "carnet",
+        "inspiration en ligne",
+        "gastronomía, artesanía y actividades infantiles en este mercado navideño"
+      ],
+      "minutes": 130,
+      "level": "Confirmé",
+      "time": "2 h 10 pour préparer le portfolio, observations réparties sur 4 semaines",
+      "age": "Dès 15 ans",
+      "materials": [
+        "Classeur A5 : 1",
+        "Fiches A5 : 12",
+        "Papier calque : 4 feuilles A5",
+        "Crayon HB : 1",
+        "Crayons de couleur : 6",
+        "Règle : 1",
+        "Pochettes transparentes : 4"
+      ],
+      "steps": [
+        "Préparer quatre fiches hebdomadaires avec les champs date, heure, lieu, météo et durée d'observation.",
+        "Tracer sur chaque fiche un cercle d'horizon de 100 mm et une rose des directions adaptée au lieu choisi.",
+        "Ajouter huit fiches d'objets observés avec un cadre de dessin de 80 × 100 mm.",
+        "Insérer un calque par semaine pour superposer les relevés et comparer les positions.",
+        "Lors des observations, noter uniquement ce qui est vu ou identifié avec une source fiable.",
+        "À la fin du mois, classer les fiches et écrire une courte synthèse des changements constatés.",
+        "Variation décorative facultative : reprendre le thème « Gastronomía, artesanía y actividades infantiles en este mercado navideño » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Noter aussi les soirées nuageuses ou sans observation; cela évite de confondre absence de visibilité et absence d'un objet céleste. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Portfolio A5; 4 fiches hebdomadaires + 8 fiches d'objets; cadre 80 × 100 mm; horizon Ø 100 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 148,
+          "height_mm": 210,
+          "label": "Fiche A5 — préparer 12"
+        },
+        {
+          "type": "circle",
+          "x_mm": 24,
+          "y_mm": 15,
+          "diameter_mm": 100,
+          "label": "Carte d'horizon Ø 100 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 15,
+          "y_mm": 125,
+          "width_mm": 80,
+          "height_mm": 65,
+          "label": "Cadre de dessin — 8 fiches objet"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Gastronomía, artesanía y actividades infantiles en este mercado navideño a 10 minutos de Vigo - El Español",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZVRqZlU1NGpncGpYVFBOa0F1Z0czck81ek80U1RZR2JsWDcyNUhkem00RlZSeFhXdk1fVGpZeHRybWNOZjVDOUhoQzh3QlRlaXFmR3dOYm1fTzNfaUdyMUFCME1Ub2dESDI1TVcxeUU5cS1iT0tDeWZZdzd0TWtRdU12bHltMElDZG5lOHNpVGZnd3hFaEhFY2FrM0VPUk5NbU5mY2F6aG5sVEl3by1hX0ItYjJJeTdDR3E1Xzc5VDZKVkYzQ3lrVnpIQnhIY3dYQ1NTNWl4OWUxTHZtazc4dldid9IB6AFBVV95cUxQNXVOOGstUFhBMDlrS2xudWVOWXlFNjhyVmFQVEExTU9lSm5sS1RmRllZemJvVjhoWkgzel9ha2plajJ5Y21SLVZFZFN6YUxIMjQ0RGIzVkpidjI4TjJROWZlTlhpOHhHcmpCcFl0NlZXckpLZGFVOXhZWF9rcXctdHpnbFFtWmtzTFJLenhKQXB4aktyWUVTdGdNLVJMSHQ5T3FKM3hNNVEyajRocjlPS0pjZ0pyWjI1Qjd1ckgxaHptWTB4bFNjb2RuVk5TTmI3MkpLMmVwTzM0NWNjbVdaTTFWa3FEZmVa?oc=5",
+        "publisher": "El Español",
+        "published_at": "2026-12-07T15:44:01+00:00",
+        "discovered_at": "2026-12-07T17:07:19.710699+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-ac8f4791a59503",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a — variation : La plaza Alta inaugura su mercado navideño con diez puestos de artesanía — variation : El Parque Grande de Zaragoza estrena un Mercado Gourmet con gastronomía,",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "la fira del moniato vuelve a albal este fin de semana con gastronomía, a",
+        "la plaza alta inaugura su mercado navideño con diez puestos de artesanía",
+        "el parque grande de zaragoza estrena un mercado gourmet con gastronomía,"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La plaza Alta inaugura su mercado navideño con diez puestos de artesanía » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El Parque Grande de Zaragoza estrena un Mercado Gourmet con gastronomía, » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El Parque Grande de Zaragoza estrena un Mercado Gourmet con gastronomía, música y artesanía: \"Para todas las edades\" - COPE",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmtzLTRSVTl3bTc4Qnp2Qi1yQW51b3JkVjV3TmV0V0hlQTN5QWxvbGhuc210dEo4cFM3WHNWLWJrSmxXTEhTeUFGakwzM2ZKQjhhaTQ3RmZZQ0VkVEp0NFFHREk4OUg5RmZTM2FMNm5xZ3hGaXdxblZTamU1Uy15TUZqeEVhU3dyM2xoaHNBMUN2T01faUZaMWJTeUc0RXpKc1oxUG5ta3dOeDR6UnROcXdjOW5vQXhVd2wySmUzZnVmcFV0aHNFUTBvYjkxRDVYWGpRYnNfa0dIYlY0X2JQekIzQUNmcGNtN3FYRkZtT2sxWWx2c1NJS09SbVlfM1XSAYQCQVVfeXFMUEJtMU1aVTN0REJFZ3Aybkt6SW0zYkltaEkwenQtdGNyOW12WnBXZm1wc245N1VicTNFVUlrUzZsUDg0a1BhMS1ZM3JtRVRhSV9ZZlRGRWZ5TW5WYUVKM2ZrYkhIS2pPQ3k0WGxLTDU5N2V5cFhnODdublVKVk5LZWJxVXprMzgxSW9qcnU3T1JtUGRncWdZSXBjVERVUlRtUkREdjhWWjNiNEQxamxvNktMY0xmanlCdzVzcTFLTDNJZWhPZHR5bjRhM0hNT3NhcFJ1ZU92QUwyR0xuM09ZRDdIRlAzdDV3MHlPNEd0bkVrVnMtRHJzY1BuTk9JZUp2QVBaUXY?oc=5",
+        "publisher": "COPE",
+        "published_at": "2026-12-07T10:47:06+00:00",
+        "discovered_at": "2026-12-07T17:07:19.711758+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-ebbbaa9b4073d7",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Cadre de miroir décoré de motifs répétitifs — variation : coração — variation : Barx da la bienvenida a la Navidad con un mercado de artesanía, gastrono",
+      "tags": [
+        "décoration",
+        "miroir",
+        "cadre",
+        "motif",
+        "inspiration en ligne",
+        "coração",
+        "barx da la bienvenida a la navidad con un mercado de artesanía, gastrono"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 14 ans; miroir incassable recommandé",
+      "materials": [
+        "Miroir acrylique : 100 × 150 mm",
+        "Carton rigide : 180 × 230 mm",
+        "Papier décoratif : 2 feuilles A5",
+        "Colle adaptée : 5 ml",
+        "Règle : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une ouverture de 100 × 150 mm au centre du carton, avec une marge de cadre de 40 mm.",
+        "Découper l'ouverture en arrondissant légèrement les angles.",
+        "Découper des motifs répétés dans le papier décoratif et les coller sur la face du cadre.",
+        "Fixer le miroir acrylique au dos avec une colle compatible, en laissant le film protecteur jusqu'au séchage.",
+        "Coller au dos une bande de carton de 20 × 150 mm comme pied chevalet, en laissant une charnière souple de 10 mm.",
+        "Retirer le film protecteur et vérifier la stabilité du cadre sur une table.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Barx da la bienvenida a la Navidad con un mercado de artesanía, gastrono » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un miroir acrylique léger et une colle explicitement compatible avec ce matériau. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre extérieur 180 × 230 mm; ouverture intérieure centrée 100 × 150 mm; marge 40 mm; pied 20 × 150 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 230,
+          "label": "Contour extérieur du cadre"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 40,
+          "y_mm": 40,
+          "width_mm": 100,
+          "height_mm": 150,
+          "label": "Ouverture miroir"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 240,
+          "width_mm": 20,
+          "height_mm": 150,
+          "label": "Pied chevalet"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Barx da la bienvenida a la Navidad con un mercado de artesanía, gastronomía y decoración - Onda Naranja Cope",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbjBmcGVZZEh0eHQ2M3FpUEQzcFc1WlRrX2h4S3kyd1JRd1BkVDRvMy1rOFFFek5Tc0gydnctY1p5eXEzYzNtRk1uZnFNVERJLWE0ak82YVR6bDlfTm04ejhObXZudmdBYmEwX2p5Q0JWSElaRUFpRUlTMmYzRjVJRFR6TTJUVUhQcmVWYmMwOG1iVWd4Xy01N0s3OHJ1emtYaGJsQWNwMndLRG5kN2FjVHFFaFI5ZGR2emFRamFwUDY?oc=5",
+        "publisher": "Onda Naranja Cope",
+        "published_at": "2026-12-07T09:18:59+00:00",
+        "discovered_at": "2026-12-07T17:07:19.712100+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-crochet-256dfd95feb499",
+      "family_id": "crochet",
+      "kind": "project",
+      "category": "crochet",
+      "title": "Sac filet réutilisable — variation : 「FUGGLER」ハンドメイドキット発売、かぎ針編みポーチとキーホルダーが登場 - マイナビニュース",
+      "tags": [
+        "crochet",
+        "sac",
+        "filet",
+        "inspiration en ligne",
+        "「fuggler」ハンドメイドキット発売、かぎ針編みポーチとキーホルダーが登場 - マイナビニュース"
+      ],
+      "minutes": 55,
+      "level": "Intermédiaire",
+      "time": "55 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Coton solide : 150 m",
+        "Crochet 5 mm : 1",
+        "Aiguille à laine : 1"
+      ],
+      "steps": [
+        "Monter 40 mailles en l'air et fermer en rond sans torsion.",
+        "Crocheter 4 tours de mailles serrées pour le fond.",
+        "Tour suivant : faire 1 maille serrée, 5 mailles en l'air, sauter 3 mailles, répéter pour obtenir 10 arches.",
+        "Aux tours suivants, faire 1 maille serrée dans chaque arche et 5 mailles en l'air; continuer jusqu'à 200 mm de hauteur.",
+        "Faire 3 tours de mailles serrées pour la bordure supérieure.",
+        "Former deux anses de 120 mm en mailles en l'air, les fixer par des mailles coulées et rentrer les fils.",
+        "Variation décorative facultative : reprendre le thème « 「FUGGLER」ハンドメイドキット発売、かぎ針編みポーチとキーホルダーが登場 - マイナビニュース » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le filet s'étire sous le poids; garder le sac peu profond pour les objets lourds. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Corps en tube Ø 160 mm × 200 mm de haut; deux anses de 120 mm de longueur, écartées de 80 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 160,
+          "label": "Fond Ø 160 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 180,
+          "y_mm": 0,
+          "width_mm": 160,
+          "height_mm": 200,
+          "label": "Corps déroulé 160 × 200 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "「FUGGLER」ハンドメイドキット発売、かぎ針編みポーチとキーホルダーが登場 - マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LZkVpc0l6Yk1xM0xqaGFRTUNQYzVCVVFBZWJWeDh2WDJCYlN4TmtGS3lPcFV1M3RUbnlOQ3h0Vmd4cElhY015NHJVU1ZKY3k1MTFNdXRJcThuRjJ5?oc=5",
+        "publisher": "マイナビニュース",
+        "published_at": "2026-12-07T03:38:31+00:00",
+        "discovered_at": "2026-12-07T17:07:19.712924+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-ca43ff1c73e449",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Lanterne décorative pour LED à pile — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch",
+      "tags": [
+        "papier",
+        "lanterne",
+        "décoration",
+        "LED",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch"
+      ],
+      "minutes": 75,
+      "level": "Débutant",
+      "time": "1 h 15",
+      "age": "Dès 8 ans; LED uniquement",
+      "materials": [
+        "Carton 160 g/m² : 1 feuille A3",
+        "Papier calque : 1 feuille A4",
+        "Colle : 5 ml",
+        "Règle : 1",
+        "Ciseaux : 1 paire",
+        "LED à pile : 1"
+      ],
+      "steps": [
+        "Découper un rectangle de 297 × 180 mm.",
+        "Tracer les plis verticaux à 72, 144, 216 et 288 mm; les 9 mm restants forment la languette.",
+        "Découper dans chaque panneau une fenêtre de 46 × 80 mm, centrée et à 20 mm du haut.",
+        "Coller au dos des fenêtres des morceaux de calque de 60 × 94 mm.",
+        "Marquer les plis, coller la languette et fermer le prisme carré.",
+        "Poser sur une surface stable et utiliser uniquement une LED à pile; jamais de bougie.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Éloigner le papier de toute flamme; la lanterne est exclusivement conçue pour une LED froide à pile. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Corps 297 × 180 mm; 4 panneaux de 72 × 180 mm et languette 9 mm; fenêtre 46 × 80 mm par panneau.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 297,
+          "height_mm": 180,
+          "label": "Corps — plis à 72, 144, 216 et 288 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 13,
+          "y_mm": 20,
+          "width_mm": 46,
+          "height_mm": 80,
+          "label": "Fenêtre — reporter au centre de chaque face"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQU5HaHZSMnpPcmVNR05YWkVGSVZRMEFOOV9XcG9EdGg2ekZZZXVObHNiMENfMHBxU0lMeTE0TmVySkE3OWdUeEFtS21SVnlrZTQxeGRtM2JDT1RlM3hTNlhqUVRsX2N2VElldzY1OU9oRnltVFJYUjNqM1NqeWhGR2JoMEpHdkxNbHZrSUViYzNWTWN3STlmYVB0THItcU1ueThwaFZtcWNsdEU?oc=5",
+        "publisher": "Choose Chicago",
+        "published_at": "2026-12-06T22:18:52+00:00",
+        "discovered_at": "2026-12-07T17:07:19.713354+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-805ee038c9bfc7",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Carte peinte en lavis — variation : Manzanares El Real celebra su IV Feria de Bellas Artes y Manualidades co — variation : 園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル",
+      "tags": [
+        "peinture",
+        "carte peinte en lavis",
+        "inspiration en ligne",
+        "manzanares el real celebra su iv feria de bellas artes y manualidades co",
+        "園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 12 ans; adapter l’outil et la supervision à l’âge et aux consignes du matériel.",
+      "materials": [
+        "Papier aquarelle 150×100 mm",
+        "aquarelle 3 couleurs",
+        "pinceau rond 1",
+        "eau 1 godet"
+      ],
+      "steps": [
+        "Tracer une marge de 10 mm; humidifier la zone centrale; poser trois lavis en bandes de 25 mm; laisser les couleurs se joindre sans frotter; sécher à plat.",
+        "Mesurer et reporter le gabarit principal de 100 × 70 mm sur le support; vérifier les angles droits et les marges.",
+        "Réaliser d’abord un essai sur une chute ou une zone discrète, puis suivre la séquence de fabrication sans sauter le séchage ou l’assemblage.",
+        "Contrôler la symétrie et les dimensions finales à la règle; corriger les petits écarts avant la finition.",
+        "Nettoyer le poste, laisser sécher ou refroidir selon le matériau, puis vérifier que les éléments sont solidement fixés.",
+        "Variation décorative facultative : reprendre le thème « Manzanares El Real celebra su IV Feria de Bellas Artes y Manualidades co » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Faire un essai à blanc avant le collage, la couture ou la finition définitive; mesurer deux fois avant la coupe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Gabarit principal rectangulaire 100 × 70 mm, échelle 1:1; reporter les dimensions indiquées dans les étapes et ajouter les marges spécifiées par le projet.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 70,
+          "label": "Gabarit 1:1 100 × 70 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tUEZhR2dUT1dsbzJQODRkSkIwb0d5TDJCb1lnQWxTYW1uUnNXUjNFYkNlX05OZmg5SklCQmZSME9kSWFLU1VpYW5xMDUxcDRvLS15UDBPaVdWcDZnRHRn?oc=5",
+        "publisher": "奈良新聞デジタル",
+        "published_at": "2026-12-06T21:00:00+00:00",
+        "discovered_at": "2026-12-07T17:07:19.713505+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

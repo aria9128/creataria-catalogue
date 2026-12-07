@@ -6,13 +6,13 @@
   "minimum_creations_per_family": 5,
   "family_counts": {
     "couture": 15,
-    "crochet": 11,
+    "crochet": 12,
     "tricot": 14,
     "broderie": 12,
-    "papier": 16,
+    "papier": 17,
     "bois": 27,
     "dessin": 10,
-    "peinture": 18,
+    "peinture": 19,
     "origami": 9,
     "scrapbooking": 10,
     "bijoux": 11,
@@ -23,11 +23,11 @@
     "cuisine_creative": 12,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 30,
+    "decoration": 31,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 29,
+    "astronomie": 31,
     "echecs": 9
   },
   "cells": [
@@ -174,7 +174,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "crochet-intermediaire-moyen-sac-filet"
+        "crochet-intermediaire-moyen-sac-filet",
+        "robot-crochet-256dfd95feb499"
       ],
       "status": "complete"
     },
@@ -435,7 +436,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "papier-debutant-long-lanterne",
-        "robot-papier-889d87d244805b"
+        "robot-papier-889d87d244805b",
+        "robot-papier-ca43ff1c73e449"
       ],
       "status": "complete"
     },
@@ -710,7 +712,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "peinture-débutant-under_30-1",
-        "robot-peinture-0dbab1c5f394cb"
+        "robot-peinture-0dbab1c5f394cb",
+        "robot-peinture-805ee038c9bfc7"
       ],
       "status": "complete"
     },
@@ -1813,7 +1816,8 @@
         "robot-decoration-99829b31f01488",
         "robot-decoration-7c616c04d9ca92",
         "robot-decoration-2d51f08adc3b37",
-        "robot-decoration-e8576e9dcac892"
+        "robot-decoration-e8576e9dcac892",
+        "robot-decoration-ebbbaa9b4073d7"
       ],
       "status": "complete"
     },
@@ -2193,7 +2197,8 @@
         "robot-astronomie-8d2801861ced57",
         "robot-astronomie-87387dab3ed6c8",
         "robot-astronomie-d9a8128b3b66bc",
-        "robot-astronomie-89e8c72a4c65fb"
+        "robot-astronomie-89e8c72a4c65fb",
+        "robot-astronomie-ac8f4791a59503"
       ],
       "status": "complete"
     },
@@ -2205,7 +2210,8 @@
       "creation_ids": [
         "astro-confirme-long-atlas-personnel",
         "robot-astronomie-4b38b90f1f13b6",
-        "robot-astronomie-3cb17c58a502d8"
+        "robot-astronomie-3cb17c58a502d8",
+        "robot-astronomie-6d01de2c9dff9d"
       ],
       "status": "complete"
     },
