@@ -5,8 +5,8 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 15,
-    "crochet": 12,
+    "couture": 16,
+    "crochet": 13,
     "tricot": 14,
     "broderie": 12,
     "papier": 17,
@@ -23,7 +23,7 @@
     "cuisine_creative": 12,
     "recyclage": 10,
     "jeux": 9,
-    "decoration": 31,
+    "decoration": 32,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
@@ -81,7 +81,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "sachet-couture",
-        "robot-couture-ac22645aad7c4c"
+        "robot-couture-ac22645aad7c4c",
+        "robot-couture-6db3e9a913e148"
       ],
       "status": "complete"
     },
@@ -175,7 +176,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "crochet-intermediaire-moyen-sac-filet",
-        "robot-crochet-256dfd95feb499"
+        "robot-crochet-256dfd95feb499",
+        "robot-crochet-ed9ce14f2d354f"
       ],
       "status": "complete"
     },
@@ -1731,7 +1733,8 @@
         "robot-decoration-7171c308765b51",
         "robot-decoration-dcfc662cfcd0c8",
         "robot-decoration-0b07002ebde3e6",
-        "robot-decoration-25a02a6c636ae1"
+        "robot-decoration-25a02a6c636ae1",
+        "robot-decoration-978f3d1f83cc26"
       ],
       "status": "complete"
     },
