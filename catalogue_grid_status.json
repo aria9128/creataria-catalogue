@@ -9,25 +9,25 @@
     "crochet": 13,
     "tricot": 14,
     "broderie": 12,
-    "papier": 17,
+    "papier": 18,
     "bois": 27,
     "dessin": 10,
     "peinture": 19,
     "origami": 9,
     "scrapbooking": 10,
     "bijoux": 11,
-    "modelage": 11,
+    "modelage": 12,
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
     "cuisine_creative": 12,
-    "recyclage": 10,
+    "recyclage": 11,
     "jeux": 9,
-    "decoration": 32,
+    "decoration": 33,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 31,
+    "astronomie": 33,
     "echecs": 9
   },
   "cells": [
@@ -439,7 +439,8 @@
       "creation_ids": [
         "papier-debutant-long-lanterne",
         "robot-papier-889d87d244805b",
-        "robot-papier-ca43ff1c73e449"
+        "robot-papier-ca43ff1c73e449",
+        "robot-papier-9a92eb3e389d48"
       ],
       "status": "complete"
     },
@@ -1137,7 +1138,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "modelage-intermediaire-long-relief"
+        "modelage-intermediaire-long-relief",
+        "robot-modelage-49fa128dbbed20"
       ],
       "status": "complete"
     },
@@ -1576,7 +1578,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "recyclage-intermédiaire-under_30-4"
+        "recyclage-intermédiaire-under_30-4",
+        "robot-recyclage-b6dce2b9749a05"
       ],
       "status": "complete"
     },
@@ -1734,7 +1737,8 @@
         "robot-decoration-dcfc662cfcd0c8",
         "robot-decoration-0b07002ebde3e6",
         "robot-decoration-25a02a6c636ae1",
-        "robot-decoration-978f3d1f83cc26"
+        "robot-decoration-978f3d1f83cc26",
+        "robot-decoration-edf7685f6dc57b"
       ],
       "status": "complete"
     },
@@ -2138,7 +2142,9 @@
         "robot-astronomie-decf99d2a68a10",
         "robot-astronomie-230a2d65538dc9",
         "robot-astronomie-87af837639498c",
-        "robot-astronomie-da3ebdf60152f2"
+        "robot-astronomie-da3ebdf60152f2",
+        "robot-astronomie-8dd7fe13ce9fcd",
+        "robot-astronomie-64f93ebbfd34c3"
       ],
       "status": "complete"
     },
