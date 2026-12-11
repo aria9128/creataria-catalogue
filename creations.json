@@ -19233,6 +19233,354 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-e90aaa1f612a0c",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Carte pop-up à boîte centrale — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch — variation : christmas",
+      "tags": [
+        "papier",
+        "carte",
+        "pop-up",
+        "pliage",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch",
+        "christmas"
+      ],
+      "minutes": 80,
+      "level": "Intermédiaire",
+      "time": "1 h 20",
+      "age": "Dès 11 ans",
+      "materials": [
+        "Carte 200 g/m² : 1 feuille A4",
+        "Papier décoratif : 1 feuille A5",
+        "Colle : 1",
+        "Règle : 1",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Plier la feuille A4 en deux dans la largeur.",
+        "Au centre du pli, tracer deux fentes de 40 mm, parallèles, espacées de 30 mm et perpendiculaires au pli.",
+        "Découper les fentes et pousser la languette vers l'intérieur en marquant ses deux côtés.",
+        "Ouvrir puis fermer lentement la carte pour contrôler la boîte en relief.",
+        "Coller un motif de 50 × 30 mm sur la face avant de la boîte mobile.",
+        "Décorer la couverture sans mettre de colle sur la charnière.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « christmas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester le mécanisme sur une chute avant de découper la carte définitive. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carte ouverte 210 × 148 mm; fentes 40 mm séparées de 30 mm; boîte en relief 30 × 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 210,
+          "height_mm": 148,
+          "label": "Carte ouverte — pli central à 105 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 90,
+          "y_mm": 54,
+          "width_mm": 30,
+          "height_mm": 40,
+          "label": "Languette centrale entre les deux fentes"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Wappapello Christmas craft fair to feature vendors, Santa an... - Dexter Statesman",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmcxeFd6UUdmRm9XbGVnS0w5TV9BZG1LT1ZEUkxQS3V6WTZ3QzlpZUlMbncxY3dqb1NiWnlIRW9mLXZEeGpJeDVGU21CREh0aFFib1FGdGVHeWNRdmlHZTkzNVloZGhwd3RYdFZLTW1sbGRldTNuVXl5am0zNzB0cVpHSjFxZVhkTi1GTnJpejcwQUJTTDJUbnZTM3RLdGllS25oaUFHbXdjQVY5T0NZWFIxak1Id2pE?oc=5",
+        "publisher": "Dexter Statesman",
+        "published_at": "2026-12-11T14:29:11+00:00",
+        "discovered_at": "2026-12-11T22:02:09.146954+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-cuisine_creative-18bcb94d2eed21",
+      "family_id": "cuisine_creative",
+      "kind": "project",
+      "category": "cuisine_creative",
+      "title": "Bâtonnets glacés au yaourt et fruits — variation : 料理もグリーンもDIY。くらしのぜんぶを繋ぐオンラインコミュニティ「CAINZ DIY Square」が歩んだ5年間（澁谷慶子さん・日野上紗貴さ — variation : “ホテルみたい”DIYした自宅を公開・ヒロシ(54)部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!」",
+      "tags": [
+        "cuisine créative",
+        "yaourt",
+        "fruits",
+        "glacé",
+        "inspiration en ligne",
+        "料理もグリーンもdiy。くらしのぜんぶを繋ぐオンラインコミュニティ「cainz diy square」が歩んだ5年間（澁谷慶子さん・日野上紗貴さ",
+        "“ホテルみたい”diyした自宅を公開・ヒロシ(54)部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!」"
+      ],
+      "minutes": 150,
+      "level": "Débutant",
+      "time": "30 min de préparation + 2 h au congélateur",
+      "age": "Dès 6 ans; adulte pour la découpe et le congélateur",
+      "materials": [
+        "Yaourt nature pasteurisé : 300 g",
+        "Fraises : 100 g",
+        "Mangue : 100 g",
+        "Miel : 15 g (facultatif, jamais pour les moins d'un an)",
+        "Moules à glace : 6",
+        "Bâtonnets : 6",
+        "Mixeur : 1 facultatif"
+      ],
+      "steps": [
+        "Se laver les mains et rincer les fruits; un adulte coupe la mangue et les fraises en morceaux.",
+        "Mélanger 300 g de yaourt avec 15 g de miel si désiré; omettre le miel pour les enfants de moins d'un an.",
+        "Répartir les fruits dans six moules de 80 ml, puis verser le yaourt sans dépasser la ligne de remplissage.",
+        "Insérer les bâtonnets et fermer les moules.",
+        "Placer au congélateur sur une surface plane pendant au moins 2 heures ou jusqu'à solidification complète.",
+        "Démouler au moment de servir; remettre immédiatement les portions non servies au froid et suivre les indications du fabricant des moules.",
+        "Variation décorative facultative : reprendre le thème « 料理もグリーンもDIY。くらしのぜんぶを繋ぐオンラインコミュニティ「CAINZ DIY Square」が歩んだ5年間（澁谷慶子さん・日野上紗貴さ » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « “ホテルみたい”DIYした自宅を公開・ヒロシ(54)部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!」 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Vérifier les allergies aux produits laitiers; les bâtonnets et morceaux de fruits sont à adapter à l'âge des enfants. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "6 moules de 80 ml; remplissage sous la limite indiquée par le fabricant; fruits en morceaux de 8 à 10 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 25,
+          "height_mm": 100,
+          "label": "Moule bâtonnet indicatif — répéter 6"
+        },
+        {
+          "type": "circle",
+          "x_mm": 5,
+          "y_mm": 5,
+          "diameter_mm": 8,
+          "label": "Morceau de fruit — dés de 8 à 10 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "“ホテルみたい”DIYした自宅を公開・ヒロシ(54)部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!」などの反響 - ABEMA",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EcFVaOFJOWTJ0bzV6NExqQnpUeUJBcGVQZ1hGTVpQNk5WV2QwTFFrMDNQMDUzNWMtSjZQTWVoeXByc21xTVg5WV81VmJxZzhNV3pleU55NUd0V0pi?oc=5",
+        "publisher": "ABEMA",
+        "published_at": "2026-12-11T13:04:56+00:00",
+        "discovered_at": "2026-12-11T22:02:09.147334+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-f57d25d2865336",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Carte personnelle d'une constellation observée — variation : Benalauría celebra el fin de semana su XXVII Feria de Artesanía y Gastro — variation : Guadajira celebrará un portal viviente con música, artesanía y gastronom",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "carte",
+        "dessin",
+        "inspiration en ligne",
+        "benalauría celebra el fin de semana su xxvii feria de artesanía y gastro",
+        "guadajira celebrará un portal viviente con música, artesanía y gastronom"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 13 ans",
+      "materials": [
+        "Carte noire : 100 × 150 mm",
+        "Crayon blanc : 1",
+        "Règle : 1",
+        "Atlas du ciel adapté au lieu : 1",
+        "Feutre fin : 1"
+      ],
+      "steps": [
+        "Choisir une constellation visible depuis le lieu et à la date de l'observation dans un atlas adapté à l'hémisphère.",
+        "Tracer un cadre de 80 × 120 mm sur la carte noire.",
+        "Reporter les étoiles les plus brillantes sous forme de points de tailles différentes, sans ajouter d'étoiles absentes de la carte de référence.",
+        "Relier les points uniquement selon le tracé choisi dans l'atlas.",
+        "Inscrire le nom de l'atlas, la date et le lieu au dos.",
+        "Comparer la carte dessinée au ciel observé lors d'une nuit claire.",
+        "Variation décorative facultative : reprendre le thème « Benalauría celebra el fin de semana su XXVII Feria de Artesanía y Gastro » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Guadajira celebrará un portal viviente con música, artesanía y gastronom » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Les constellations visibles changent selon l'hémisphère, la saison et l'heure; utiliser une carte locale à la date choisie. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carte 100 × 150 mm; cadre d'observation 80 × 120 mm; les positions sont reportées depuis une carte adaptée au lieu.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 150,
+          "label": "Carte de constellation"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 10,
+          "y_mm": 15,
+          "width_mm": 80,
+          "height_mm": 120,
+          "label": "Zone de tracé"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Guadajira celebrará un portal viviente con música, artesanía y gastronomía el 19 de diciembre - Ventana Digital",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUkR5UmdUMU1Oa0FBamVOaEFNR3ZLYWU5cWQxdDFfNWFTUWR2UW1Jb3drYnJxZU5Nb0VaRi04a0dtV1JLUTFLSlVFdlVFVnpyODg3TWIwY3htY0NyTHVXbVVfekhBQURFdzloMHU5QlVDekdaa05EN0dqbkg5S1dWVXg3MHgtd29kMnc1R09YT3A1MUNvV04zdFlQSldOcXZTbzBQQVFMZVNBUEVnVm9pdlo5QzFEWUpqdWRxYg?oc=5",
+        "publisher": "Ventana Digital",
+        "published_at": "2026-12-11T12:00:40+00:00",
+        "discovered_at": "2026-12-11T22:02:09.147604+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-c8fc302e406149",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a — variation : La Feira do Mel de Montaña de Muras aunará este sábado 21 en O Viveiró g — variation : Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "la fira del moniato vuelve a albal este fin de semana con gastronomía, a",
+        "la feira do mel de montaña de muras aunará este sábado 21 en o viveiró g",
+        "tías inaugura la iv muestra de artesanía por navidad con alrededor de 50"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La Feira do Mel de Montaña de Muras aunará este sábado 21 en O Viveiró g » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50 casetas, música, gastronomía y talleres - Cadena SER",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWUVUa1FZWEVYdDUzOG9BZjhpbnNvbkRZc1F2WVNZZzIwa0NwTmFILUJQMFdERWZEbkJfRUhtWHkyT1NjYXZtN0FIdkNVUkVCSXE0WFdqRDZtT2VNZE1WRzRtdmpjTDRVck15RnlxTzhPbXhxaThYZXowOUpqQTNDNklUSklKSzJZRlA1T1pzYUxmcmV1RGtYaTU5ZUtHVGM2djlNdGFxcS1vSmhjcXlWV0JKNy15UTd1RU1obkQ4cW9wWWpuOXp5WDZYdl9wUUJfLXlXNGxFemNybU1nVFF3YUdNd3RYdHZ5U3ZyY21tXzRwVnlvaUVvc3JJVdIBjwJBVV95cUxNRWpMRHRYWVNfbVZGR1RBZUJLa3JtT3l6VnR0djF3R0hqbmV2Y0ZBSlVIcTlrSEI4dWR1cHRsNk1HMVNQVnRHRjk1RC1BSTFqS0U5TVFOOGQ2X3k4bExmYjdOY3pIN0xYTkE5ekZ3QTZhYXJCaGFYM0dJUVFYdGsxM0ppOE5sMEstTXlxSS12bTh0VEpHMTdEZExyUm92bWQ2WnhvWU5TNEx2cGM2Z3pYUGZVdVJPMHpIMk9mYnFnak9aN2hNaW9nVDQzaGxvRzdUSW5ldW9OR2ppSEVfV2NDRHpyWjdYdjVnbkFkYm0yVkpCTlJ0WUs5SVZ0TDhjS09mRDZqa25UQWV0enBuYk5B?oc=5",
+        "publisher": "Cadena SER",
+        "published_at": "2026-12-11T10:54:10+00:00",
+        "discovered_at": "2026-12-11T22:02:09.147901+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-papier-83b2714b9cf8ec",
+      "family_id": "papier",
+      "kind": "project",
+      "category": "papier",
+      "title": "Carte pop-up à boîte centrale — variation : Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch",
+      "tags": [
+        "papier",
+        "carte",
+        "pop-up",
+        "pliage",
+        "inspiration en ligne",
+        "cutting and pasting a world: the paper craft of henry darger - choose ch"
+      ],
+      "minutes": 80,
+      "level": "Intermédiaire",
+      "time": "1 h 20",
+      "age": "Dès 11 ans",
+      "materials": [
+        "Carte 200 g/m² : 1 feuille A4",
+        "Papier décoratif : 1 feuille A5",
+        "Colle : 1",
+        "Règle : 1",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Plier la feuille A4 en deux dans la largeur.",
+        "Au centre du pli, tracer deux fentes de 40 mm, parallèles, espacées de 30 mm et perpendiculaires au pli.",
+        "Découper les fentes et pousser la languette vers l'intérieur en marquant ses deux côtés.",
+        "Ouvrir puis fermer lentement la carte pour contrôler la boîte en relief.",
+        "Coller un motif de 50 × 30 mm sur la face avant de la boîte mobile.",
+        "Décorer la couverture sans mettre de colle sur la charnière.",
+        "Variation décorative facultative : reprendre le thème « Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Ch » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester le mécanisme sur une chute avant de découper la carte définitive. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carte ouverte 210 × 148 mm; fentes 40 mm séparées de 30 mm; boîte en relief 30 × 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 210,
+          "height_mm": 148,
+          "label": "Carte ouverte — pli central à 105 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 90,
+          "y_mm": 54,
+          "width_mm": 30,
+          "height_mm": 40,
+          "label": "Languette centrale entre les deux fentes"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cutting and Pasting a World: The Paper Craft of Henry Darger - Choose Chicago",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVV5UHlnYTJQRnYzOTBNa0RGc1oxRk1QODRFbi1jS2ZtVUZtd28wZi1PbzhlRzRpQUhSZE1oME1vRHZUZEl6ckFlWnhKTy12bXdzWGdwaFlqdEdPRlVjU050ZmI2YWFtUEs2bFk5aEJUbFc5V0ptRFNCSXFHVzRiUloxXzkyZHlrSW5yNTliM3gwZjR0NENBVXJ0d0J3Wks4dGlUMVZWYnFvQzQ?oc=5",
+        "publisher": "Choose Chicago",
+        "published_at": "2026-12-10T08:00:00+00:00",
+        "discovered_at": "2026-12-11T22:02:09.150325+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

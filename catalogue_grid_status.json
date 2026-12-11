@@ -9,7 +9,7 @@
     "crochet": 13,
     "tricot": 14,
     "broderie": 12,
-    "papier": 18,
+    "papier": 20,
     "bois": 27,
     "dessin": 10,
     "peinture": 19,
@@ -20,14 +20,14 @@
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
-    "cuisine_creative": 12,
+    "cuisine_creative": 13,
     "recyclage": 11,
     "jeux": 9,
     "decoration": 33,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 33,
+    "astronomie": 35,
     "echecs": 9
   },
   "cells": [
@@ -471,7 +471,9 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "papier-intermediaire-long-pop-up",
-        "robot-papier-6fa63db133e955"
+        "robot-papier-6fa63db133e955",
+        "robot-papier-e90aaa1f612a0c",
+        "robot-papier-83b2714b9cf8ec"
       ],
       "status": "complete"
     },
@@ -1477,7 +1479,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "cuisine-debutant-long-glaces-yaourt",
-        "robot-cuisine_creative-78d723e2737a1f"
+        "robot-cuisine_creative-78d723e2737a1f",
+        "robot-cuisine_creative-18bcb94d2eed21"
       ],
       "status": "complete"
     },
@@ -2189,7 +2192,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "astro-confirme-court-carte-constellation",
-        "robot-astronomie-419287aa738b64"
+        "robot-astronomie-419287aa738b64",
+        "robot-astronomie-f57d25d2865336"
       ],
       "status": "complete"
     },
@@ -2207,7 +2211,8 @@
         "robot-astronomie-87387dab3ed6c8",
         "robot-astronomie-d9a8128b3b66bc",
         "robot-astronomie-89e8c72a4c65fb",
-        "robot-astronomie-ac8f4791a59503"
+        "robot-astronomie-ac8f4791a59503",
+        "robot-astronomie-c8fc302e406149"
       ],
       "status": "complete"
     },
