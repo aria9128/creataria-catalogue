@@ -9,25 +9,25 @@
     "crochet": 13,
     "tricot": 14,
     "broderie": 12,
-    "papier": 20,
-    "bois": 27,
+    "papier": 21,
+    "bois": 29,
     "dessin": 10,
     "peinture": 19,
     "origami": 9,
     "scrapbooking": 10,
-    "bijoux": 11,
-    "modelage": 12,
+    "bijoux": 12,
+    "modelage": 13,
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
     "cuisine_creative": 13,
-    "recyclage": 11,
+    "recyclage": 12,
     "jeux": 9,
     "decoration": 33,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 35,
+    "astronomie": 37,
     "echecs": 9
   },
   "cells": [
@@ -473,7 +473,8 @@
         "papier-intermediaire-long-pop-up",
         "robot-papier-6fa63db133e955",
         "robot-papier-e90aaa1f612a0c",
-        "robot-papier-83b2714b9cf8ec"
+        "robot-papier-83b2714b9cf8ec",
+        "robot-papier-c402c4c3d7360f"
       ],
       "status": "complete"
     },
@@ -569,7 +570,8 @@
       "creation_ids": [
         "bois-intermediaire-moyen-porte-cles",
         "robot-bois-db1b590e0979c9",
-        "robot-bois-d3ad00d003a224"
+        "robot-bois-d3ad00d003a224",
+        "robot-bois-bf5b11beed6607"
       ],
       "status": "complete"
     },
@@ -591,7 +593,8 @@
       "creation_ids": [
         "bois-confirme-court-sous-verre",
         "robot-bois-1e229970f16b4f",
-        "robot-bois-3c60ea293c7b03"
+        "robot-bois-3c60ea293c7b03",
+        "robot-bois-ef7a8f2d7bc4a8"
       ],
       "status": "complete"
     },
@@ -1028,7 +1031,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "bijoux-intermediaire-court-bague-fil-memoire"
+        "bijoux-intermediaire-court-bague-fil-memoire",
+        "robot-bijoux-367480f17d21e0"
       ],
       "status": "complete"
     },
@@ -1141,7 +1145,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "modelage-intermediaire-long-relief",
-        "robot-modelage-49fa128dbbed20"
+        "robot-modelage-49fa128dbbed20",
+        "robot-modelage-20f212f7d9efc0"
       ],
       "status": "complete"
     },
@@ -1623,7 +1628,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "recyclage-confirmé-to_60-8"
+        "recyclage-confirmé-to_60-8",
+        "robot-recyclage-31e28523b6a321"
       ],
       "status": "complete"
     },
@@ -2131,7 +2137,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "astro-debutant-moyen-roue-lune",
-        "robot-astronomie-6b9ef638fe178b"
+        "robot-astronomie-6b9ef638fe178b",
+        "robot-astronomie-039138bc6d82d7"
       ],
       "status": "complete"
     },
@@ -2147,7 +2154,8 @@
         "robot-astronomie-87af837639498c",
         "robot-astronomie-da3ebdf60152f2",
         "robot-astronomie-8dd7fe13ce9fcd",
-        "robot-astronomie-64f93ebbfd34c3"
+        "robot-astronomie-64f93ebbfd34c3",
+        "robot-astronomie-35615cdc6c6cf2"
       ],
       "status": "complete"
     },
