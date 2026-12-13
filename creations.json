@@ -20118,6 +20118,147 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-cuisine_creative-862d38d46d83d3",
+      "family_id": "cuisine_creative",
+      "kind": "project",
+      "category": "cuisine_creative",
+      "title": "Brochettes de fruits en dégradé de couleurs — variation : 【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『PERFECT BEER HALL』を満喫するコースが登 — variation : “ホテルみたい”DIYした自宅が話題・ヒロシ（54）、部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!",
+      "tags": [
+        "cuisine créative",
+        "fruits",
+        "brochettes",
+        "couleurs",
+        "inspiration en ligne",
+        "【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『perfect beer hall』を満喫するコースが登",
+        "“ホテルみたい”diyした自宅が話題・ヒロシ（54）、部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 12 ans; brochettes pointues sous supervision",
+      "materials": [
+        "Fraises : 100 g",
+        "Melon : 150 g",
+        "Raisin : 100 g",
+        "Ananas : 100 g",
+        "Piques en bois : 8",
+        "Yaourt nature pasteurisé : 80 g",
+        "Assiette : 1"
+      ],
+      "steps": [
+        "Se laver les mains et rincer les fruits entiers.",
+        "Un adulte coupe melon et ananas en cubes de 20 mm et retire les parties non comestibles.",
+        "Enfiler les fruits sur huit piques en alternant les couleurs sans dépasser les pointes.",
+        "Disposer les brochettes en éventail sur l'assiette.",
+        "Servir 80 g de yaourt à part comme accompagnement facultatif.",
+        "Servir aussitôt et garder les fruits restants réfrigérés.",
+        "Variation décorative facultative : reprendre le thème « 【新横浜】ビールに合わせた料理8品＋普段は提供していないクラフトビール4種も飲み放題！『PERFECT BEER HALL』を満喫するコースが登 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « “ホテルみたい”DIYした自宅が話題・ヒロシ（54）、部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!! » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Pour les jeunes enfants, retirer les piques et couper les fruits en petits morceaux adaptés. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "8 brochettes; morceaux en cubes de 20 mm; éventail inscrit dans un demi-cercle Ø 240 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 20,
+          "label": "Brochette garnie — répéter 8"
+        },
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 30,
+          "diameter_mm": 240,
+          "label": "Zone de dressage en éventail"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "“ホテルみたい”DIYした自宅が話題・ヒロシ（54）、部屋に置かれた大型のストーブを使って料理「居酒屋ヒロシ開店中！」「ううううまそぉぉぉ!!!」などの反響（ABEMA TIMES） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRdU1PblJ3ZmZ2amQ4WHVBZmExNzdSTkdGWnNmZEVpYkJJTVFqdHppbVU5Y0VpS3ZFamROMVNEWnZYX0o4bkFoZUNIRkRmUFF1T2N0cURTZGRlUVJKZS1TRUtDUXQtVkVnWmhUdWo3RTdzc0s3ZTNpeWNDX0lTTjg?oc=5",
+        "publisher": "Yahoo!ニュース",
+        "published_at": "2026-12-12T21:30:36+00:00",
+        "discovered_at": "2026-12-13T19:59:18.275176+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-670f87507a3187",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y — variation : Quince mercadillos para disfrutar de la Navidad de Vigo 2026: artesanía, — variation : El Festival Provincial del Artesano 2027 reunirá artesanía y gastronomía",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "taboadela celebrará un mercadillo navideño con artesanía, gastronomía y",
+        "quince mercadillos para disfrutar de la navidad de vigo 2026: artesanía,",
+        "el festival provincial del artesano 2027 reunirá artesanía y gastronomía"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Quince mercadillos para disfrutar de la Navidad de Vigo 2026: artesanía, » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El Festival Provincial del Artesano 2027 reunirá artesanía y gastronomía » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El Festival Provincial del Artesano 2027 reunirá artesanía y gastronomía en San Luis - Foodtruckya",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnlzUE84NC1Cdk8wNWNQQnNZblI0YUVhSVBSOGlzUm5hYzFhY3owUzhiVHdidzEtWEV0ZnRtVVFGazlkcU02STNuOVpfSExKcDJyTExJdkhTbVV6eDZhaC1UOEVJYnhFbFdtWUUtUkktQWpiZ1hjQkY4UVFjTWJxdnh5SVBoX2NZZlpmZF8tVlE2TUR5ZDJ3eklteGpMTk44?oc=5",
+        "publisher": "Foodtruckya",
+        "published_at": "2026-12-10T08:56:41+00:00",
+        "discovered_at": "2026-12-13T19:59:18.278563+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

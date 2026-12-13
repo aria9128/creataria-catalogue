@@ -20,14 +20,14 @@
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
-    "cuisine_creative": 13,
+    "cuisine_creative": 14,
     "recyclage": 12,
     "jeux": 9,
     "decoration": 33,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 37,
+    "astronomie": 38,
     "echecs": 9
   },
   "cells": [
@@ -1526,7 +1526,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "cuisine-confirme-court-brochettes-fruits",
-        "robot-cuisine_creative-67619ba6675460"
+        "robot-cuisine_creative-67619ba6675460",
+        "robot-cuisine_creative-862d38d46d83d3"
       ],
       "status": "complete"
     },
@@ -2220,7 +2221,8 @@
         "robot-astronomie-d9a8128b3b66bc",
         "robot-astronomie-89e8c72a4c65fb",
         "robot-astronomie-ac8f4791a59503",
-        "robot-astronomie-c8fc302e406149"
+        "robot-astronomie-c8fc302e406149",
+        "robot-astronomie-670f87507a3187"
       ],
       "status": "complete"
     },
