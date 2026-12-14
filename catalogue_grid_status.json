@@ -5,9 +5,9 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 16,
+    "couture": 17,
     "crochet": 13,
-    "tricot": 14,
+    "tricot": 16,
     "broderie": 12,
     "papier": 21,
     "bois": 29,
@@ -15,8 +15,8 @@
     "peinture": 19,
     "origami": 9,
     "scrapbooking": 10,
-    "bijoux": 12,
-    "modelage": 13,
+    "bijoux": 14,
+    "modelage": 14,
     "macrame": 11,
     "resine": 9,
     "jardinage": 12,
@@ -49,7 +49,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "couture-debutant-moyen-tote"
+        "couture-debutant-moyen-tote",
+        "robot-couture-def51280cba002"
       ],
       "status": "complete"
     },
@@ -260,7 +261,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "tricot-intermediaire-court-fleur"
+        "tricot-intermediaire-court-fleur",
+        "robot-tricot-d920d6cf449352"
       ],
       "status": "complete"
     },
@@ -291,7 +293,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "tricot-confirme-court-cordon",
-        "robot-tricot-a1d0646d4f0949"
+        "robot-tricot-a1d0646d4f0949",
+        "robot-tricot-7256713bfed1c4"
       ],
       "status": "complete"
     },
@@ -1032,7 +1035,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "bijoux-intermediaire-court-bague-fil-memoire",
-        "robot-bijoux-367480f17d21e0"
+        "robot-bijoux-367480f17d21e0",
+        "robot-bijoux-9563dad3bcb423"
       ],
       "status": "complete"
     },
@@ -1063,7 +1067,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "bijoux-confirme-court-boucle-fil"
+        "bijoux-confirme-court-boucle-fil",
+        "robot-bijoux-9055fb1ec8d5c3"
       ],
       "status": "complete"
     },
@@ -1167,7 +1172,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "modelage-confirme-moyen-figurine"
+        "modelage-confirme-moyen-figurine",
+        "robot-modelage-daa31515326b62"
       ],
       "status": "complete"
     },

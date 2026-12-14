@@ -20259,6 +20259,391 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-couture-def51280cba002",
+      "family_id": "couture",
+      "kind": "project",
+      "category": "couture",
+      "title": "Sac cabas simple en coton — variation : Rosewood São Paulo abre feira de Natal com design, artesanato e sabores",
+      "tags": [
+        "couture",
+        "tissu",
+        "sac",
+        "cabas",
+        "débutant",
+        "inspiration en ligne",
+        "rosewood são paulo abre feira de natal com design, artesanato e sabores"
+      ],
+      "minutes": 55,
+      "level": "Débutant",
+      "time": "55 min",
+      "age": "Dès 12 ans, machine sous supervision",
+      "materials": [
+        "Coton moyen : 2 rectangles de 42 × 38 cm",
+        "Coton pour anses : 2 bandes de 62 × 8 cm",
+        "Fil assorti : 3 m",
+        "Épingles : 8",
+        "Fer à repasser : 1"
+      ],
+      "steps": [
+        "Plier chaque bande d'anse en deux dans la longueur et repasser; replier les bords vers le pli central, repasser et piquer à 2 mm des bords.",
+        "Poser les deux grands rectangles endroit contre endroit et coudre les côtés et le fond à 1 cm du bord.",
+        "Surfiler ou faire un zigzag sur les marges pour éviter l'effilochage.",
+        "Replier le haut de 1 cm vers l'envers puis de 3 cm; repasser.",
+        "Placer les anses à 8 cm des côtés, les extrémités sous le repli supérieur, puis piquer le haut à 2 mm du bord.",
+        "Renforcer chaque anse par une couture en rectangle de 25 × 20 mm.",
+        "Variation décorative facultative : reprendre le thème « Rosewood São Paulo abre feira de Natal com design, artesanato e sabores » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Épingler les anses symétriquement et mesurer leur placement depuis les coutures latérales. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Corps : 2 rectangles de 420 × 380 mm. Anses : 2 bandes de 620 × 80 mm. Marges latérales et fond : 10 mm; repli supérieur : 10 mm + 30 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 420,
+          "height_mm": 380,
+          "label": "Corps — couper 2"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 390,
+          "width_mm": 620,
+          "height_mm": 80,
+          "label": "Anse — couper 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Rosewood São Paulo abre feira de Natal com design, artesanato e sabores brasileiros - Robb Report Brasil",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUZCM3o3a1h5Tm5fRTdmWmdIUGYtMnRDdUJzdkJnM1ZERjY1TEJHcWJOZkxWaHFGQjJJRFFqemZqMzExN2d2czJELWU0WEhoSTZHb3VTTlNrUlVKWkhmOEY1VHBlZDZUX0FRaVdlc0ozZko0LUZPSmFCYWdLakxUUXJGTHJhNlpKVmw1ZnZpV21tNGRBRGppNFlwSHhQaWo3cWJMVm9ldzFKQ24xMW1CUng0d19xMWhEb1dYZ3FFRnZPUURwcW5ZaGpPTjlxTzNzX0dCMGdIX0Z0QXh2Tnh0bjJWQ1ktOG0zX2RHSg?oc=5",
+        "publisher": "Robb Report Brasil",
+        "published_at": "2026-12-14T20:29:52+00:00",
+        "discovered_at": "2026-12-14T22:47:15.901385+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-modelage-daa31515326b62",
+      "family_id": "modelage",
+      "kind": "project",
+      "category": "modelage",
+      "title": "Figurine décorative d'oiseau en volume — variation : christmas",
+      "tags": [
+        "modelage",
+        "argile",
+        "figurine",
+        "oiseau",
+        "inspiration en ligne",
+        "christmas"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Argile autodurcissante : 250 g",
+        "Outil de modelage arrondi : 1",
+        "Eau : 1 petit bol",
+        "Peinture à l'eau : 3 couleurs, 5 ml chacune (après séchage)"
+      ],
+      "steps": [
+        "Former un ovoïde de 90 × 55 mm pour le corps et une boule de 35 mm pour la tête.",
+        "Assembler tête et corps avec une barbotine faite d'argile et d'eau; strier les zones de contact avant de les unir.",
+        "Modeler deux ailes plates de 45 × 25 mm et les fixer de chaque côté par stries et barbotine.",
+        "Former un bec conique de 18 mm et deux pieds courts; lisser les jonctions.",
+        "Creuser légèrement le dessous pour limiter l'épaisseur et poser la figurine sur une base stable.",
+        "Laisser sécher complètement avant de peindre à l'eau.",
+        "Variation décorative facultative : reprendre le thème « christmas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Éviter les parties très épaisses; une épaisseur plus régulière réduit les fissures pendant le séchage. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Corps ovoïde 90 × 55 mm; tête Ø 35 mm; ailes 2 × 45 × 25 mm; bec 18 mm; base stable 50 × 35 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 55,
+          "label": "Gabarit largeur du corps — longueur 90 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 65,
+          "y_mm": 0,
+          "diameter_mm": 35,
+          "label": "Tête Ø 35 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 110,
+          "y_mm": 0,
+          "width_mm": 45,
+          "height_mm": 25,
+          "label": "Aile — 2 pièces"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "A Crafter’s Guide to Making DIY Air Dry Clay Christmas Ornaments - HGTV",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RUU9fX0FvY1QyYzNWdXExM1VGc045NnpERjYwX2d2VWltU05UaXZBcHNPaDFqc0xKNlprYUlOYUNHSlNFZ29YVkdiWTBySDcyVGlUZHZlWHBfZ3l4QXRzV1hqU3FyeGVjUnJ6ZkF6cFFqX3lIaDFQZ3YxWHliZw?oc=5",
+        "publisher": "HGTV",
+        "published_at": "2026-12-14T19:49:50+00:00",
+        "discovered_at": "2026-12-14T22:47:15.901681+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-tricot-7256713bfed1c4",
+      "family_id": "tricot",
+      "kind": "project",
+      "category": "tricot",
+      "title": "Cordon tricoté à deux mailles — variation : VIDÉO. Tuto cadeau de Noël fait main : une écharpe à nouer en tricot, ac",
+      "tags": [
+        "tricot",
+        "cordon",
+        "i-cord",
+        "inspiration en ligne",
+        "vidéo. tuto cadeau de noël fait main : une écharpe à nouer en tricot, ac"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Fil moyen : 5 m",
+        "Aiguilles double pointe 4 mm : 2",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Monter 3 mailles sur une aiguille double pointe.",
+        "Tricoter les 3 mailles à l'endroit.",
+        "Sans tourner l'ouvrage, faire glisser les mailles à l'autre extrémité de l'aiguille.",
+        "Tirer doucement le fil derrière l'ouvrage et tricoter les 3 mailles à nouveau.",
+        "Répéter jusqu'à une longueur de 200 mm.",
+        "Passer le fil dans les 3 mailles, serrer et rentrer les extrémités.",
+        "Variation décorative facultative : reprendre le thème « VIDÉO. Tuto cadeau de Noël fait main : une écharpe à nouer en tricot, ac » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tirer le fil de manière régulière derrière les mailles; le cordon se ferme de lui-même après quelques rangs. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cordon tubulaire diamètre environ 5 mm, longueur 200 mm; 3 mailles de base.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 200,
+          "height_mm": 5,
+          "label": "Cordon 200 × 5 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "VIDÉO. Tuto cadeau de Noël fait main : une écharpe à nouer en tricot, accessible aux débutants - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPN2dKY3B1RGxVVmhNRHJFV1k1Z2x4ek9YemtTZ3E0OFlUYnB1a1F0Q3BzWmJPWUo1cHMxOVNVcy1DTUtEZ2czYmZjQzBJaGxoalh4dGQ5UjA0OFZ3aUl2alZPOEl4WHI2YzZLMGs2VllfMlIyZVVuRTdkRmRFa21ZdEt5ZFNKdVVfWS14cGM5TDlHUURHOWl6UnY1TWJmSzUxV0l1VVQtV0d5aXV0QXdhOXJ1REVDNzRkV0RUZkI5UFA5Z29kNlk5a2ZXbjd1YWVrazc4eE5laWlkSWZkWm9FR3ZDdk94SFRScTlwazE3RUcyeGVvWGlYblEtbkRTSUpjdV9MSA?oc=5",
+        "publisher": "Ouest-France",
+        "published_at": "2026-12-14T17:15:00+00:00",
+        "discovered_at": "2026-12-14T22:47:15.902369+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bijoux-9563dad3bcb423",
+      "family_id": "bijoux",
+      "kind": "project",
+      "category": "bijoux",
+      "title": "Bague ajustable en fil mémoire et perle — variation : Bougies, bijoux, savons... À Villeneuve-le-Comte, cette nouvelle boutiqu — variation : 6 bijoux d'artisanat à offrir - Marie Claire",
+      "tags": [
+        "bijoux",
+        "bague",
+        "fil mémoire",
+        "perle",
+        "inspiration en ligne",
+        "bougies, bijoux, savons... à villeneuve-le-comte, cette nouvelle boutiqu",
+        "6 bijoux d'artisanat à offrir - marie claire"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 14 ans; pince à bouts ronds sous supervision",
+      "materials": [
+        "Fil mémoire pour bague : 1 tour de 60 mm",
+        "Perle centrale percée : 1 de 8 mm",
+        "Perles de 4 mm : 4",
+        "Pince à bouts ronds : 1",
+        "Pince coupante adaptée : 1"
+      ],
+      "steps": [
+        "Enrouler le fil mémoire une fois autour d'un mandrin de bague ou d'un crayon de diamètre 18 mm.",
+        "Couper un tour de fil en laissant 8 mm à chaque extrémité; une personne adulte utilise la pince coupante.",
+        "Former une petite boucle à une extrémité avec la pince à bouts ronds.",
+        "Enfiler deux petites perles, la perle centrale, puis les deux autres perles.",
+        "Former une boucle de fermeture à l'autre extrémité et vérifier qu'elle ne présente pas de pointe vive.",
+        "Ajuster doucement la bague au doigt sans forcer les boucles.",
+        "Variation décorative facultative : reprendre le thème « Bougies, bijoux, savons... À Villeneuve-le-Comte, cette nouvelle boutiqu » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 6 bijoux d'artisanat à offrir - Marie Claire » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le fil mémoire est rigide; ne pas le couper avec des ciseaux ordinaires et limer toute arête vive. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Diamètre intérieur indicatif 18 mm; un tour de fil de 60 mm; extrémités 8 mm repliées en boucles.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 18,
+          "label": "Gabarit de diamètre intérieur indicatif"
+        },
+        {
+          "type": "circle",
+          "x_mm": 35,
+          "y_mm": 5,
+          "diameter_mm": 8,
+          "label": "Perle centrale Ø 8 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "6 bijoux d'artisanat à offrir - Marie Claire",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UX0tyNHpiZ05sVnFlNk83TV9fUnNYSmJnaGlTemc3cktpeWltZG0zWDVpdXpYZ2VjcTFDUXpGVlpBaDNqRzlIYnFxaDNjRHBMallNSGtkdkdvYzhHS1Z5UU9aTlBzUzQ1c1dhV2ZIYUdWNWVhRl9J?oc=5",
+        "publisher": "Marie Claire",
+        "published_at": "2026-12-14T11:08:57+00:00",
+        "discovered_at": "2026-12-14T22:47:15.903644+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bijoux-9055fb1ec8d5c3",
+      "family_id": "bijoux",
+      "kind": "project",
+      "category": "bijoux",
+      "title": "Paire de boucles en fil métallique façonné — variation : 「1089happy milkyway」（ハンドメイドアクセサリー）（写真提供＝光HAPPYマルシェ実行委員会） - 周南経済新聞",
+      "tags": [
+        "bijoux",
+        "fil métallique",
+        "boucles",
+        "forme",
+        "inspiration en ligne",
+        "「1089happy milkyway」（ハンドメイドアクセサリー）（写真提供＝光happyマルシェ実行委員会） - 周南経済新聞"
+      ],
+      "minutes": 25,
+      "level": "Confirmé",
+      "time": "25 min",
+      "age": "Dès 16 ans; outils de bijouterie sous supervision",
+      "materials": [
+        "Fil cuivre gainé ou laiton doux de 0,8 mm : 2 morceaux de 100 mm",
+        "Crochets d'oreilles : 2",
+        "Perles de 4 mm : 2",
+        "Pince à bouts ronds : 1",
+        "Pince plate : 1",
+        "Pince coupante : 1"
+      ],
+      "steps": [
+        "Dessiner deux gabarits identiques de goutte de 25 × 35 mm.",
+        "Façonner chaque fil autour du gabarit en laissant une queue de 15 mm en haut.",
+        "Croiser les extrémités au sommet et enrouler la queue deux fois autour du col.",
+        "Enfiler une perle sur la boucle de connexion et fermer le sommet en anneau.",
+        "Ouvrir chaque crochet latéralement, insérer la boucle et refermer.",
+        "Passer le doigt sur les extrémités et limer toute pointe qui accroche.",
+        "Variation décorative facultative : reprendre le thème « 「1089happy milkyway」（ハンドメイドアクセサリー）（写真提供＝光HAPPYマルシェ実行委員会） - 周南経済新聞 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Travailler les deux formes côte à côte sur le même gabarit pour obtenir une paire symétrique. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Deux gouttes de fil Ø 0,8 mm, contour 25 × 35 mm; fil 100 mm par boucle; enroulement du col sur 2 tours.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 25,
+          "label": "Largeur maximale de la goutte — hauteur 35 mm à façonner"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "「1089happy milkyway」（ハンドメイドアクセサリー）（写真提供＝光HAPPYマルシェ実行委員会） - 周南経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DaXZQeEpzYVM4WVFlSHE4ZEVFa1ZRVE1NMGFDSU1yRWszQnhMZ3NnZ19CQlVBcVJneWY3SEZKeDlUdHdNS2t6WVBWZXRGMU5jSk9JRG13?oc=5",
+        "publisher": "周南経済新聞",
+        "published_at": "2026-12-14T09:51:27+00:00",
+        "discovered_at": "2026-12-14T22:47:15.904196+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-tricot-d920d6cf449352",
+      "family_id": "tricot",
+      "kind": "project",
+      "category": "tricot",
+      "title": "Fleur tricotée en ruban — variation : 【100均DIY】あみつけネットに紐を縦横4マスずつ巻いて、キラキラの網目に ダイソーのネットで作る「メタリックなスマホポーチ」 決まった区画ご",
+      "tags": [
+        "tricot",
+        "fleur",
+        "ruban",
+        "inspiration en ligne",
+        "【100均diy】あみつけネットに紐を縦横4マスずつ巻いて、キラキラの網目に ダイソーのネットで作る「メタリックなスマホポーチ」 決まった区画ご"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Fil fin : 6 m",
+        "Aiguilles 3,5 mm : 1 paire",
+        "Aiguille à laine : 1"
+      ],
+      "steps": [
+        "Monter 20 mailles et tricoter 2 rangs à l'endroit.",
+        "Rang suivant : tricoter 2 mailles ensemble sur tout le rang pour créer une bande froncée.",
+        "Rabattre sans serrer et couper en gardant 25 cm de fil.",
+        "Enrouler la bande sur elle-même en formant 5 pétales, en gardant le bord froncé en bas.",
+        "Coudre la base avec le fil restant et sécuriser les pétales par quelques points.",
+        "Écarter les pétales et rentrer les fils.",
+        "Variation décorative facultative : reprendre le thème « 【100均DIY】あみつけネットに紐を縦横4マスずつ巻いて、キラキラの網目に ダイソーのネットで作る「メタリックなスマホポーチ」 決まった区画ご » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Ne pas serrer le centre au point de déformer la fleur; ajuster les pétales avant de fixer la couture. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Bande tricotée 100 × 35 mm; la bande est froncée et enroulée en fleur diamètre approximatif 45 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 35,
+          "label": "Bande 100 × 35 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 120,
+          "y_mm": 0,
+          "diameter_mm": 45,
+          "label": "Enveloppe de fleur Ø 45 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "【100均DIY】あみつけネットに紐を縦横4マスずつ巻いて、キラキラの網目に ダイソーのネットで作る「メタリックなスマホポーチ」 決まった区画ごとに紐を巻くだけで、編み物のような規則正しい網目に仕上げる工夫。手芸・工芸の材料に、家計はどれくらい使っている？ | 概要 | LIMO - LIMO | くらしとお金の経済メディア",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4teVQ2QzNHbjRlUGRaVENnZkV0c0JoczI0VnFpR2otSHJjbUdHVUpQb2tJaktDa29paHIwSDhqNTdRUUV4MjFUby1vdjI?oc=5",
+        "publisher": "LIMO | くらしとお金の経済メディア",
+        "published_at": "2026-12-14T08:56:00+00:00",
+        "discovered_at": "2026-12-14T22:47:15.904347+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
