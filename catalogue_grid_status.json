@@ -5,17 +5,17 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 17,
+    "couture": 18,
     "crochet": 13,
     "tricot": 16,
     "broderie": 12,
     "papier": 21,
-    "bois": 29,
+    "bois": 30,
     "dessin": 10,
-    "peinture": 19,
+    "peinture": 20,
     "origami": 9,
     "scrapbooking": 10,
-    "bijoux": 14,
+    "bijoux": 15,
     "modelage": 14,
     "macrame": 11,
     "resine": 9,
@@ -27,7 +27,7 @@
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 38,
+    "astronomie": 39,
     "echecs": 9
   },
   "cells": [
@@ -61,7 +61,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "couture-debutant-long-housse",
-        "robot-couture-49d22468ed0cd5"
+        "robot-couture-49d22468ed0cd5",
+        "robot-couture-171dc4cd9d2039"
       ],
       "status": "complete"
     },
@@ -527,7 +528,8 @@
         "robot-bois-2785a95d76a61b",
         "robot-bois-cfd9e9027df1c9",
         "robot-bois-9dfd7dc41664e7",
-        "robot-bois-39723c78d1dea4"
+        "robot-bois-39723c78d1dea4",
+        "robot-bois-30bf735938fd50"
       ],
       "status": "complete"
     },
@@ -789,7 +791,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "peinture-confirme-court-etude-couleur"
+        "peinture-confirme-court-etude-couleur",
+        "robot-peinture-d2cea42229cfcd"
       ],
       "status": "complete"
     },
@@ -1088,7 +1091,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "bijoux-confirme-long-bracelet-motif"
+        "bijoux-confirme-long-bracelet-motif",
+        "robot-bijoux-0f5d3ad44cc696"
       ],
       "status": "complete"
     },
@@ -2228,7 +2232,8 @@
         "robot-astronomie-89e8c72a4c65fb",
         "robot-astronomie-ac8f4791a59503",
         "robot-astronomie-c8fc302e406149",
-        "robot-astronomie-670f87507a3187"
+        "robot-astronomie-670f87507a3187",
+        "robot-astronomie-33e9bc915ec065"
       ],
       "status": "complete"
     },
