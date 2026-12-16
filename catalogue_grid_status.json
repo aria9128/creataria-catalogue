@@ -23,7 +23,7 @@
     "cuisine_creative": 14,
     "recyclage": 12,
     "jeux": 9,
-    "decoration": 33,
+    "decoration": 34,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
@@ -1844,7 +1844,8 @@
         "robot-decoration-7c616c04d9ca92",
         "robot-decoration-2d51f08adc3b37",
         "robot-decoration-e8576e9dcac892",
-        "robot-decoration-ebbbaa9b4073d7"
+        "robot-decoration-ebbbaa9b4073d7",
+        "robot-decoration-0981a891d9d3bf"
       ],
       "status": "complete"
     },
