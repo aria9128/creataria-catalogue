@@ -21078,6 +21078,132 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-3dc4c13317df8d",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Étoile décorative suspendue en papier — variation : Así es la decoración de Navidad que Tania Llasera ha puesto este año en — variation : El encendido de luces y el mercado de artesanía y decoración marcan el i — variation : El mercadillo navideño que se podrá visitar este fin de semana en este p",
+      "tags": [
+        "décoration",
+        "papier",
+        "étoile",
+        "suspension",
+        "inspiration en ligne",
+        "así es la decoración de navidad que tania llasera ha puesto este año en",
+        "el encendido de luces y el mercado de artesanía y decoración marcan el i",
+        "el mercadillo navideño que se podrá visitar este fin de semana en este p"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans",
+      "materials": [
+        "Papier cartonné : 1 carré de 150 × 150 mm",
+        "Fil coton : 200 mm",
+        "Colle : 2 ml",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une étoile à cinq branches de 120 mm de diamètre dans le carré.",
+        "Découper l'étoile en suivant le contour.",
+        "Marquer un pli léger entre chaque pointe et creux pour donner du volume.",
+        "Percer un trou de 3 mm dans une pointe à 8 mm du bord.",
+        "Passer le fil et nouer une boucle de suspension.",
+        "Ouvrir les plis avec douceur pour que l'étoile garde son volume.",
+        "Variation décorative facultative : reprendre le thème « Así es la decoración de Navidad que Tania Llasera ha puesto este año en » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El encendido de luces y el mercado de artesanía y decoración marcan el i » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo navideño que se podrá visitar este fin de semana en este p » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un papier assez épais pour que les branches ne retombent pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carré papier 150 × 150 mm; étoile à cinq branches Ø 120 mm; trou Ø 3 mm à 8 mm d'une pointe.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Feuille support"
+        },
+        {
+          "type": "circle",
+          "x_mm": 15,
+          "y_mm": 15,
+          "diameter_mm": 120,
+          "label": "Diamètre maximal de l'étoile"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El mercadillo navideño que se podrá visitar este fin de semana en este pueblo de Sevilla con artesanía, decoración y piezas hechas a mano: horarios y ubicación - El Correo de Andalucía",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNa1NuRGRETW5BNVpYLWhaaFdoczUta1pNV0RHZ1VKcWdHMm1JaVEtd2VRdWh1ZjZ3NGhaWUgyWVdaVUxkTkpSSjNBT0NZT3F5RS14RGhVOVB3bE1oakFsbENmY1Z4Yjgzd0hBUk5LUmQ3eERnaHpiMWd2MFpXUmtkVTRFbzhwdWZua3puY1NwZmhPdWlxUVZWWXh3b2dBbWFaZ2dqNFdiTEZYUE5Td3lkSUY4cXFfU0xIXzVMcDFUMEMzNUd2bGhRNFBMcW1jOEJRaElfVGthM2tGektVNThnMzdYQUdHREFPMFp6XzZzbndVU0xjQlBTaWJR0gH_AUFVX3lxTE9mWlVuTjhJUmNWTXhNRGlRVWZGZmdiU2E3enZKUlo4UDZkVmdpb2NWMVVFUDlRdjc2aTAtd0tqSkcxZXdZX29nOGFMZ2czOVlLeU54cGs3UUNFY3Z4NnBYU1dmYWROdThtYm0tZ1NnQmY3Z0xXN1k3cml4V1lmLXhKaHAyaDdaZUhHaDNfRVRMQko1ODlFX0owSGJhckYwTDI5bHpjTWc3YUo1RzY2d0FoS3plbThpRXdncTRCVXFyeWc5N1RwR1d2WlJraFp6cXBteGFBaWd0UmRvX3IxMUR6cUd3MDB2Z0JLdkd4TWV4MmM5TU40anpkR2hXemlIVQ?oc=5",
+        "publisher": "El Correo de Andalucía",
+        "published_at": "2026-12-17T07:19:07+00:00",
+        "discovered_at": "2026-12-17T11:44:00.266723+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-crochet-a2772355670c6a",
+      "family_id": "crochet",
+      "kind": "project",
+      "category": "crochet",
+      "title": "Cordon tubulaire au crochet — variation : Confraternização encerra atividades de crochê e artesanato do CEU das Ar",
+      "tags": [
+        "crochet",
+        "cordon",
+        "accessoire",
+        "inspiration en ligne",
+        "confraternização encerra atividades de crochê e artesanato do ceu das ar"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Coton : 12 m",
+        "Crochet 3 mm : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Faire 3 mailles en l'air.",
+        "Piquer dans la deuxième maille depuis le crochet et tirer une boucle; répéter dans la troisième pour avoir 3 boucles.",
+        "Sans tourner, retirer les deux premières boucles du crochet en les tenant; crocheter la boucle restante.",
+        "Remettre une boucle sur le crochet, crocheter; répéter avec la troisième boucle.",
+        "Reprendre les trois boucles et répéter jusqu'à une longueur de 150 mm.",
+        "Arrêter le fil et rentrer les extrémités.",
+        "Variation décorative facultative : reprendre le thème « Confraternização encerra atividades de crochê e artesanato do CEU das Ar » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tenir les boucles retirées fermement pour éviter de perdre une maille; travailler lentement au début. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cordon tubulaire diamètre 4 mm, longueur 150 mm; 3 mailles de base.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 4,
+          "label": "Cordon Ø 4 mm × 150 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Confraternização encerra atividades de crochê e artesanato do CEU das Artes - Prefeitura de Toledo",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVRIN2JWSF9VekR3WXFuNDZHeEFRWWxKSUIxbS1EQlZEUHp0RjN0d1hCNEViRllzS0NjRWg0andQd245OF8zVjV4VFFQbHhtQUM4ZUNlMXV2RWhIb2xVbG11YVYtNHNsWmxnaExYVE5VVmhDa0NSWXEyQ214bzgwSURkQkNzQV9vQnRmOExzTmRVcDFNVVVEcHNUcmZWejE0bWVvNlVoc1I5Wkp2XzVtU05KNHZNMlVZV0ZKRXl3?oc=5",
+        "publisher": "Prefeitura de Toledo",
+        "published_at": "2026-12-16T20:15:00+00:00",
+        "discovered_at": "2026-12-17T11:44:00.269051+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

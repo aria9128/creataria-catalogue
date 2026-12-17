@@ -6,7 +6,7 @@
   "minimum_creations_per_family": 5,
   "family_counts": {
     "couture": 18,
-    "crochet": 13,
+    "crochet": 14,
     "tricot": 16,
     "broderie": 12,
     "papier": 21,
@@ -23,7 +23,7 @@
     "cuisine_creative": 14,
     "recyclage": 12,
     "jeux": 9,
-    "decoration": 34,
+    "decoration": 35,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
@@ -199,7 +199,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "crochet-confirme-court-cordon"
+        "crochet-confirme-court-cordon",
+        "robot-crochet-a2772355670c6a"
       ],
       "status": "complete"
     },
@@ -1758,7 +1759,8 @@
         "robot-decoration-0b07002ebde3e6",
         "robot-decoration-25a02a6c636ae1",
         "robot-decoration-978f3d1f83cc26",
-        "robot-decoration-edf7685f6dc57b"
+        "robot-decoration-edf7685f6dc57b",
+        "robot-decoration-3dc4c13317df8d"
       ],
       "status": "complete"
     },
