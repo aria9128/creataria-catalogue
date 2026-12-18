@@ -21204,6 +21204,481 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-macrame-df9f38c724b874",
+      "family_id": "macrame",
+      "kind": "project",
+      "category": "macrame",
+      "title": "Grand panneau mural à losanges et franges — variation : Curso gratuito em Várzea Grande abre vagas para mulheres aprenderem macr — variation : Vannerie, poterie, dentelle ou macramé, plusieurs stages d’artisanat son",
+      "tags": [
+        "macramé",
+        "panneau mural",
+        "losanges",
+        "décoration",
+        "inspiration en ligne",
+        "curso gratuito em várzea grande abre vagas para mulheres aprenderem macr",
+        "vannerie, poterie, dentelle ou macramé, plusieurs stages d’artisanat son"
+      ],
+      "minutes": 135,
+      "level": "Confirmé",
+      "time": "2 h 15",
+      "age": "Dès 16 ans",
+      "materials": [
+        "Baguette bois lisse : 400 mm",
+        "Cordon coton 4 mm : 20 brins de 1800 mm",
+        "Cordon suspension : 500 mm",
+        "Ciseaux : 1 paire",
+        "Mètre ruban : 1"
+      ],
+      "steps": [
+        "Fixer les vingt cordons pliés sur la baguette et répartir les quarante brins en groupes de quatre.",
+        "Réaliser un rang de nœuds plats sur 80 mm de largeur.",
+        "Décaler les groupes à chaque rang et nouer les brins porteurs en diagonales pour former trois losanges.",
+        "Terminer les losanges par un rang horizontal de nœuds plats et égaliser la tension.",
+        "Attacher le cordon de suspension aux extrémités de la baguette par des nœuds solides.",
+        "Peigner les franges et tailler un bord en V avec une profondeur maximale de 180 mm.",
+        "Variation décorative facultative : reprendre le thème « Curso gratuito em Várzea Grande abre vagas para mulheres aprenderem macr » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Vannerie, poterie, dentelle ou macramé, plusieurs stages d’artisanat son » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Photographier ou dessiner la disposition après chaque rang aide à garder le motif symétrique. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Baguette 400 mm; 20 cordons de 1800 mm pliés; panneau noué 360 × 260 mm; franges jusqu'à 180 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 400,
+          "height_mm": 260,
+          "label": "Panneau noué — baguette 400 mm en haut"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 20,
+          "y_mm": 260,
+          "width_mm": 360,
+          "height_mm": 180,
+          "label": "Zone maximale des franges taillées en V"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Vannerie, poterie, dentelle ou macramé, plusieurs stages d’artisanat sont proposés à Monthureux-le-Sec - Vosges Matin",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX3RvNXhQOFFmLTJ1TnQ5T2ZfbklrX0E3VGdUZTUzMkQtZ1hrbHJBdmNCbzBTdUdOV1huTkM0SWtqRXpOOVZIOFVORkdPSHRjVDRKcDJsVTZ6cHo5SVZVZDlsYVpzR1o3ZHdwX205WGNsQ3RqNEthUUlOTlU5VnF1Y0ZNcUNOdWMtcnFKUDQyMmVfa0ViTExsaWd6LWRzOC0xQU4tUmYzbGhxbkQyRlplVlFwR010OVRWa1lBbWdQVllRa0lJTmFhZ3IyMkwwSlp5cHBOazBUMlF2TjFqYnFpdg?oc=5",
+        "publisher": "Vosges Matin",
+        "published_at": "2026-12-18T11:02:18+00:00",
+        "discovered_at": "2026-12-18T11:24:31.532503+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-e0e558089fb280",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Étoile décorative suspendue en papier — variation : Así es la decoración de Navidad que Tania Llasera ha puesto este año en — variation : El encendido de luces y el mercado de artesanía y decoración marcan el i — variation : El mercadillo navideño que se podrá visitar este fin de semana en este p — variation : El mercadillo de Sevilla que celebra este fin de semana su edición espec",
+      "tags": [
+        "décoration",
+        "papier",
+        "étoile",
+        "suspension",
+        "inspiration en ligne",
+        "así es la decoración de navidad que tania llasera ha puesto este año en",
+        "el encendido de luces y el mercado de artesanía y decoración marcan el i",
+        "el mercadillo navideño que se podrá visitar este fin de semana en este p",
+        "el mercadillo de sevilla que celebra este fin de semana su edición espec"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans",
+      "materials": [
+        "Papier cartonné : 1 carré de 150 × 150 mm",
+        "Fil coton : 200 mm",
+        "Colle : 2 ml",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une étoile à cinq branches de 120 mm de diamètre dans le carré.",
+        "Découper l'étoile en suivant le contour.",
+        "Marquer un pli léger entre chaque pointe et creux pour donner du volume.",
+        "Percer un trou de 3 mm dans une pointe à 8 mm du bord.",
+        "Passer le fil et nouer une boucle de suspension.",
+        "Ouvrir les plis avec douceur pour que l'étoile garde son volume.",
+        "Variation décorative facultative : reprendre le thème « Así es la decoración de Navidad que Tania Llasera ha puesto este año en » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El encendido de luces y el mercado de artesanía y decoración marcan el i » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo navideño que se podrá visitar este fin de semana en este p » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo de Sevilla que celebra este fin de semana su edición espec » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un papier assez épais pour que les branches ne retombent pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carré papier 150 × 150 mm; étoile à cinq branches Ø 120 mm; trou Ø 3 mm à 8 mm d'une pointe.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Feuille support"
+        },
+        {
+          "type": "circle",
+          "x_mm": 15,
+          "y_mm": 15,
+          "diameter_mm": 120,
+          "label": "Diamètre maximal de l'étoile"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El mercadillo de Sevilla que celebra este fin de semana su edición especial de Navidad con más de 50 marcas de moda, decoración y artesanía: horarios y ubicación de este nuevo zoco - El Correo de Andalucía",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZ0xJRFhsNGRQbTlTeUdWVzloVGNOR1dENlc0OWwwU1J1XzJtS0FxMW5IdnJYWXZ0MG50NTBXUDlMVjZONGVaUlFrXzZ2dEpCMXRyalpsZG04b1ZEeDV3bU1rbVpCZ0Z3VmQtcVJ0N3I3OEk3bTE5bUFjbDE2SGJOcjBHcmNSeUowRWdfNkc5cE81aU4wX2RaUEd6OGhPMGRlTVFZdXRTRERxZTZLZVhZcDZWeUVZUEYyZ0Z0eWFESXZuWFN1MF9NY0pxcUlBcEZrYWJFbUtoOGNnRnZZcHhhekxfSEFmQ1hQd3p5R3g0QVZMTS1BUXFXcWlvRFZxWE5lT0FCTWY4V2dpR1Y0UWFxWE5hb2Y3bXAzUGZqMUhn0gGjAkFVX3lxTE14Q05QRHc5c29PZ2Y5VjhQcmlYTU1RZkR6aHIwZ1NuUFVxa0djR2NfR2FublRkNzJpVk5Xd3NpQXpwc05NdXpzZHFoekVXWTlmRGtNdzd2bmRpaVNUWGdnWTQ0dlFuNUQySXVPOTJDdU5PNTRucFM4c2VBU1JBS3JzcWdTQ2hvOUphd3hqSVdJc1VYQUU1OHlUbGNLVFdFOWg2NkRPOVdDVzNLTlFrTVI1elVVQ0ktQ3hfQjdBQS1rOWtkalVsMmpPSFczd0ZmbVBWaGJac2dzc2hoVkJ6Vzdubm9IeHlqb3cycWtXZEM0RGhSOXRhdEZvQ2xuRnpYNjh0Ni1MenZUa0sxakVPMWh5bFRUaGpyejlLVTFrRDJsNXlNNA?oc=5",
+        "publisher": "El Correo de Andalucía",
+        "published_at": "2026-12-18T07:27:24+00:00",
+        "discovered_at": "2026-12-18T11:24:31.533244+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-e3745176684e09",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Maquette Terre-Lune pour visualiser les phases — variation : El mercadillo navideño con más de 30 puestos de artesanía y gastronomía",
+      "tags": [
+        "astronomie",
+        "Terre",
+        "Lune",
+        "maquette",
+        "inspiration en ligne",
+        "el mercadillo navideño con más de 30 puestos de artesanía y gastronomía"
+      ],
+      "minutes": 95,
+      "level": "Intermédiaire",
+      "time": "1 h 35",
+      "age": "Dès 12 ans; LED basse tension",
+      "materials": [
+        "Carton base : 300 × 200 mm",
+        "Boule légère de 30 mm : 1",
+        "Boule de 100 mm : 1",
+        "Tige bois : 250 mm",
+        "Lampe LED froide : 1",
+        "Peinture : 3 couleurs",
+        "Pâte adhésive : 1 morceau"
+      ],
+      "steps": [
+        "Fixer la boule de 100 mm sur la base pour représenter la Terre et la boule de 30 mm sur la tige comme Lune.",
+        "Placer une LED froide à environ 250 mm de la Terre pour représenter le Soleil; ne pas utiliser de flamme.",
+        "Dans une pièce assombrie, tenir la maquette de Lune à hauteur de la Terre et la déplacer autour d'elle.",
+        "Observer la partie éclairée depuis la position de la Terre à huit positions de la Lune.",
+        "Dessiner sur la base les huit apparences observées et leur position orbitale.",
+        "Écrire que la maquette n'est pas à l'échelle des diamètres ni des distances.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo navideño con más de 30 puestos de artesanía y gastronomía » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "La phase vient de la portion éclairée visible depuis la Terre; ne pas confondre avec l'ombre de la Terre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Base 300 × 200 mm; Terre Ø 100 mm; Lune Ø 30 mm; tige 250 mm; distance de démonstration 250 mm, non à l'échelle réelle.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 200,
+          "label": "Base de démonstration"
+        },
+        {
+          "type": "circle",
+          "x_mm": 100,
+          "y_mm": 50,
+          "diameter_mm": 100,
+          "label": "Terre — maquette Ø 100 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 230,
+          "y_mm": 85,
+          "diameter_mm": 30,
+          "label": "Lune — maquette Ø 30 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "El mercadillo navideño con más de 30 puestos de artesanía y gastronomía que podrás visitar este domingo en un pueblo de Huelva - Huelva Información",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3FMcXdJRDFMZzJfV0UwWjZKTjdQOENUVXdleVlDSWFOM3F0Nlc1YmtTTEpqMGZGNlVEYUNRVHAyd21VMFFySGhrYXBCbVRCdnY1TXJsTFRlZWRzb1FpejgzUVJxcVZDSWdnaXV3M0ktWm9BOE5qT0ZBdEVVZFE5c1ZQdUpnWUdYbzFDekFPcTJpUVNwZEpCQTZSTld3cF9MTEo3WWtSZHBMWnpYNmUwX3Zla2RFT2F6ZGRyZllsMnrSAcYBQVVfeXFMT2hLWTB2d0lOMUJVY3FndGUzX3ZRT3NLZmpmaUZ1LXVDbS1MYjNtMGt1bWljUHd2RzhmeUFPQk9qSzdYOXhLZjQ2bGlQdzgwc3RYV0VLOTR2dFpzLUhZQWkybFlWaFVKSExReWstN3B0WmZnN3pJRElzSHpaN2NjUW1aa2tMNGRvdk93TEJkVVpFelVlQW5VYnBULVd6cXVUTVlaQWNsQVZPelQ3RHBPY3hmWDI4b2dqTWRDX1Njakd0MWw0QTBR?oc=5",
+        "publisher": "Huelva Información",
+        "published_at": "2026-12-18T06:30:18+00:00",
+        "discovered_at": "2026-12-18T11:24:31.533495+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-9638be8a2dcdf3",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y — variation : Torrevieja inaugura este viernes su mercado navideño con artesanía y gas",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "taboadela celebrará un mercadillo navideño con artesanía, gastronomía y",
+        "torrevieja inaugura este viernes su mercado navideño con artesanía y gas"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Torrevieja inaugura este viernes su mercado navideño con artesanía y gas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Torrevieja inaugura este viernes su mercado navideño con artesanía y gastronomía en el Paseo Vista Alegre - Todo Cultura Vega Baja",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWpVTVhQNVdsRk5GUVlLVU81ZE9ONnZ6RDF2NnVyZzJISjdSR21UQUxLM2c5LUo0eHFCOGRIeWFONnVuZnZoalUxVlNOWlNhNkQwUmhsM1otZjVWRkZWU3JLUlozVkd2RFFtaktOcjBQNE9ZS0FnMHpIVTB3Z2ZsY3d4TjF6R09CVWJVRnFFWUg1N1MyQnBucTlpckxHeWdBdzBtV1BDXzNJQUFqOWpLTlFNRlZUSTZMQjliNDFmSXlxT0QtNk1OQUxpMWNEXzQ1cElv?oc=5",
+        "publisher": "Todo Cultura Vega Baja",
+        "published_at": "2026-12-17T17:10:05+00:00",
+        "discovered_at": "2026-12-18T11:24:31.535286+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-dessin-7341ca3bc43fee",
+      "family_id": "dessin",
+      "kind": "project",
+      "category": "dessin",
+      "title": "Nature morte au crayon avec trois objets — variation : Tribune – GEO multimodal : quand la création s’affranchit de son rôle d’",
+      "tags": [
+        "dessin",
+        "crayon",
+        "nature morte",
+        "observation",
+        "inspiration en ligne",
+        "tribune – geo multimodal : quand la création s’affranchit de son rôle d’"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min",
+      "age": "Dès 9 ans",
+      "materials": [
+        "Papier à dessin : 1 feuille A4",
+        "Crayon HB : 1",
+        "Crayon 2B : 1",
+        "Gomme mie de pain : 1",
+        "Tasse, fruit et boîte : 1 de chaque"
+      ],
+      "steps": [
+        "Placer les trois objets sur une table, avec un espace visible entre eux et une lumière venant d'un seul côté.",
+        "Tracer un cadre de travail de 180 × 250 mm sur la feuille.",
+        "Repérer au crayon léger la hauteur totale et la largeur totale de la composition.",
+        "Construire chaque objet avec des formes simples : ellipse pour l'ouverture de la tasse, cercle pour le fruit et rectangles pour la boîte.",
+        "Ajouter les contours propres, puis ombrer les faces opposées à la lumière avec le 2B.",
+        "Garder une zone blanche sur chaque objet pour marquer le reflet.",
+        "Variation décorative facultative : reprendre le thème « Tribune – GEO multimodal : quand la création s’affranchit de son rôle d’ » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Comparer les hauteurs relatives des objets avant d'ajouter les ombres. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre de composition 180 × 250 mm sur A4; zone de dessin centrée, objets disposés dans une largeur d'environ 160 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 250,
+          "label": "Cadre de composition"
+        },
+        {
+          "type": "circle",
+          "x_mm": 20,
+          "y_mm": 30,
+          "diameter_mm": 45,
+          "label": "Repère fruit — déplacer selon la composition"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Tribune – GEO multimodal : quand la création s’affranchit de son rôle d’illustration - J'ai un pote dans la com",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vZ1BLSGVOaEhUOWlFMEd0SjdLT1N6UFlUcGtVeWJoRmFjNG5UU3UtbFFNa1lKdXppUFVvdzh5Uk9ubzhrbnJyVTRzU3JuWUU5OFJqWnJyYlVFbUN2MGI0YnFXSThmWENlUV9xY18zcUlQTmVmRl9v?oc=5",
+        "publisher": "J'ai un pote dans la com",
+        "published_at": "2026-12-17T09:01:26+00:00",
+        "discovered_at": "2026-12-18T11:24:31.536029+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-jardinage-d82908fcac92a4",
+      "family_id": "jardinage",
+      "kind": "project",
+      "category": "jardinage",
+      "title": "Bac surélevé compact — variation : Cuisine, jardinage et bricolage : les recettes de Jean Goré, nouveau cen",
+      "tags": [
+        "jardinage",
+        "bac surélevé compact",
+        "inspiration en ligne",
+        "cuisine, jardinage et bricolage : les recettes de jean goré, nouveau cen"
+      ],
+      "minutes": 45,
+      "level": "Intermédiaire",
+      "time": "45 min",
+      "age": "Dès 12 ans; adapter les outils à l’âge et respecter les consignes des matériaux.",
+      "materials": [
+        "Contenant percé : 1, environ 280 × 196 mm",
+        "Substrat : 1 L",
+        "Gravier drainant : 200 ml",
+        "Plants : 1 à 3"
+      ],
+      "steps": [
+        "Visser deux planches 600 × 200 mm entre deux planches 400 × 200 mm avec avant-trous; poser géotextile sans boucher les sorties; remplir de terreau et arroser pour contrôler l’écoulement.",
+        "Mesurer et tracer le patron principal de 280 × 196 mm à l’échelle 1:1; marquer tous les repères au crayon et vérifier les dimensions.",
+        "Faire un essai à blanc ou sur une chute; corriger l’alignement avant la coupe, le pliage, la couture ou le collage définitif.",
+        "Réaliser l’assemblage progressivement en contrôlant les mesures après chaque opération; respecter les temps de séchage ou de fixation indiqués sur les matériaux.",
+        "Égaliser les bords, rentrer les fils ou fixer les attaches, nettoyer la surface et vérifier la solidité avant usage.",
+        "Variation décorative facultative : reprendre le thème « Cuisine, jardinage et bricolage : les recettes de Jean Goré, nouveau cen » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Choisir une espèce adaptée à la lumière et au climat; conserver les trous de drainage dégagés. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Patron principal 280 × 196 mm à l’échelle 1:1; reporter les repères cotés décrits dans les étapes.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 280,
+          "height_mm": 196,
+          "label": "Patron 1:1 280 × 196 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Cuisine, jardinage et bricolage : les recettes de Jean Goré, nouveau centenaire de Pontorson, pour rester en pleine forme - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPejgwbVdQVEItTlY5SEhFZmxfbzlCNHA0cmp3ZjBVZ2FfdDhhQTl2X3JKU1Qxd2NaVnlnV3ZxbTNydFRKMUJMcjNZNUZLeW16U1lGOXNCOGFPTk5JTmpMb1hkdGR2N3ItSzJwVHV2Nk1YT1BRSTFhLXBFbkNFd3o2VENzMlFfR1VoX1Vvd19taTRxQWJIMVcyUTlOWVE2cGU5QUJDZ1UxVk5hb1NRT2kyZ25sWnFBWVFVemwyNmhQMTJNdUFfbG5iSDZoajlzWmduQURHdXZPMG1uT3h4dUNTdm5OUVNvZnBnQ01jU3JjTFlsVHpoVVR0QjBUSUpOQ0tUQ0tPVVRIdDlKVUtBUnhNSXNBR0pCTkdfLUo4QkZkNmRMelN1Y04tYXVsZU5CeVh0?oc=5",
+        "publisher": "Ouest-France",
+        "published_at": "2026-12-17T07:00:22+00:00",
+        "discovered_at": "2026-12-18T11:24:31.536282+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-b202321a95255c",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Plaque décorative de porte en bois — variation : 28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル — variation : Artisanat : le Jura, le berceau du jouet en bois - France TV",
+      "tags": [
+        "bois",
+        "plaque",
+        "peinture",
+        "décoration",
+        "inspiration en ligne",
+        "28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル",
+        "artisanat : le jura, le berceau du jouet en bois - france tv"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min + séchage",
+      "age": "Dès 8 ans; perçage par un adulte",
+      "materials": [
+        "Contreplaqué poncé : 180 × 80 × 6 mm",
+        "Peinture acrylique : 10 ml",
+        "Pinceau : 1",
+        "Ficelle : 300 mm",
+        "Papier abrasif fin : 1 feuille",
+        "Colle à bois : 2 ml"
+      ],
+      "steps": [
+        "Poncer les arêtes dans le sens du bois et enlever la poussière.",
+        "Appliquer une couche de fond sur la face et les chants; laisser sécher.",
+        "Peindre un motif simple ou inscrire un mot avec un pinceau fin.",
+        "Demander à un adulte de percer un trou de 4 mm à 10 mm du bord supérieur, au centre.",
+        "Passer la ficelle dans le trou et faire un nœud solide.",
+        "Laisser sécher complètement avant de suspendre la plaque.",
+        "Variation décorative facultative : reprendre le thème « 28、29日富岡でクラフトフェア 木工や陶器の作品並ぶ キッチンカーも出店 - 福島民報デジタル » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Artisanat : le Jura, le berceau du jouet en bois - France TV » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester les couleurs sur une chute du même bois, car le grain peut les assombrir. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Plaque rectangulaire 180 × 80 mm, coins adoucis sur un rayon de 5 mm; trou Ø 4 mm centré à 10 mm du bord haut.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 80,
+          "label": "Plaque — 1 pièce, coins adoucis"
+        },
+        {
+          "type": "circle",
+          "x_mm": 88,
+          "y_mm": 10,
+          "diameter_mm": 4,
+          "label": "Trou de suspension Ø 4 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Artisanat : le Jura, le berceau du jouet en bois - France TV",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVpLdkY5ZHF0SWxTZXBaS093X09SUzk3cERXSzMyZVNPaVMtSG0xTkhRUzloYVdueUwzNFNWdXUxT3ZSZFpIeUZXVEpHN1Z3TEp2RHpHeEVSLUoxM1lKdFNsUlZTbjlkSlJUbnF3VGNkaTBlYWZPYnlHdzFycE1maXctR0ZKUmxBcE4xRmd1LTYwdFFSOG5QWENFYlJ3WGJtUGs0R1U2aFF6Zw?oc=5",
+        "publisher": "France TV",
+        "published_at": "2026-12-16T12:55:16+00:00",
+        "discovered_at": "2026-12-18T11:24:31.536783+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

@@ -10,24 +10,24 @@
     "tricot": 16,
     "broderie": 12,
     "papier": 21,
-    "bois": 30,
-    "dessin": 10,
+    "bois": 31,
+    "dessin": 11,
     "peinture": 20,
     "origami": 9,
     "scrapbooking": 10,
     "bijoux": 15,
     "modelage": 14,
-    "macrame": 11,
+    "macrame": 12,
     "resine": 9,
-    "jardinage": 12,
+    "jardinage": 13,
     "cuisine_creative": 14,
     "recyclage": 12,
     "jeux": 9,
-    "decoration": 35,
+    "decoration": 36,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 39,
+    "astronomie": 41,
     "echecs": 9
   },
   "cells": [
@@ -542,7 +542,8 @@
       "creation_ids": [
         "bois-debutant-moyen-plaque-porte",
         "robot-bois-79076890e47b41",
-        "robot-bois-d283df2a4eff01"
+        "robot-bois-d283df2a4eff01",
+        "robot-bois-b202321a95255c"
       ],
       "status": "complete"
     },
@@ -644,7 +645,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "dessin-debutant-moyen-nature-morte"
+        "dessin-debutant-moyen-nature-morte",
+        "robot-dessin-7341ca3bc43fee"
       ],
       "status": "complete"
     },
@@ -1280,7 +1282,8 @@
       "duration_label": "plus d'1 h",
       "creation_ids": [
         "macrame-confirme-long-panneau",
-        "robot-macrame-046f5c024344a7"
+        "robot-macrame-046f5c024344a7",
+        "robot-macrame-df9f38c724b874"
       ],
       "status": "complete"
     },
@@ -1422,7 +1425,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "jardinage-intermédiaire-to_60-5"
+        "jardinage-intermédiaire-to_60-5",
+        "robot-jardinage-d82908fcac92a4"
       ],
       "status": "complete"
     },
@@ -1760,7 +1764,8 @@
         "robot-decoration-25a02a6c636ae1",
         "robot-decoration-978f3d1f83cc26",
         "robot-decoration-edf7685f6dc57b",
-        "robot-decoration-3dc4c13317df8d"
+        "robot-decoration-3dc4c13317df8d",
+        "robot-decoration-e0e558089fb280"
       ],
       "status": "complete"
     },
@@ -2203,7 +2208,8 @@
         "robot-astronomie-512f62ee92edba",
         "robot-astronomie-22715c004ff01f",
         "robot-astronomie-38a92d7c208b33",
-        "robot-astronomie-0467127ec52e7a"
+        "robot-astronomie-0467127ec52e7a",
+        "robot-astronomie-e3745176684e09"
       ],
       "status": "complete"
     },
@@ -2236,7 +2242,8 @@
         "robot-astronomie-ac8f4791a59503",
         "robot-astronomie-c8fc302e406149",
         "robot-astronomie-670f87507a3187",
-        "robot-astronomie-33e9bc915ec065"
+        "robot-astronomie-33e9bc915ec065",
+        "robot-astronomie-9638be8a2dcdf3"
       ],
       "status": "complete"
     },
