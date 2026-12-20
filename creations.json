@@ -21973,6 +21973,152 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-0d02d7edcfd5fa",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Roue d'observation des phases lunaires — variation : La Feria del Puerto presenta una oferta de artesanía, emprendedurismo y — variation : Torrevieja inaugura este viernes su mercado navideño con artesanía y gas",
+      "tags": [
+        "astronomie",
+        "Lune",
+        "roue",
+        "papier",
+        "inspiration en ligne",
+        "la feria del puerto presenta una oferta de artesanía, emprendedurismo y",
+        "torrevieja inaugura este viernes su mercado navideño con artesanía y gas"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min",
+      "age": "Dès 10 ans; attache parisienne à poser avec aide",
+      "materials": [
+        "Carton léger : 2 feuilles A4",
+        "Attache parisienne : 1",
+        "Crayon : 1",
+        "Compas : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Découper deux disques de 120 mm de diamètre.",
+        "Sur le disque inférieur, diviser le tour en huit secteurs et écrire huit positions d'observation, sans associer de date fixe.",
+        "Dans chaque secteur, dessiner un cercle de 25 mm et une forme d'éclairage différente comme support de comparaison.",
+        "Découper une fenêtre de 30 × 30 mm dans le disque supérieur.",
+        "Superposer les disques et fixer leur centre avec l'attache parisienne.",
+        "Tourner la roue pour comparer les dessins aux phases réellement observées depuis son lieu.",
+        "Variation décorative facultative : reprendre le thème « La Feria del Puerto presenta una oferta de artesanía, emprendedurismo y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Torrevieja inaugura este viernes su mercado navideño con artesanía y gas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Cette roue sert à observer et comparer; elle ne prédit pas les phases à une date donnée. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Deux disques Ø 120 mm; huit secteurs; fenêtre 30 × 30 mm; axe central Ø 3 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 120,
+          "label": "Disque inférieur — 1 pièce"
+        },
+        {
+          "type": "circle",
+          "x_mm": 130,
+          "y_mm": 0,
+          "diameter_mm": 120,
+          "label": "Disque supérieur — 1 pièce"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 175,
+          "y_mm": 45,
+          "width_mm": 30,
+          "height_mm": 30,
+          "label": "Fenêtre — découper dans le disque supérieur"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Torrevieja inaugura este viernes su mercado navideño con artesanía y gastronomía en el paseo Vista Alegre - Diario de la Vega",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ1Bld2pkYU9wYXhGdEZhWkI5WnJnclR5cWVSRG5ROTVjdDZjWWdJLW9XZUFZZHRLU3NXZkM0V3FNOUJNMEd6Vjh0c2ZMLTJ3WkNpTXJmOUduOXVkNjZUbkhqYUtFN016dTdoTThFRllHSUFMMEN6VDh1UWpta2tIZGRTZE00V254QkZlV2EweEZaX0JlZi1kOFh3Ty1YZ2VCSWxZN3VTUUs4UVhDRnNtQlNoN2FkN2hNTUU4Snpmb1BRSnZWSzJLUFpSMmQzRVRGb1hV?oc=5",
+        "publisher": "Diario de la Vega",
+        "published_at": "2026-12-19T12:45:59+00:00",
+        "discovered_at": "2026-12-20T10:53:22.867709+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-2ac4314da287f4",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y — variation : Torrevieja inaugura este viernes su mercado navideño con artesanía y gas — variation : Tradición, gastronomía y artesanía: Santa Cruz muestra su Navidad en Rad",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "taboadela celebrará un mercadillo navideño con artesanía, gastronomía y",
+        "torrevieja inaugura este viernes su mercado navideño con artesanía y gas",
+        "tradición, gastronomía y artesanía: santa cruz muestra su navidad en rad"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Torrevieja inaugura este viernes su mercado navideño con artesanía y gas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Tradición, gastronomía y artesanía: Santa Cruz muestra su Navidad en Rad » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Tradición, gastronomía y artesanía: Santa Cruz muestra su Navidad en Radio MARCA Tenerife - Radio Marca Tenerife",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXlWek8zOFhvZEFYSXNrYThJNVF6NWhCYlZ2eGx5VENmTTN0YXhJLWlyY3hmRHAzbDVRMVQzbldaaC04R0h0TUNGZWFHWE85eFY1Y25JbnFOOXFWeHZDT0p2eXl2Zll0UUlzMnNNZmVLdlY1am9qQ0d5LS1EdHAzM2RaM0h6Vm5udFl5VXQ0T2h0M1BuT1F1NFV3dWRaV21uV3VGbEo1ZW9IZkdEVERUSmd6NzF3d2xZZ2RqblhCalRqQXFFbGc?oc=5",
+        "publisher": "Radio Marca Tenerife",
+        "published_at": "2026-12-18T16:14:29+00:00",
+        "discovered_at": "2026-12-20T10:53:22.868835+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

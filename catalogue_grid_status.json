@@ -27,7 +27,7 @@
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 43,
+    "astronomie": 45,
     "echecs": 9
   },
   "cells": [
@@ -2159,7 +2159,8 @@
       "creation_ids": [
         "astro-debutant-moyen-roue-lune",
         "robot-astronomie-6b9ef638fe178b",
-        "robot-astronomie-039138bc6d82d7"
+        "robot-astronomie-039138bc6d82d7",
+        "robot-astronomie-0d02d7edcfd5fa"
       ],
       "status": "complete"
     },
@@ -2247,7 +2248,8 @@
         "robot-astronomie-c8fc302e406149",
         "robot-astronomie-670f87507a3187",
         "robot-astronomie-33e9bc915ec065",
-        "robot-astronomie-9638be8a2dcdf3"
+        "robot-astronomie-9638be8a2dcdf3",
+        "robot-astronomie-2ac4314da287f4"
       ],
       "status": "complete"
     },
