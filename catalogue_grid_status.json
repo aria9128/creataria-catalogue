@@ -5,29 +5,29 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 18,
+    "couture": 19,
     "crochet": 14,
     "tricot": 16,
     "broderie": 12,
     "papier": 21,
-    "bois": 31,
+    "bois": 33,
     "dessin": 12,
-    "peinture": 20,
+    "peinture": 21,
     "origami": 9,
     "scrapbooking": 10,
-    "bijoux": 16,
+    "bijoux": 17,
     "modelage": 14,
     "macrame": 12,
     "resine": 9,
     "jardinage": 13,
     "cuisine_creative": 14,
-    "recyclage": 12,
+    "recyclage": 13,
     "jeux": 9,
     "decoration": 36,
     "textile": 11,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 45,
+    "astronomie": 47,
     "echecs": 9
   },
   "cells": [
@@ -62,7 +62,8 @@
       "creation_ids": [
         "couture-debutant-long-housse",
         "robot-couture-49d22468ed0cd5",
-        "robot-couture-171dc4cd9d2039"
+        "robot-couture-171dc4cd9d2039",
+        "robot-couture-3b07e7dbf23b3a"
       ],
       "status": "complete"
     },
@@ -565,7 +566,8 @@
       "creation_ids": [
         "bois-intermediaire-court-marque-page",
         "robot-bois-0582f05e678ade",
-        "robot-bois-e5e444306fe028"
+        "robot-bois-e5e444306fe028",
+        "robot-bois-f8b7bd442d3433"
       ],
       "status": "complete"
     },
@@ -601,7 +603,8 @@
         "bois-confirme-court-sous-verre",
         "robot-bois-1e229970f16b4f",
         "robot-bois-3c60ea293c7b03",
-        "robot-bois-ef7a8f2d7bc4a8"
+        "robot-bois-ef7a8f2d7bc4a8",
+        "robot-bois-f039a4b14c7d20"
       ],
       "status": "complete"
     },
@@ -750,7 +753,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "peinture-débutant-over_60-3"
+        "peinture-débutant-over_60-3",
+        "robot-peinture-69457e9457bc15"
       ],
       "status": "complete"
     },
@@ -1021,7 +1025,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "bijoux-debutant-moyen-porte-cle",
-        "robot-bijoux-03e781f1639d5f"
+        "robot-bijoux-03e781f1639d5f",
+        "robot-bijoux-5f9bbe91845181"
       ],
       "status": "complete"
     },
@@ -1594,7 +1599,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "recyclage-débutant-over_60-3"
+        "recyclage-débutant-over_60-3",
+        "robot-recyclage-05a29c4e2acee7"
       ],
       "status": "complete"
     },
@@ -2179,7 +2185,8 @@
         "robot-astronomie-64f93ebbfd34c3",
         "robot-astronomie-35615cdc6c6cf2",
         "robot-astronomie-b088aa26dbdf71",
-        "robot-astronomie-b6f35e2e53e8d1"
+        "robot-astronomie-b6f35e2e53e8d1",
+        "robot-astronomie-9c097460867c5b"
       ],
       "status": "complete"
     },
@@ -2249,7 +2256,8 @@
         "robot-astronomie-670f87507a3187",
         "robot-astronomie-33e9bc915ec065",
         "robot-astronomie-9638be8a2dcdf3",
-        "robot-astronomie-2ac4314da287f4"
+        "robot-astronomie-2ac4314da287f4",
+        "robot-astronomie-a77699f880f4ee"
       ],
       "status": "complete"
     },
