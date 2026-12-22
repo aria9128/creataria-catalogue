@@ -8,15 +8,15 @@
     "couture": 19,
     "crochet": 14,
     "tricot": 16,
-    "broderie": 12,
+    "broderie": 14,
     "papier": 21,
-    "bois": 33,
+    "bois": 35,
     "dessin": 12,
     "peinture": 21,
     "origami": 9,
     "scrapbooking": 10,
     "bijoux": 17,
-    "modelage": 14,
+    "modelage": 16,
     "macrame": 12,
     "resine": 9,
     "jardinage": 13,
@@ -24,10 +24,10 @@
     "recyclage": 13,
     "jeux": 9,
     "decoration": 36,
-    "textile": 11,
+    "textile": 12,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 47,
+    "astronomie": 48,
     "echecs": 9
   },
   "cells": [
@@ -402,7 +402,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "broderie-confirmé-to_60-8",
-        "robot-broderie-5f67c2614c1e21"
+        "robot-broderie-5f67c2614c1e21",
+        "robot-broderie-525f069979bf5c"
       ],
       "status": "complete"
     },
@@ -412,7 +413,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "broderie-confirmé-over_60-9"
+        "broderie-confirmé-over_60-9",
+        "robot-broderie-94d99e6be2917d"
       ],
       "status": "complete"
     },
@@ -567,7 +569,8 @@
         "bois-intermediaire-court-marque-page",
         "robot-bois-0582f05e678ade",
         "robot-bois-e5e444306fe028",
-        "robot-bois-f8b7bd442d3433"
+        "robot-bois-f8b7bd442d3433",
+        "robot-bois-facb1a048f3e1c"
       ],
       "status": "complete"
     },
@@ -628,7 +631,8 @@
         "bois-confirme-long-boite-coulissante",
         "robot-bois-39b64ce4224aba",
         "robot-bois-aa54d80edb91f4",
-        "robot-bois-4384f01a475724"
+        "robot-bois-4384f01a475724",
+        "robot-bois-1840bc6a993845"
       ],
       "status": "complete"
     },
@@ -1122,7 +1126,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "modelage-debutant-moyen-petit-pot"
+        "modelage-debutant-moyen-petit-pot",
+        "robot-modelage-d9cb9fcd71cdd8"
       ],
       "status": "complete"
     },
@@ -1132,7 +1137,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "modelage-debutant-long-coupelle"
+        "modelage-debutant-long-coupelle",
+        "robot-modelage-f60e1356f105d8"
       ],
       "status": "complete"
     },
@@ -1932,7 +1938,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "textile-intermédiaire-over_60-6"
+        "textile-intermédiaire-over_60-6",
+        "robot-textile-a50213c8c45211"
       ],
       "status": "complete"
     },
@@ -2186,7 +2193,8 @@
         "robot-astronomie-35615cdc6c6cf2",
         "robot-astronomie-b088aa26dbdf71",
         "robot-astronomie-b6f35e2e53e8d1",
-        "robot-astronomie-9c097460867c5b"
+        "robot-astronomie-9c097460867c5b",
+        "robot-astronomie-ff4b86398b3494"
       ],
       "status": "complete"
     },
