@@ -5,12 +5,12 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 19,
-    "crochet": 14,
+    "couture": 20,
+    "crochet": 15,
     "tricot": 16,
     "broderie": 14,
-    "papier": 21,
-    "bois": 35,
+    "papier": 22,
+    "bois": 36,
     "dessin": 12,
     "peinture": 21,
     "origami": 9,
@@ -19,15 +19,15 @@
     "modelage": 16,
     "macrame": 12,
     "resine": 9,
-    "jardinage": 13,
-    "cuisine_creative": 14,
+    "jardinage": 15,
+    "cuisine_creative": 15,
     "recyclage": 13,
     "jeux": 9,
-    "decoration": 36,
+    "decoration": 37,
     "textile": 12,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 48,
+    "astronomie": 49,
     "echecs": 9
   },
   "cells": [
@@ -63,7 +63,8 @@
         "couture-debutant-long-housse",
         "robot-couture-49d22468ed0cd5",
         "robot-couture-171dc4cd9d2039",
-        "robot-couture-3b07e7dbf23b3a"
+        "robot-couture-3b07e7dbf23b3a",
+        "robot-couture-0f34c36a583776"
       ],
       "status": "complete"
     },
@@ -212,7 +213,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "crochet-confirme-moyen-amigurumi",
-        "robot-crochet-6ec687551ebee0"
+        "robot-crochet-6ec687551ebee0",
+        "robot-crochet-569e1a1291b354"
       ],
       "status": "complete"
     },
@@ -482,7 +484,8 @@
         "robot-papier-6fa63db133e955",
         "robot-papier-e90aaa1f612a0c",
         "robot-papier-83b2714b9cf8ec",
-        "robot-papier-c402c4c3d7360f"
+        "robot-papier-c402c4c3d7360f",
+        "robot-papier-e52f5eee6a8a23"
       ],
       "status": "complete"
     },
@@ -533,7 +536,8 @@
         "robot-bois-cfd9e9027df1c9",
         "robot-bois-9dfd7dc41664e7",
         "robot-bois-39723c78d1dea4",
-        "robot-bois-30bf735938fd50"
+        "robot-bois-30bf735938fd50",
+        "robot-bois-9e2081eb4e8487"
       ],
       "status": "complete"
     },
@@ -1398,7 +1402,8 @@
       "creation_ids": [
         "jardinage-débutant-under_30-1",
         "robot-jardinage-ee25f8d5b1614d",
-        "robot-jardinage-38ff2ce59aaef9"
+        "robot-jardinage-38ff2ce59aaef9",
+        "robot-jardinage-30a89ecec65d28"
       ],
       "status": "complete"
     },
@@ -1460,7 +1465,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "jardinage-confirmé-under_30-7",
-        "robot-jardinage-d9de18bcdc01ee"
+        "robot-jardinage-d9de18bcdc01ee",
+        "robot-jardinage-0d3036a9a52f64"
       ],
       "status": "complete"
     },
@@ -1523,7 +1529,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "cuisine-intermediaire-court-roules-concombre"
+        "cuisine-intermediaire-court-roules-concombre",
+        "robot-cuisine_creative-6732219796db31"
       ],
       "status": "complete"
     },
@@ -1779,7 +1786,8 @@
         "robot-decoration-978f3d1f83cc26",
         "robot-decoration-edf7685f6dc57b",
         "robot-decoration-3dc4c13317df8d",
-        "robot-decoration-e0e558089fb280"
+        "robot-decoration-e0e558089fb280",
+        "robot-decoration-a8d1265b3368bb"
       ],
       "status": "complete"
     },
@@ -2278,7 +2286,8 @@
         "astro-confirme-long-atlas-personnel",
         "robot-astronomie-4b38b90f1f13b6",
         "robot-astronomie-3cb17c58a502d8",
-        "robot-astronomie-6d01de2c9dff9d"
+        "robot-astronomie-6d01de2c9dff9d",
+        "robot-astronomie-beddc4884d54cc"
       ],
       "status": "complete"
     },
