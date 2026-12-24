@@ -23750,6 +23750,338 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-c20a62bbd2755b",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Maquette Terre-Lune pour visualiser les phases — variation : Un mercado navideño en una casa de campo de Madrid: artesanía, marcas em — variation : La gastronomía, los caftanes y la artesanía marroquí conquistan el bazar",
+      "tags": [
+        "astronomie",
+        "Terre",
+        "Lune",
+        "maquette",
+        "inspiration en ligne",
+        "un mercado navideño en una casa de campo de madrid: artesanía, marcas em",
+        "la gastronomía, los caftanes y la artesanía marroquí conquistan el bazar"
+      ],
+      "minutes": 95,
+      "level": "Intermédiaire",
+      "time": "1 h 35",
+      "age": "Dès 12 ans; LED basse tension",
+      "materials": [
+        "Carton base : 300 × 200 mm",
+        "Boule légère de 30 mm : 1",
+        "Boule de 100 mm : 1",
+        "Tige bois : 250 mm",
+        "Lampe LED froide : 1",
+        "Peinture : 3 couleurs",
+        "Pâte adhésive : 1 morceau"
+      ],
+      "steps": [
+        "Fixer la boule de 100 mm sur la base pour représenter la Terre et la boule de 30 mm sur la tige comme Lune.",
+        "Placer une LED froide à environ 250 mm de la Terre pour représenter le Soleil; ne pas utiliser de flamme.",
+        "Dans une pièce assombrie, tenir la maquette de Lune à hauteur de la Terre et la déplacer autour d'elle.",
+        "Observer la partie éclairée depuis la position de la Terre à huit positions de la Lune.",
+        "Dessiner sur la base les huit apparences observées et leur position orbitale.",
+        "Écrire que la maquette n'est pas à l'échelle des diamètres ni des distances.",
+        "Variation décorative facultative : reprendre le thème « Un mercado navideño en una casa de campo de Madrid: artesanía, marcas em » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La gastronomía, los caftanes y la artesanía marroquí conquistan el bazar » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "La phase vient de la portion éclairée visible depuis la Terre; ne pas confondre avec l'ombre de la Terre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Base 300 × 200 mm; Terre Ø 100 mm; Lune Ø 30 mm; tige 250 mm; distance de démonstration 250 mm, non à l'échelle réelle.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 200,
+          "label": "Base de démonstration"
+        },
+        {
+          "type": "circle",
+          "x_mm": 100,
+          "y_mm": 50,
+          "diameter_mm": 100,
+          "label": "Terre — maquette Ø 100 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 230,
+          "y_mm": 85,
+          "diameter_mm": 30,
+          "label": "Lune — maquette Ø 30 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "La gastronomía, los caftanes y la artesanía marroquí conquistan el bazar diplomático de Nueva Delhi - Rue20 Español",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0I4bWFUWUdiUER5dVdMWXFXcHF5a0tnQjU2b3NMOXl1M0ZacjJJT19lSVZGRHNRSERtV0J1NGYzVENkNzFzOXdDdlpSc29Ua0dOX2k5Z3ZKYTNpUWdzSnpucFZDVjk4eWJya0pZUUo1dlZEYnJJek1tZEZfMXVDb21zb2diSlVsMFQwTU9NUkszTC1pTHNjdXJDYjhZTmtMejVPTjhnbTJkcDdSQ1NEQ1pBbk94ZUNETkRlZkRJck9ZS0VqMS0xVDg3MA?oc=5",
+        "publisher": "Rue20 Español",
+        "published_at": "2026-12-24T08:58:10+00:00",
+        "discovered_at": "2026-12-24T12:33:04.897550+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-c183c8eb1b8d37",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a — variation : La Feira do Mel de Montaña de Muras aunará este sábado 21 en O Viveiró g — variation : Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50 — variation : La ciudad con un gran mercadillo ideal para visitar el 25 de diciembre:",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "la fira del moniato vuelve a albal este fin de semana con gastronomía, a",
+        "la feira do mel de montaña de muras aunará este sábado 21 en o viveiró g",
+        "tías inaugura la iv muestra de artesanía por navidad con alrededor de 50",
+        "la ciudad con un gran mercadillo ideal para visitar el 25 de diciembre:"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « La Fira del Moniato vuelve a Albal este fin de semana con gastronomía, a » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La Feira do Mel de Montaña de Muras aunará este sábado 21 en O Viveiró g » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Tías inaugura la IV Muestra de Artesanía por Navidad con alrededor de 50 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La ciudad con un gran mercadillo ideal para visitar el 25 de diciembre: » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "La ciudad con un gran mercadillo ideal para visitar el 25 de diciembre: más de 50 puestos con artesanía, gastronomía y un belén monumental - El Español",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMXZvbXVqY3cxR09jSHEwYmhRSVAyUlRMUTItN0NDb2plNU5rdy1acF9LT2IteWRIVzRoTUc1TzFjcVB1SVg3UkpLWkx3SjJrVHNnNmZEakoxcFZXWGR2d09oVHItTnhfaE16ak50ZmZRV0FTX2k0WDY1SWhnSW5MUVpzeGhjdGdDMUJVNEpXa19hZnY5d0xLaWd5NV9QT0hKUUZfRU9ON053Y0hkWHVJVVllQ3hpSTJNOHdHbV94bHZvWjV2dUtLaVg1UUpJOXZTaGdVZ1YtdV8zUkpzZDJNazNxTXhQeWE5Mkx5SE5qN0ZGbGZWUEcwdlZ30gH_AUFVX3lxTFB1bjJCbmF1cU9MbU5oVC1MdDllQXNrNUFyYUhNUE5MYXRtSkZzR3Q2ZHJPbW5kYnl5dTQ4TmxNUFkwYnFKUXpqMmFxZG9WU3lDYTdWaW9QNXZaMHhWOV8yWFdEM05HMkh0ekgyWDR4Q2pUd2lHM1hROUlUVXEydE01eWEyamY4X2h0THphYkZNbEFSb1l2QlVwbkc4N1hxbHE4X3BMZmlWUVBHRDhVQk9MUmlFUkFnY21hb010M0x2NGNaMlo2aC1EQ3h2dGV3T0MzQlpuRXdUZ1lHTTRVM0g0T24wTmhUUVkwTHVxS0dLWF9GakdzeVJwYlBkb1h1NA?oc=5",
+        "publisher": "El Español",
+        "published_at": "2026-12-24T06:20:29+00:00",
+        "discovered_at": "2026-12-24T12:33:04.898408+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-f85d81e4963b8e",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Boîte décorée en trompe-l'œil — variation : winter — variation : Rede Feminina de Xanxerê fortalece oficinas de artesanato e pintura com",
+      "tags": [
+        "peinture",
+        "boîte",
+        "trompe-l'œil",
+        "inspiration en ligne",
+        "winter",
+        "rede feminina de xanxerê fortalece oficinas de artesanato e pintura com"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 16 ans",
+      "materials": [
+        "Boîte bois : 1, 120 × 80 × 50 mm",
+        "Gesso : 10 ml",
+        "Acrylique : 4 couleurs, 5 ml chacune",
+        "Pinceaux : 3",
+        "Vernis à l'eau compatible : 10 ml"
+      ],
+      "steps": [
+        "Poncer légèrement la boîte avec un abrasif fin et dépoussiérer.",
+        "Appliquer une couche de gesso et laisser sécher selon sa notice.",
+        "Tracer un cadre de 10 mm sur le couvercle et une petite zone d'ombre à 5 mm d'un côté.",
+        "Peindre un motif de livre empilé en respectant une source de lumière en haut à gauche.",
+        "Renforcer les ombres du côté opposé avec une teinte plus foncée.",
+        "Laisser sécher complètement puis appliquer le vernis compatible.",
+        "Variation décorative facultative : reprendre le thème « winter » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Rede Feminina de Xanxerê fortalece oficinas de artesanato e pintura com » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tester les couleurs et le vernis sous la boîte avant de finir la pièce. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Couvercle 120 × 80 mm; cadre peint à 10 mm du bord; ombre portée de 5 mm vers le bas/droite.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 80,
+          "label": "Couvercle 120 × 80 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 10,
+          "y_mm": 10,
+          "width_mm": 100,
+          "height_mm": 60,
+          "label": "Cadre intérieur 100 × 60 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Rede Feminina de Xanxerê fortalece oficinas de artesanato e pintura com apoio do Sicredi - Lance Notícias",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa0pGYmVMUVk2V2dsQXRBT2lBU0ZlY1lwN3Y4V1VhU2llbnY2NDlXNlo3Nk8yV0kwZDE1Y0NOT1B3NzRacDFGTk9mc2U5WEZpNDR2eTVKSVNTeG0zVGQ4SWp6b3R0VVg0T21rQ3NuTnllVmlsb0IyWkItSmh5OVVycHJWenFBd21LZXFxWlAtM21RYzZrLWZLaTFtVWkxYTFvZnFRcXdiaVVRQng2U3Y1NUNiVHA1RVdyN1J1S1NSdmNjQXBaYTkyc3R5TDVUQQ?oc=5",
+        "publisher": "Lance Notícias",
+        "published_at": "2026-12-23T19:04:42+00:00",
+        "discovered_at": "2026-12-24T12:33:04.901034+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-dessin-2b56c825259287",
+      "family_id": "dessin",
+      "kind": "project",
+      "category": "dessin",
+      "title": "Série de poses rapides en silhouettes — variation : Exposição em Teodoro Sampaio celebra biodiversidade do Pontal com fotos, — variation : Otto, le teckel qui a inspiré la création de l’entreprise HeroAlbum, qui",
+      "tags": [
+        "dessin",
+        "silhouette",
+        "mouvement",
+        "anatomie",
+        "inspiration en ligne",
+        "exposição em teodoro sampaio celebra biodiversidade do pontal com fotos,",
+        "otto, le teckel qui a inspiré la création de l’entreprise heroalbum, qui"
+      ],
+      "minutes": 20,
+      "level": "Intermédiaire",
+      "time": "20 min",
+      "age": "Dès 11 ans",
+      "materials": [
+        "Papier : 1 feuille A4",
+        "Crayon 2B : 1",
+        "Minuteur : 1",
+        "Références de poses libres : 4"
+      ],
+      "steps": [
+        "Diviser la feuille en quatre cadres de 85 × 120 mm.",
+        "Choisir une pose simple et régler le minuteur sur 3 minutes.",
+        "Tracer d'abord une ligne d'action courbe ou diagonale qui résume le mouvement.",
+        "Placer la tête, le torse et le bassin en formes ovales, puis relier les membres par des lignes.",
+        "Répéter dans les trois autres cadres en variant la direction et l'équilibre.",
+        "Comparer les silhouettes et corriger les lignes trop rigides.",
+        "Variation décorative facultative : reprendre le thème « Exposição em Teodoro Sampaio celebra biodiversidade do Pontal com fotos, » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Otto, le teckel qui a inspiré la création de l’entreprise HeroAlbum, qui » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Ne pas dessiner les vêtements ou les détails du visage pendant cet exercice; garder l'attention sur le mouvement. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "4 cadres de 85 × 120 mm sur A4, avec 10 mm d'écart; une pose par cadre.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 85,
+          "height_mm": 120,
+          "label": "Cadre de pose — répéter 4 fois"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Otto, le teckel qui a inspiré la création de l’entreprise HeroAlbum, qui transforme vos souvenirs en bande dessinée - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNeERnVjFjSnFPcm44cTIyXzhMMEI0ejV1cl9kR1h4WUdjeWdVOXNONkxzZThBUnpnNVF4cHVkSUFmOUZyTE1GVUNpQUlwbDFFR1ViUEJDZGRrcEt5MDlJYTloam5xLUtYLVI4MGFBR2xEd3FyY1ZDYm8xV1czSWVITnNrdEhnZHpNTzNsOGxHSk9ZWVlBdzc4a2ZMSVVQOHNJY1NnRHdlS3hxclVQX2hmUTZ1YXJVOE44SWpSZzg5TFhEbnRxRG1sZjNRdHZ6WDVrZlhpcDhsUzBLbnN1R0FDS3pVRWNmYW5kVk5FRzM1LVNFelB4UmM5YkxxSTJwazdXVlVVZ1BPcGdOejB3SXFUSGtHSjFmcEV4aC1JblpTWF84ZmlpYWc?oc=5",
+        "publisher": "Ouest-France",
+        "published_at": "2026-12-23T17:01:12+00:00",
+        "discovered_at": "2026-12-24T12:33:04.901840+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-origami-84130a702eeb57",
+      "family_id": "origami",
+      "kind": "project",
+      "category": "origami",
+      "title": "Enveloppe origami pour carte — variation : Elyx et Origami Studio : les agents IA s’invitent dans la création d’int",
+      "tags": [
+        "origami",
+        "enveloppe origami pour carte",
+        "inspiration en ligne",
+        "elyx et origami studio : les agents ia s’invitent dans la création d’int"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min",
+      "age": "Dès 12 ans; adapter les outils à l’âge et respecter les consignes des matériaux.",
+      "materials": [
+        "Papier origami carré : 1 pièce 150 × 150 mm",
+        "Plioir non coupant : 1",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Poser le carré de 210 mm en losange; plier la pointe basse 20 mm au-dessus du centre; rabattre les côtés de 35 mm; plier la pointe haute par-dessus la carte de 100 × 150 mm.",
+        "Mesurer et tracer le patron principal de 150 × 150 mm à l’échelle 1:1; marquer tous les repères au crayon et vérifier les dimensions.",
+        "Faire un essai à blanc ou sur une chute; corriger l’alignement avant la coupe, le pliage, la couture ou le collage définitif.",
+        "Réaliser l’assemblage progressivement en contrôlant les mesures après chaque opération; respecter les temps de séchage ou de fixation indiqués sur les matériaux.",
+        "Égaliser les bords, rentrer les fils ou fixer les attaches, nettoyer la surface et vérifier la solidité avant usage.",
+        "Variation décorative facultative : reprendre le thème « Elyx et Origami Studio : les agents IA s’invitent dans la création d’int » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Plier sur une surface plane avec un plioir non coupant; aligner les pointes avant de marquer chaque pli. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Patron principal 150 × 150 mm à l’échelle 1:1; reporter les repères cotés décrits dans les étapes.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Patron 1:1 150 × 150 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Elyx et Origami Studio : les agents IA s’invitent dans la création d’interfaces - MacGeneration",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU1QTi03VS1JMmNsejFRSFZsOWdFZldtQzF0MHU4N0xRMkNyMFFyelZfc2tzSEszLXhDa1AzMGtUTGJ5S0VNOW9mYnM0RFRVeHJRemZ4V2ItS0xFelVpN00wRFNSa1lNaVBJNTdjcUdBZ3hPVkJ5YXdkT01aejZqbW5GN0JQZ2lnVEplb0dJTlB2NmJ2ekQwTHA4cDdaUTBkMk5jcXQ3V0FBN1JQZU1VeG9ENGV6czlmWlA4RA?oc=5",
+        "publisher": "MacGeneration",
+        "published_at": "2026-12-23T14:12:00+00:00",
+        "discovered_at": "2026-12-24T12:33:04.902972+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

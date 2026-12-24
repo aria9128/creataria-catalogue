@@ -11,9 +11,9 @@
     "broderie": 14,
     "papier": 22,
     "bois": 36,
-    "dessin": 12,
-    "peinture": 21,
-    "origami": 9,
+    "dessin": 13,
+    "peinture": 22,
+    "origami": 10,
     "scrapbooking": 10,
     "bijoux": 17,
     "modelage": 16,
@@ -27,7 +27,7 @@
     "textile": 12,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 49,
+    "astronomie": 51,
     "echecs": 9
   },
   "cells": [
@@ -679,7 +679,8 @@
       "duration_label": "moins de 30 min",
       "creation_ids": [
         "dessin-intermediaire-court-gestes",
-        "robot-dessin-0bca0c18767d13"
+        "robot-dessin-0bca0c18767d13",
+        "robot-dessin-2b56c825259287"
       ],
       "status": "complete"
     },
@@ -820,7 +821,8 @@
       "creation_ids": [
         "peinture-confirme-moyen-boite",
         "robot-peinture-eb8392fb4af9cf",
-        "robot-peinture-4fa618989455a3"
+        "robot-peinture-4fa618989455a3",
+        "robot-peinture-f85d81e4963b8e"
       ],
       "status": "complete"
     },
@@ -851,7 +853,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "origami-débutant-to_60-2"
+        "origami-débutant-to_60-2",
+        "robot-origami-84130a702eeb57"
       ],
       "status": "complete"
     },
@@ -2237,7 +2240,8 @@
         "robot-astronomie-22715c004ff01f",
         "robot-astronomie-38a92d7c208b33",
         "robot-astronomie-0467127ec52e7a",
-        "robot-astronomie-e3745176684e09"
+        "robot-astronomie-e3745176684e09",
+        "robot-astronomie-c20a62bbd2755b"
       ],
       "status": "complete"
     },
@@ -2273,7 +2277,8 @@
         "robot-astronomie-33e9bc915ec065",
         "robot-astronomie-9638be8a2dcdf3",
         "robot-astronomie-2ac4314da287f4",
-        "robot-astronomie-a77699f880f4ee"
+        "robot-astronomie-a77699f880f4ee",
+        "robot-astronomie-c183c8eb1b8d37"
       ],
       "status": "complete"
     },
