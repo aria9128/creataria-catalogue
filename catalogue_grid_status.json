@@ -11,7 +11,7 @@
     "broderie": 14,
     "papier": 22,
     "bois": 36,
-    "dessin": 13,
+    "dessin": 14,
     "peinture": 22,
     "origami": 10,
     "scrapbooking": 10,
@@ -23,7 +23,7 @@
     "cuisine_creative": 15,
     "recyclage": 13,
     "jeux": 9,
-    "decoration": 37,
+    "decoration": 38,
     "textile": 12,
     "mosaique": 9,
     "photographie": 9,
@@ -730,7 +730,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "dessin-confirme-long-rue"
+        "dessin-confirme-long-rue",
+        "robot-dessin-15cbf30ca7731a"
       ],
       "status": "complete"
     },
@@ -1861,7 +1862,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "deco-confirme-court-geometrie"
+        "deco-confirme-court-geometrie",
+        "robot-decoration-d7eda43f3e2f4e"
       ],
       "status": "complete"
     },

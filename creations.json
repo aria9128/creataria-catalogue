@@ -24082,6 +24082,141 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-dessin-15cbf30ca7731a",
+      "family_id": "dessin",
+      "kind": "project",
+      "category": "dessin",
+      "title": "Illustration urbaine en perspective à deux points — variation : Les tutos d'Okoo-Koo - Tuto création : Dessiner sa famille de chats, à l",
+      "tags": [
+        "dessin",
+        "urbain",
+        "perspective",
+        "architecture",
+        "inspiration en ligne",
+        "les tutos d'okoo-koo - tuto création : dessiner sa famille de chats, à l"
+      ],
+      "minutes": 125,
+      "level": "Confirmé",
+      "time": "2 h 05",
+      "age": "Dès 15 ans",
+      "materials": [
+        "Papier à dessin : 1 feuille A3",
+        "Crayon HB : 1",
+        "Règle : 1",
+        "Gomme : 1",
+        "Crayon 2B : 1",
+        "Feutres fins : 2"
+      ],
+      "steps": [
+        "Tracer un cadre de 260 × 360 mm et une ligne d'horizon à environ 140 mm du haut.",
+        "Placer deux points de fuite espacés de 220 mm sur la ligne d'horizon.",
+        "Dessiner l'angle avant d'un bâtiment vertical au centre; relier ses coins supérieurs et inférieurs aux deux points de fuite.",
+        "Construire les façades, fenêtres et portes en gardant les verticales parallèles et les lignes horizontales dirigées vers le point correspondant.",
+        "Ajouter un trottoir, des lampadaires et deux silhouettes simples pour donner l'échelle.",
+        "Effacer les lignes de construction visibles, encrer les contours principaux et poser des ombres cohérentes avec une seule source de lumière.",
+        "Variation décorative facultative : reprendre le thème « Les tutos d'Okoo-Koo - Tuto création : Dessiner sa famille de chats, à l » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Placer les points de fuite assez loin l'un de l'autre pour éviter une déformation trop forte des bâtiments. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre 260 × 360 mm; horizon à 140 mm du haut; deux points de fuite espacés de 220 mm; bâtiment d'angle centré.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 260,
+          "height_mm": 360,
+          "label": "Cadre A3"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 90,
+          "y_mm": 100,
+          "width_mm": 80,
+          "height_mm": 120,
+          "label": "Volume initial du bâtiment — prolonger les arêtes vers les points de fuite"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Les tutos d'Okoo-Koo - Tuto création : Dessiner sa famille de chats, à la tv - Linternaute.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGRVbmctWTg5RHczdWtFM1NNRTVvN1pSQlBfTGhQQkFtTHpsdFoxbmxDdTFqdTFjTUNyaWs4WUFwUWZ1UlhXWUlkaUpQeV93eFBCZXhtM0FMdXVzU1NIdm5iMXNQZE8zVzJvWUZTTE5zUGY0akpvc0hRMmc0MnBhaU1yRlZTaEhaemJoN1pkcE5NSnhybVdWSm44Y1g4dmdoeXVOcG1rbjNhRkMtcTJCejhaR0RrNUNTd05QRFhUMDV2V2VhVGZsTk1R?oc=5",
+        "publisher": "Linternaute.com",
+        "published_at": "2026-12-24T21:34:41+00:00",
+        "discovered_at": "2026-12-25T12:18:55.690552+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-d7eda43f3e2f4e",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Mini-sculpture géométrique en carton — variation : coração",
+      "tags": [
+        "décoration",
+        "carton",
+        "géométrie",
+        "volume",
+        "inspiration en ligne",
+        "coração"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 12 ans",
+      "materials": [
+        "Carton fin : 1 feuille de 150 × 150 mm",
+        "Règle : 1",
+        "Crayon : 1",
+        "Colle : 2 ml",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer quatre carrés de 30 × 30 mm alignés sur une bande de 120 × 30 mm.",
+        "Ajouter une languette de collage de 8 × 30 mm au bout de la bande.",
+        "Découper le patron et marquer les plis entre les carrés.",
+        "Plier la bande en prisme carré et coller la languette sous le premier carré.",
+        "Découper deux carrés de 30 × 30 mm et les coller en haut et en bas pour fermer le volume.",
+        "Laisser sécher debout et vérifier que les arêtes sont alignées.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Marquer les plis avec le dos d'une cuillère avant de plier le carton. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Bande de 128 × 30 mm (4 panneaux de 30 mm + languette 8 mm); deux couvercles 30 × 30 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 128,
+          "height_mm": 30,
+          "label": "Bande — plis à 30, 60 et 90 mm; languette 8 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 40,
+          "width_mm": 30,
+          "height_mm": 30,
+          "label": "Couvercle — couper 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Artesanato transforma criatividade em presentes e decoração - TC Online",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1NsTGFVX1ViWHEzdFVaSDE5N01fc3Z1X0xtSFVqUWFvWnFYb0twem9WNDM0aTFxRk5hTnlia3RNenIyaUJIWkk5Tkp1TGh6NV9FUFhEYVh1ZDRCRlg0R0Joa2ZFRElZanZtU2dVbjc4VzFaYTRQUjVNWXEtM0ZhMGpSMGxIMzJtdlVqVg?oc=5",
+        "publisher": "TC Online",
+        "published_at": "2026-12-24T18:28:29+00:00",
+        "discovered_at": "2026-12-25T12:18:55.690854+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
