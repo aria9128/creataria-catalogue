@@ -5,14 +5,14 @@
   "cells_filled": 216,
   "minimum_creations_per_family": 5,
   "family_counts": {
-    "couture": 20,
+    "couture": 21,
     "crochet": 15,
-    "tricot": 16,
+    "tricot": 18,
     "broderie": 14,
     "papier": 22,
-    "bois": 36,
+    "bois": 37,
     "dessin": 14,
-    "peinture": 22,
+    "peinture": 23,
     "origami": 10,
     "scrapbooking": 10,
     "bijoux": 17,
@@ -23,7 +23,7 @@
     "cuisine_creative": 15,
     "recyclage": 13,
     "jeux": 9,
-    "decoration": 38,
+    "decoration": 39,
     "textile": 12,
     "mosaique": 9,
     "photographie": 9,
@@ -107,7 +107,8 @@
       "duration_id": "under_30",
       "duration_label": "moins de 30 min",
       "creation_ids": [
-        "couture-confirme-court-ourlet"
+        "couture-confirme-court-ourlet",
+        "robot-couture-ea9a1c943d4c1d"
       ],
       "status": "complete"
     },
@@ -287,7 +288,8 @@
       "duration_id": "over_60",
       "duration_label": "plus d'1 h",
       "creation_ids": [
-        "tricot-intermediaire-long-cardigan"
+        "tricot-intermediaire-long-cardigan",
+        "robot-tricot-337ace0f7866d0"
       ],
       "status": "complete"
     },
@@ -310,7 +312,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "tricot-confirme-moyen-bonnet-jacquard",
-        "robot-tricot-b8707a8643e7ef"
+        "robot-tricot-b8707a8643e7ef",
+        "robot-tricot-1e99879918ab4f"
       ],
       "status": "complete"
     },
@@ -574,7 +577,8 @@
         "robot-bois-0582f05e678ade",
         "robot-bois-e5e444306fe028",
         "robot-bois-f8b7bd442d3433",
-        "robot-bois-facb1a048f3e1c"
+        "robot-bois-facb1a048f3e1c",
+        "robot-bois-edd0ac479229b5"
       ],
       "status": "complete"
     },
@@ -743,7 +747,8 @@
       "creation_ids": [
         "peinture-débutant-under_30-1",
         "robot-peinture-0dbab1c5f394cb",
-        "robot-peinture-805ee038c9bfc7"
+        "robot-peinture-805ee038c9bfc7",
+        "robot-peinture-bfdb41f1d5731c"
       ],
       "status": "complete"
     },
@@ -1791,7 +1796,8 @@
         "robot-decoration-edf7685f6dc57b",
         "robot-decoration-3dc4c13317df8d",
         "robot-decoration-e0e558089fb280",
-        "robot-decoration-a8d1265b3368bb"
+        "robot-decoration-a8d1265b3368bb",
+        "robot-decoration-6667596d9b95fc"
       ],
       "status": "complete"
     },

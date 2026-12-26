@@ -24217,6 +24217,381 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-peinture-bfdb41f1d5731c",
+      "family_id": "peinture",
+      "kind": "project",
+      "category": "peinture",
+      "title": "Carte peinte en lavis — variation : Manzanares El Real celebra su IV Feria de Bellas Artes y Manualidades co — variation : 園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル — variation : 個性豊かな絵画や版画ずらり 八戸市小学校図画工作展始まる／市美術館 - デーリー東北",
+      "tags": [
+        "peinture",
+        "carte peinte en lavis",
+        "inspiration en ligne",
+        "manzanares el real celebra su iv feria de bellas artes y manualidades co",
+        "園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル",
+        "個性豊かな絵画や版画ずらり 八戸市小学校図画工作展始まる／市美術館 - デーリー東北"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 12 ans; adapter l’outil et la supervision à l’âge et aux consignes du matériel.",
+      "materials": [
+        "Papier aquarelle 150×100 mm",
+        "aquarelle 3 couleurs",
+        "pinceau rond 1",
+        "eau 1 godet"
+      ],
+      "steps": [
+        "Tracer une marge de 10 mm; humidifier la zone centrale; poser trois lavis en bandes de 25 mm; laisser les couleurs se joindre sans frotter; sécher à plat.",
+        "Mesurer et reporter le gabarit principal de 100 × 70 mm sur le support; vérifier les angles droits et les marges.",
+        "Réaliser d’abord un essai sur une chute ou une zone discrète, puis suivre la séquence de fabrication sans sauter le séchage ou l’assemblage.",
+        "Contrôler la symétrie et les dimensions finales à la règle; corriger les petits écarts avant la finition.",
+        "Nettoyer le poste, laisser sécher ou refroidir selon le matériau, puis vérifier que les éléments sont solidement fixés.",
+        "Variation décorative facultative : reprendre le thème « Manzanares El Real celebra su IV Feria de Bellas Artes y Manualidades co » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 園児の作品で日本巡り 奈良県橿原市「ともえ学園」 多彩な工作、絵画など展示 - 奈良新聞デジタル » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 個性豊かな絵画や版画ずらり 八戸市小学校図画工作展始まる／市美術館 - デーリー東北 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Faire un essai à blanc avant le collage, la couture ou la finition définitive; mesurer deux fois avant la coupe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Gabarit principal rectangulaire 100 × 70 mm, échelle 1:1; reporter les dimensions indiquées dans les étapes et ajouter les marges spécifiées par le projet.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 70,
+          "label": "Gabarit 1:1 100 × 70 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "個性豊かな絵画や版画ずらり 八戸市小学校図画工作展始まる／市美術館 - デーリー東北",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54MHA4ZGJFQzMzNzRIM0R6Q3hkRmtXY0pXVTdwYnItVV91c2U2VkJwX0FuVUYyZG9ldHN0SUlNOUQtUGVRaFViRTkzeVlBX0tka04zQVVmME1hOGZJUUMxVWMwWXg2YWs?oc=5",
+        "publisher": "デーリー東北",
+        "published_at": "2026-12-26T10:01:09+00:00",
+        "discovered_at": "2026-12-26T11:44:14.908954+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-6667596d9b95fc",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Étoile décorative suspendue en papier — variation : ツリー — variation : El mercadillo de Sevilla que ofrece este sábado artesanía, decoración y — variation : 伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露！丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」 - めざま",
+      "tags": [
+        "décoration",
+        "papier",
+        "étoile",
+        "suspension",
+        "inspiration en ligne",
+        "ツリー",
+        "el mercadillo de sevilla que ofrece este sábado artesanía, decoración y",
+        "伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露！丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」 - めざま"
+      ],
+      "minutes": 20,
+      "level": "Débutant",
+      "time": "20 min",
+      "age": "Dès 7 ans",
+      "materials": [
+        "Papier cartonné : 1 carré de 150 × 150 mm",
+        "Fil coton : 200 mm",
+        "Colle : 2 ml",
+        "Crayon : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une étoile à cinq branches de 120 mm de diamètre dans le carré.",
+        "Découper l'étoile en suivant le contour.",
+        "Marquer un pli léger entre chaque pointe et creux pour donner du volume.",
+        "Percer un trou de 3 mm dans une pointe à 8 mm du bord.",
+        "Passer le fil et nouer une boucle de suspension.",
+        "Ouvrir les plis avec douceur pour que l'étoile garde son volume.",
+        "Variation décorative facultative : reprendre le thème « ツリー » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El mercadillo de Sevilla que ofrece este sábado artesanía, decoración y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露！丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」 - めざま » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un papier assez épais pour que les branches ne retombent pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Carré papier 150 × 150 mm; étoile à cinq branches Ø 120 mm; trou Ø 3 mm à 8 mm d'une pointe.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 150,
+          "height_mm": 150,
+          "label": "Feuille support"
+        },
+        {
+          "type": "circle",
+          "x_mm": 15,
+          "y_mm": 15,
+          "diameter_mm": 120,
+          "label": "Diamètre maximal de l'étoile"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露！丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」 - めざましmedia",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zTzNWeEZsY3RiUUY4bEdPb1JZQ0gzZlE0UzZFSVNncXJieDBfZ3dsWHEyRURmNXJxS3ZtSGVpTk1TYk9MNFVPMm1UV01oNFJNa1ZR?oc=5",
+        "publisher": "めざましmedia",
+        "published_at": "2026-12-26T06:02:00+00:00",
+        "discovered_at": "2026-12-26T11:44:14.909562+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-tricot-337ace0f7866d0",
+      "family_id": "tricot",
+      "kind": "project",
+      "category": "tricot",
+      "title": "Gilet sans manches à panneaux — variation : 「ドパガキ」時代に、なぜ若者は編み物にハマるのか 手芸大手・藤久の関連売上が2倍以上に、「タイパ」とは真逆の趣味が大ブーム - AdverTim",
+      "tags": [
+        "tricot",
+        "gilet",
+        "vêtement",
+        "inspiration en ligne",
+        "「ドパガキ」時代に、なぜ若者は編み物にハマるのか 手芸大手・藤久の関連売上が2倍以上に、「タイパ」とは真逆の趣味が大ブーム - advertim"
+      ],
+      "minutes": 180,
+      "level": "Intermédiaire",
+      "time": "3 h (séances cumulées et finitions)",
+      "age": "Adulte",
+      "materials": [
+        "Fil DK : environ 700 m pour taille S indicative",
+        "Aiguilles 4 mm : 1 paire",
+        "Marqueurs : 4",
+        "Aiguille à laine : 1"
+      ],
+      "steps": [
+        "Tricoter un échantillon jersey de 100 × 100 mm; viser environ 20 mailles × 28 rangs.",
+        "Pour le dos, monter 84 mailles et tricoter droit jusqu'à 500 mm.",
+        "Pour chaque devant, monter 42 mailles; tricoter jusqu'à 400 mm.",
+        "À 400 mm, former l'encolure en diminuant progressivement 1 maille côté encolure tous les 2 rangs jusqu'à 80 mm de profondeur.",
+        "Assembler les épaules en laissant une ouverture de 220 mm pour l'encolure; coudre les côtés jusqu'à 180 mm sous l'épaule.",
+        "Relever les mailles autour des emmanchures et tricoter 4 rangs de côtes 1/1; faire de même autour de l'encolure et des devants.",
+        "Rentrer les fils et bloquer selon l'étiquette du fil.",
+        "Variation décorative facultative : reprendre le thème « 「ドパガキ」時代に、なぜ若者は編み物にハマるのか 手芸大手・藤久の関連売上が2倍以上に、「タイパ」とは真逆の趣味が大ブーム - AdverTim » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Les mesures sont une base taille S; utiliser l'échantillon et comparer à un vêtement pour ajuster largeur et hauteur. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Dos 420 × 500 mm; devants 2 × 210 × 500 mm; ouverture d'emmanchure 180 mm de profondeur; échantillon 20 mailles × 28 rangs/100 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 420,
+          "height_mm": 500,
+          "label": "Dos 420 × 500 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 440,
+          "y_mm": 0,
+          "width_mm": 210,
+          "height_mm": 500,
+          "label": "Devant ×2 210 × 500 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "「ドパガキ」時代に、なぜ若者は編み物にハマるのか 手芸大手・藤久の関連売上が2倍以上に、「タイパ」とは真逆の趣味が大ブーム - AdverTimes.（アドタイ） by 宣伝会議",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRzVPVTBkcE05ZUhfdDFaa0VWYzMwTm1yT1l5YWZHWUc5dWJYRUhDTWMybkNENDY2NjZjV0hNZzhBc2JxdkpXQkF3eUxsRk1VZzIzR0FQVDhTd25oUlpF?oc=5",
+        "publisher": "AdverTimes.（アドタイ） by 宣伝会議",
+        "published_at": "2026-12-26T04:35:14+00:00",
+        "discovered_at": "2026-12-26T11:44:14.909961+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-edd0ac479229b5",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Marque-page en placage de bois — variation : Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste — variation : 羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - Yahoo!ニュース — variation : christmas",
+      "tags": [
+        "bois",
+        "placage",
+        "marque-page",
+        "ponçage",
+        "inspiration en ligne",
+        "hors champs - mathieu mottier annonce la création du haras du bois geste",
+        "羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - yahoo!ニュース",
+        "christmas"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 12 ans; outils de coupe sous supervision",
+      "materials": [
+        "Placage bois souple : 150 × 30 × 0,6 mm",
+        "Papier abrasif grain 240 : 1 morceau",
+        "Huile de finition adaptée aux objets décoratifs : 2 ml",
+        "Chiffon : 1",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Tracer un rectangle de 140 × 25 mm sur le placage.",
+        "Découper avec des ciseaux robustes ou demander à un adulte d'utiliser un cutter sur tapis de coupe.",
+        "Poncer très légèrement les quatre bords dans le sens du fil.",
+        "Arrondir les deux coins d'une extrémité sur un rayon de 5 mm.",
+        "Appliquer une très fine couche de finition selon l'étiquette du produit et laisser sécher à plat.",
+        "Ne pas utiliser le marque-page avant séchage complet.",
+        "Variation décorative facultative : reprendre le thème « Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - Yahoo!ニュース » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « christmas » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le placage est fragile : soutenir toute la longueur pendant la coupe et ne pas le plier à contre-fil. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Rectangle 140 × 25 mm; coins d'extrémité arrondis R5 mm; épaisseur de placage 0,6 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 25,
+          "label": "Marque-page — 1 pièce"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "DIY Wooden Christmas reindeer - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakx2X3drdXdDSDc2Z0Q0Y0FGa0wtLW1qRm5zMVZmdXVZTFgzTFFPSjRMVVduUXUxY21oaUNoSUZ4SEw4QlMtQnBDUjJBVmZnMWlMaGhIR2tRS0p6Q29VZXZkYVdGLU1GblFCU3V4YlM2TnYxc0dINnR5MGdYdHJlWkRsc0ozdEtBenBF?oc=5",
+        "publisher": "Yahoo",
+        "published_at": "2026-12-25T20:30:00+00:00",
+        "discovered_at": "2026-12-26T11:44:14.910953+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-tricot-1e99879918ab4f",
+      "family_id": "tricot",
+      "kind": "project",
+      "category": "tricot",
+      "title": "Bonnet à motif jacquard en deux couleurs — variation : 寒い季節の手仕事…編み物・手芸をする人が多い「都道府県」TOP10【総務省調査】1位は「北海道」、女性だけなら「岩手県」 - Yahoo!ニュー",
+      "tags": [
+        "tricot",
+        "bonnet",
+        "jacquard",
+        "inspiration en ligne",
+        "寒い季節の手仕事…編み物・手芸をする人が多い「都道府県」top10【総務省調査】1位は「北海道」、女性だけなら「岩手県」 - yahoo!ニュー"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min, hors blocage",
+      "age": "Dès 16 ans",
+      "materials": [
+        "Fil DK couleur A : 80 m",
+        "Fil DK couleur B : 25 m",
+        "Aiguilles circulaires 4 mm : 40 cm ou jeu double pointe",
+        "Marqueurs : 4",
+        "Aiguille à laine : 1"
+      ],
+      "steps": [
+        "Monter 96 mailles et joindre en rond sans torsion.",
+        "Tricoter 20 mm de côtes 2/2.",
+        "Tricoter 60 mm en jersey circulaire en répétant un motif simple de 8 mailles sur 4 tours avec la couleur B; croiser les fils à l'arrière tous les 4 mailles.",
+        "Placer les marqueurs tous les 24 mailles pour repérer quatre diminutions.",
+        "Diminuer 8 mailles réparties tous les 2 tours jusqu'à 16 mailles restantes.",
+        "Couper le fil, le passer dans les 16 mailles et serrer.",
+        "Rentrer les fils sans tirer sur les flottés et bloquer à plat.",
+        "Variation décorative facultative : reprendre le thème « 寒い季節の手仕事…編み物・手芸をする人が多い「都道府県」TOP10【総務省調査】1位は「北海道」、女性だけなら「岩手県」 - Yahoo!ニュー » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Garder les fils flottés souples pour que le bonnet reste extensible; essayer régulièrement le tour de tête. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tour de tête fini indicatif 480 mm; hauteur totale 220 mm; 96 mailles au montage avec échantillon 20 mailles/100 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 480,
+          "height_mm": 220,
+          "label": "Enveloppe bonnet 480 × 220 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "寒い季節の手仕事…編み物・手芸をする人が多い「都道府県」TOP10【総務省調査】1位は「北海道」、女性だけなら「岩手県」 - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbTJkYmtuX25qby1aMnlGVnpkWGlGejI0U3Ayb3BIRmJDemx5aGdDeXptREV3RGhWNTRmWVRXUk9yMHVoa3VMempaSUVqV211VGlCRUdmZ09xNWpmbG03cnVHSE9jOG5hZmp0cjgyZW11YTdMZXdoWjlWRWo2akU?oc=5",
+        "publisher": "Yahoo!ニュース",
+        "published_at": "2026-12-25T19:43:33+00:00",
+        "discovered_at": "2026-12-26T11:44:14.911075+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-couture-ea9a1c943d4c1d",
+      "family_id": "couture",
+      "kind": "project",
+      "category": "couture",
+      "title": "Échantillon d'ourlet invisible — variation : Costura creativa, 'patchwork', cerámica, bricolaje... Una gran feria de",
+      "tags": [
+        "couture",
+        "ourlet",
+        "main",
+        "point invisible",
+        "inspiration en ligne",
+        "costura creativa, 'patchwork', cerámica, bricolaje... una gran feria de"
+      ],
+      "minutes": 20,
+      "level": "Confirmé",
+      "time": "20 min",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Tissu non extensible : 1 rectangle de 120 × 80 mm",
+        "Fil assorti : 40 cm",
+        "Aiguille fine : 1",
+        "Fer : 1"
+      ],
+      "steps": [
+        "Replier un bord de 20 mm vers l'envers, puis replier encore 20 mm; repasser nettement.",
+        "Nouer le fil et cacher le nœud dans le pli.",
+        "Prendre un seul fil du tissu extérieur exactement en face de la sortie de l'aiguille.",
+        "Glisser l'aiguille dans le pli sur 5 mm, puis ressortir près du point suivant.",
+        "Répéter avec des points espacés de 5 mm sans tirer le fil.",
+        "Arrêter le fil à l'intérieur du pli et vérifier que les points sont presque invisibles sur l'endroit.",
+        "Variation décorative facultative : reprendre le thème « Costura creativa, 'patchwork', cerámica, bricolaje... Una gran feria de » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un fil fin assorti et ne saisir qu'un fil du tissu extérieur pour éviter les marques visibles. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Échantillon 120 × 80 mm; repli double de 20 + 20 mm sur un bord de 120 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 80,
+          "label": "Échantillon — 1 pièce"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Costura creativa, 'patchwork', cerámica, bricolaje... Una gran feria de manualidades ofrece más de 1.000 talleres - Time Out",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQS13QW9CaTNCWGpQWEFLamY0Z1RLeXA4eVJZdkF3anBIS2RxY2NqdlhXcFl4MHFFbHdTamM2eHZzWHlCTzktOWczemRCb0RMVmJFWFFMMzlMSDBxaFZZZXJITVYxOWtVSjNOTWdva2Ywb21WUVZWOGFZeTVEajctSGE4SjAtLXQ1dXh3WUNnVEVIcXN2ZlpRRWlMMlFzekszb2p2dDhFTXlWNk5ieEJ6ZWpNWFU0TUVFNU5GTVpqOWUwcGo4ckJQaDU0dHloV3h5MlBZSFBYbGRNTWNweXpV?oc=5",
+        "publisher": "Time Out",
+        "published_at": "2026-10-14T07:00:00+00:00",
+        "discovered_at": "2026-12-26T11:44:14.919182+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
