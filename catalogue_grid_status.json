@@ -16,7 +16,7 @@
     "origami": 10,
     "scrapbooking": 10,
     "bijoux": 17,
-    "modelage": 16,
+    "modelage": 17,
     "macrame": 12,
     "resine": 9,
     "jardinage": 15,
@@ -1140,7 +1140,8 @@
       "duration_label": "30 min à 1 h",
       "creation_ids": [
         "modelage-debutant-moyen-petit-pot",
-        "robot-modelage-d9cb9fcd71cdd8"
+        "robot-modelage-d9cb9fcd71cdd8",
+        "robot-modelage-5dd3554e2410ad"
       ],
       "status": "complete"
     },

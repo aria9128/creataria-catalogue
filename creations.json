@@ -24592,6 +24592,72 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-modelage-5dd3554e2410ad",
+      "family_id": "modelage",
+      "kind": "project",
+      "category": "modelage",
+      "title": "Petit pot décoratif pincé — variation : Gallery of Celebrating Craft and Innovation in Clay Brick at the 2026 Br — variation : home",
+      "tags": [
+        "modelage",
+        "argile",
+        "pot",
+        "pincé",
+        "inspiration en ligne",
+        "gallery of celebrating craft and innovation in clay brick at the 2026 br",
+        "home"
+      ],
+      "minutes": 45,
+      "level": "Débutant",
+      "time": "45 min + séchage",
+      "age": "Dès 8 ans",
+      "materials": [
+        "Argile autodurcissante : 180 g",
+        "Eau : 1 petit bol",
+        "Outil à bout rond : 1",
+        "Planche de travail : 1"
+      ],
+      "steps": [
+        "Former une boule de 180 g puis creuser le centre avec le pouce en gardant un fond d'environ 8 mm.",
+        "Pincer progressivement la paroi entre le pouce et l'index en tournant le pot.",
+        "Garder une ouverture d'environ 55 mm et une hauteur de 45 mm.",
+        "Lisser l'intérieur et l'extérieur avec un outil arrondi légèrement humide.",
+        "Poser le pot sur la planche et égaliser le fond pour qu'il soit stable.",
+        "Laisser sécher lentement à l'air libre selon la notice; ne pas remplir d'eau.",
+        "Variation décorative facultative : reprendre le thème « Gallery of Celebrating Craft and Innovation in Clay Brick at the 2026 Br » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « home » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Tourner le pot d'un quart de tour après chaque pincement pour conserver une épaisseur régulière. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Pot décoratif fini environ Ø 65 mm en haut, Ø 50 mm à la base et 45 mm de haut; paroi 8 à 10 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 65,
+          "label": "Ouverture — vue de dessus Ø 65 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 75,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Base Ø 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "This Eid, decorate your home with these DIY polymer clay garlands - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWJSU3RveU9zRWdSYzdQcUQ2Wi1yZUN0UnpFQlJHSVhaNDBTYUktcnlsUkgtV2lid2xsOFplZHhSNzNnQVplQ0hVRkxJYkpEUzhDOTVXcldCUURRanY2bUloblRJaDZ2WFhLNC01WTBjOGlsSHFMbUtoTzJoakJjSVZjcFBPWHNScXhB?oc=5",
+        "publisher": "Yahoo",
+        "published_at": "2026-12-26T18:00:00+00:00",
+        "discovered_at": "2026-12-27T11:51:11.459006+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
