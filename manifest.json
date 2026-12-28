@@ -1,10 +1,10 @@
 {
   "module": "CREATARIA",
   "manifest_version": 1,
-  "catalog_version": "2026.12.27",
+  "catalog_version": "2026.12.28",
   "catalog_file": "creations.json",
   "catalog_sha256": "bcbb48736365b4000475f6cb456e14193fb37dbd12436f0f2d49f2ff537e4d46",
   "catalog_scope": "worldwide",
   "language": "fr",
-  "updated_at": "2026-12-27T11:51:11.525554+00:00"
+  "updated_at": "2026-12-28T14:26:27.413455+00:00"
 }
