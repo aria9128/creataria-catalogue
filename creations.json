@@ -24658,6 +24658,484 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-ac73480898c881",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Marque-page en placage de bois — variation : Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste — variation : 羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - Yahoo!ニュース — variation : Legé : Intérieur Bois Création placée en liquidation judiciaire - infos-",
+      "tags": [
+        "bois",
+        "placage",
+        "marque-page",
+        "ponçage",
+        "inspiration en ligne",
+        "hors champs - mathieu mottier annonce la création du haras du bois geste",
+        "羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - yahoo!ニュース",
+        "legé : intérieur bois création placée en liquidation judiciaire - infos-"
+      ],
+      "minutes": 25,
+      "level": "Intermédiaire",
+      "time": "25 min",
+      "age": "Dès 12 ans; outils de coupe sous supervision",
+      "materials": [
+        "Placage bois souple : 150 × 30 × 0,6 mm",
+        "Papier abrasif grain 240 : 1 morceau",
+        "Huile de finition adaptée aux objets décoratifs : 2 ml",
+        "Chiffon : 1",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Tracer un rectangle de 140 × 25 mm sur le placage.",
+        "Découper avec des ciseaux robustes ou demander à un adulte d'utiliser un cutter sur tapis de coupe.",
+        "Poncer très légèrement les quatre bords dans le sens du fil.",
+        "Arrondir les deux coins d'une extrémité sur un rayon de 5 mm.",
+        "Appliquer une très fine couche de finition selon l'étiquette du produit et laisser sécher à plat.",
+        "Ne pas utiliser le marque-page avant séchage complet.",
+        "Variation décorative facultative : reprendre le thème « Hors champs - Mathieu Mottier annonce la création du Haras du Bois Geste » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 羊の親子をかたどった木工品と布製の手芸品 施設の利用者が干支の置物手作り 青森・八戸市（青森放送） - Yahoo!ニュース » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Legé : Intérieur Bois Création placée en liquidation judiciaire - infos- » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Le placage est fragile : soutenir toute la longueur pendant la coupe et ne pas le plier à contre-fil. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Rectangle 140 × 25 mm; coins d'extrémité arrondis R5 mm; épaisseur de placage 0,6 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 25,
+          "label": "Marque-page — 1 pièce"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Legé : Intérieur Bois Création placée en liquidation judiciaire - infos-media-nantes.fr",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXE2V3pqZWxSSUZad1I3X1lyRmd4UmR2T1Uxd05ERnB0SVVCdEctbFBIN2luUGFZakZzR0g4WkpVZnkwS0p4QXhUb0NwWTdobG83MG9FQ20yUTBTdm5WRzZkcUpSYVJmWnFPSE9DejdHZkpCYkxYeHRPWHZTVWl4RVpjYXlnemZNaE5UbFZiMHZwTVFIUU9KQU5KcVM?oc=5",
+        "publisher": "infos-media-nantes.fr",
+        "published_at": "2026-12-29T11:51:55+00:00",
+        "discovered_at": "2026-12-29T13:37:02.430040+00:00",
+        "locale": "fr-FR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-couture-80f1d7900d122e",
+      "kind": "project",
+      "category": "couture",
+      "title": "Petit sachet cadeau doublé — variation : São João da Boa Vista oferece cursos de costura e artesanato - Jornal do",
+      "tags": [
+        "couture",
+        "tissu",
+        "cadeau",
+        "sachet",
+        "débutant",
+        "inspiration en ligne",
+        "são joão da boa vista oferece cursos de costura e artesanato - jornal do"
+      ],
+      "minutes": 60,
+      "level": "Intermédiaire",
+      "time": "1 h",
+      "age": "Dès 12 ans, avec supervision de la machine",
+      "materials": [
+        "Tissu extérieur : 2 rectangles de 14 × 18 cm",
+        "Tissu doublure : 2 rectangles de 14 × 18 cm",
+        "Ruban : 45 cm",
+        "Fil assorti : 2 m",
+        "Épingles : 6"
+      ],
+      "steps": [
+        "Placer les deux rectangles extérieurs endroit contre endroit; coudre les côtés et le fond à 1 cm du bord, en laissant le haut ouvert.",
+        "Répéter avec la doublure mais laisser une ouverture de 5 cm au milieu d'une couture latérale.",
+        "Placer la doublure dans le tissu extérieur, endroit contre endroit; aligner les coutures latérales.",
+        "Coudre tout le bord supérieur à 1 cm du bord.",
+        "Retourner l'ouvrage par l'ouverture de la doublure; refermer celle-ci avec un point invisible ou une couture près du bord.",
+        "Rentrer la doublure dans le sachet, repasser le bord supérieur et nouer le ruban autour du sachet.",
+        "Variation décorative facultative : reprendre le thème « São João da Boa Vista oferece cursos de costura e artesanato - Jornal do » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Repasser les marges de couture ouvertes avant d'assembler la doublure donne un résultat plus net. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "4 rectangles de 14 × 18 cm; marge de couture de 1 cm incluse. Sachet fini environ 12 × 16 cm.",
+      "photo": "",
+      "family_id": "couture",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 180,
+          "label": "Rectangle extérieur ×2 140 × 180 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 150,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 180,
+          "label": "Doublure ×2 140 × 180 mm"
+        }
+      ],
+      "source": {
+        "title": "São João da Boa Vista oferece cursos de costura e artesanato - Jornal do Parabrisa",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zd3E1NkhIemZ6Q24wSUtNSEFHT3ZlVkFMMWg4VnAzVzI5UmNFT1RieUhSTnZ0Mm9kcDB5dnV4NUp3V0oybVlTVUZmeldyS3VMMzhueVJUWFByazg?oc=5",
+        "publisher": "Jornal do Parabrisa",
+        "published_at": "2026-12-29T11:40:40+00:00",
+        "discovered_at": "2026-12-29T13:37:02.430185+00:00",
+        "locale": "pt-BR",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-2f7239ede1d1c8",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Mobile décoratif du Soleil et des planètes — variation : Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos — variation : El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de — variation : Feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer — variation : La ourensana Artesanía Barreiros gana el Premio Producto nacional por su — variation : Navidad en Ibiza: artesanía, gastronomía y música en el Mercado de Vara — variation : Mercado navideño en Madrid: artesanía y gastronomía - Guía del Ocio",
+      "tags": [
+        "astronomie",
+        "mobile",
+        "planètes",
+        "décoration",
+        "inspiration en ligne",
+        "guía por los mercados navideños de lugo: entre artesanía, moda, sorteos",
+        "el pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de",
+        "feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer",
+        "la ourensana artesanía barreiros gana el premio producto nacional por su",
+        "navidad en ibiza: artesanía, gastronomía y música en el mercado de vara",
+        "mercado navideño en madrid: artesanía y gastronomía - guía del ocio"
+      ],
+      "minutes": 85,
+      "level": "Débutant",
+      "time": "1 h 25",
+      "age": "Dès 9 ans; suspension au plafond par un adulte",
+      "materials": [
+        "Carton léger : 9 disques de 40 à 100 mm",
+        "Fil coton : 5 m",
+        "Baguettes : 2 de 300 mm",
+        "Peinture : 8 couleurs, 5 ml chacune",
+        "Perforatrice : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Découper neuf disques de tailles différentes pour représenter le Soleil et huit planètes; le modèle n'est pas à l'échelle.",
+        "Peindre les disques et écrire au dos le nom de chaque astre.",
+        "Percer un trou de 3 mm près du bord de chaque disque et nouer un fil de longueur différente.",
+        "Lier les deux baguettes en croix par leur centre.",
+        "Accrocher le Soleil et les planètes aux baguettes en répartissant le poids pour équilibrer le mobile.",
+        "Faire poser la suspension par un adulte et vérifier qu'aucun fil ne s'emmêle.",
+        "Variation décorative facultative : reprendre le thème « Guía por los mercados navideños de Lugo: entre artesanía, moda, sorteos » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « El pueblo de 126 habitantes con un mercadillo ideal para visitar el 5 de » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Feria de la artesanía del 5 al 7 de diciembre en este bonito pueblo: mer » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La ourensana Artesanía Barreiros gana el Premio Producto nacional por su » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Navidad en Ibiza: artesanía, gastronomía y música en el Mercado de Vara » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Mercado navideño en Madrid: artesanía y gastronomía - Guía del Ocio » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Les tailles et distances sont volontairement décoratives; ce mobile n'est pas une maquette à l'échelle. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "9 disques de Ø 40 à 100 mm; baguettes croisées de 300 mm; fils de 250 à 600 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 100,
+          "label": "Soleil — disque décoratif"
+        },
+        {
+          "type": "circle",
+          "x_mm": 110,
+          "y_mm": 0,
+          "diameter_mm": 60,
+          "label": "Planète — préparer 8 tailles variées"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 120,
+          "width_mm": 300,
+          "height_mm": 5,
+          "label": "Baguette — couper 2"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Mercado navideño en Madrid: artesanía y gastronomía - Guía del Ocio",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEVKdDg3QnJLTy14aEJMcXhNVEJNTmF4UEZ4Y19HOXFINWR6NzY4NTk1VndaSFFMeEpabXNsUVUyZ1NmLVJic1g3Ri11b084VjFERGV1a1c5UEIwSURrNkx6Wk1zY2Fvbm9WMTlNbzRmREpsaFJfenhvQkhYZ2ZURUVGS0pKd0k2?oc=5",
+        "publisher": "Guía del Ocio",
+        "published_at": "2026-12-29T10:48:49+00:00",
+        "discovered_at": "2026-12-29T13:37:02.430518+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-77be1530396be3",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Projecteur de constellation à LED — variation : Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y — variation : La Navideña despliega 37 casetas de artesanía y gastronomía en Plaza de",
+      "tags": [
+        "astronomie",
+        "constellation",
+        "projecteur",
+        "carton",
+        "inspiration en ligne",
+        "taboadela celebrará un mercadillo navideño con artesanía, gastronomía y",
+        "la navideña despliega 37 casetas de artesanía y gastronomía en plaza de"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min",
+      "age": "Dès 14 ans; LED basse tension uniquement",
+      "materials": [
+        "Tube carton : Ø 50 × 120 mm",
+        "Carton noir fin : 1 rectangle de 60 × 60 mm",
+        "Ruban adhésif opaque : 1 rouleau",
+        "LED à pile froide : 1",
+        "Poinçon émoussé : 1",
+        "Papier calque : 1 disque Ø 50 mm"
+      ],
+      "steps": [
+        "Tracer sur le carton noir un disque de 50 mm de diamètre et le découper.",
+        "Choisir un petit motif de constellation adapté au lieu et reporter ses points sur le disque.",
+        "Percer les points avec un poinçon émoussé en plaçant le carton sur un support protecteur.",
+        "Fixer le disque sur une extrémité du tube avec le ruban opaque.",
+        "Placer le papier calque à l'autre extrémité comme diffuseur et positionner la LED à pile derrière le tube.",
+        "Projeter sur un mur proche dans une pièce sombre; ne jamais diriger la lumière vers les yeux.",
+        "Variation décorative facultative : reprendre le thème « Taboadela celebrará un mercadillo navideño con artesanía, gastronomía y » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « La Navideña despliega 37 casetas de artesanía y gastronomía en Plaza de » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser une LED froide à pile; ne jamais employer de bougie, de laser ou de lampe qui chauffe. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Tube Ø 50 × 120 mm; disque masque Ø 50 mm; trous de constellation dans un diamètre utile de 40 mm.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 50,
+          "label": "Masque perforé Ø 50 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 60,
+          "y_mm": 0,
+          "width_mm": 120,
+          "height_mm": 50,
+          "label": "Tube — longueur 120 mm, diamètre 50 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "La Navideña despliega 37 casetas de artesanía y gastronomía en Plaza de España - Madrid es Noticia",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03T2tKZ2Q3bnU3eFo1Q0Y3cEZ5TWc1SGdBWV9EY0h2OGplbS0zcGhPS2Y0UnBpSkxqc2kwMUlMeVJ0Y2RBY24zMXYtWXZmTDlMYWl6LUZWeFp4allVSlRqRGRFNA?oc=5",
+        "publisher": "Madrid es Noticia",
+        "published_at": "2026-12-29T09:34:19+00:00",
+        "discovered_at": "2026-12-29T13:37:02.430930+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-couture-48f3f9d66a5405",
+      "kind": "project",
+      "category": "couture",
+      "title": "Petit sachet cadeau doublé — variation : Handmade Holiday Shopping at SewHampton - Hamptons.com — variation : The builder who set up a sewing group to help men's mental health - Yaho",
+      "tags": [
+        "couture",
+        "tissu",
+        "cadeau",
+        "sachet",
+        "débutant",
+        "inspiration en ligne",
+        "handmade holiday shopping at sewhampton - hamptons.com",
+        "the builder who set up a sewing group to help men's mental health - yaho"
+      ],
+      "minutes": 60,
+      "level": "Intermédiaire",
+      "time": "1 h",
+      "age": "Dès 12 ans, avec supervision de la machine",
+      "materials": [
+        "Tissu extérieur : 2 rectangles de 14 × 18 cm",
+        "Tissu doublure : 2 rectangles de 14 × 18 cm",
+        "Ruban : 45 cm",
+        "Fil assorti : 2 m",
+        "Épingles : 6"
+      ],
+      "steps": [
+        "Placer les deux rectangles extérieurs endroit contre endroit; coudre les côtés et le fond à 1 cm du bord, en laissant le haut ouvert.",
+        "Répéter avec la doublure mais laisser une ouverture de 5 cm au milieu d'une couture latérale.",
+        "Placer la doublure dans le tissu extérieur, endroit contre endroit; aligner les coutures latérales.",
+        "Coudre tout le bord supérieur à 1 cm du bord.",
+        "Retourner l'ouvrage par l'ouverture de la doublure; refermer celle-ci avec un point invisible ou une couture près du bord.",
+        "Rentrer la doublure dans le sachet, repasser le bord supérieur et nouer le ruban autour du sachet.",
+        "Variation décorative facultative : reprendre le thème « Handmade Holiday Shopping at SewHampton - Hamptons.com » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « The builder who set up a sewing group to help men's mental health - Yaho » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Repasser les marges de couture ouvertes avant d'assembler la doublure donne un résultat plus net. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "4 rectangles de 14 × 18 cm; marge de couture de 1 cm incluse. Sachet fini environ 12 × 16 cm.",
+      "photo": "",
+      "family_id": "couture",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 180,
+          "label": "Rectangle extérieur ×2 140 × 180 mm"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 150,
+          "y_mm": 0,
+          "width_mm": 140,
+          "height_mm": 180,
+          "label": "Doublure ×2 140 × 180 mm"
+        }
+      ],
+      "source": {
+        "title": "The builder who set up a sewing group to help men's mental health - Yahoo Lifestyle Canada",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lOVFhRXNPMTNrdGg5WWhBa0Zyb003YlpqbTByVnZVNkJRY2pFdXhJSmJUaUlNTU1yOWRoNkV6SGdLXzNTV0dvZ09FNDh2NFlleGhmNjFKYndDN2V1VF9aMUdiTC1NZkhSMUUzZ041aDhzdVZrQ1BoZE5Mbw?oc=5",
+        "publisher": "Yahoo Lifestyle Canada",
+        "published_at": "2026-12-29T07:31:00+00:00",
+        "discovered_at": "2026-12-29T13:37:02.431740+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-bois-9b259f802b16e7",
+      "family_id": "bois",
+      "kind": "project",
+      "category": "bois",
+      "title": "Sous-verre en bois à motif géométrique — variation : tree — variation : 飯田の木工職人が毎月末に開く「Nondel」 食とクラフトで交流 - 飯田経済新聞",
+      "tags": [
+        "bois",
+        "sous-verre",
+        "motif",
+        "finitions",
+        "inspiration en ligne",
+        "tree",
+        "飯田の木工職人が毎月末に開く「nondel」 食とクラフトで交流 - 飯田経済新聞"
+      ],
+      "minutes": 25,
+      "level": "Confirmé",
+      "time": "25 min + séchage",
+      "age": "Dès 14 ans",
+      "materials": [
+        "Disque de contreplaqué poncé : Ø 90 × 6 mm",
+        "Ruban de masquage : 300 mm",
+        "Peinture acrylique : 2 couleurs, 5 ml chacune",
+        "Vernis à l'eau : 3 ml",
+        "Papier abrasif fin : 1 morceau"
+      ],
+      "steps": [
+        "Vérifier que le disque est lisse et dépoussiéré.",
+        "Poser deux bandes de masquage en diagonale pour former quatre secteurs triangulaires.",
+        "Peindre deux secteurs opposés avec la première couleur et laisser sécher.",
+        "Retirer le ruban, le repositionner pour protéger les secteurs peints, puis appliquer la seconde couleur.",
+        "Après séchage complet, appliquer une fine couche de vernis à l'eau sur les deux faces et les chants.",
+        "Laisser durcir selon l'étiquette avant de poser une boisson; essuyer immédiatement les liquides.",
+        "Variation décorative facultative : reprendre le thème « tree » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « 飯田の木工職人が毎月末に開く「Nondel」 食とクラフトで交流 - 飯田経済新聞 » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Un sous-verre peint n'est pas conçu pour supporter une casserole chaude ni un trempage prolongé. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Disque Ø 90 mm, épaisseur 6 mm; diagonales reliant les quadrants; motif libre à quatre secteurs.",
+      "pattern_shapes": [
+        {
+          "type": "circle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "diameter_mm": 90,
+          "label": "Disque support Ø 90 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "飯田の木工職人が毎月末に開く「Nondel」 食とクラフトで交流 - 飯田経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RZVFPM3QwWm9vb2RxSHlVTV80XzVrMEh6ODhjV2VKYmh5Zm9scVpVYkl4WmpkV29xT0F5bURpODFGMXVpZTlZeDlQeTBzRzA?oc=5",
+        "publisher": "飯田経済新聞",
+        "published_at": "2026-12-29T05:08:42+00:00",
+        "discovered_at": "2026-12-29T13:37:02.432371+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-6e63831e08ecf2",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Chemin de table en carrés de tissu noués — variation : 伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露!丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」（めざましm",
+      "tags": [
+        "décoration",
+        "table",
+        "tissu",
+        "assemblage sans couture",
+        "inspiration en ligne",
+        "伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露!丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」（めざましm"
+      ],
+      "minutes": 50,
+      "level": "Intermédiaire",
+      "time": "50 min",
+      "age": "Dès 12 ans",
+      "materials": [
+        "Carrés de coton : 24 de 100 × 100 mm",
+        "Ruban coton : 2 bandes de 500 × 20 mm",
+        "Ciseaux cranteurs : 1 paire",
+        "Règle : 1"
+      ],
+      "steps": [
+        "Disposer les carrés en quatre rangées de six, en alternant les couleurs.",
+        "Nouer les côtés des carrés voisins avec des bandes de tissu de 80 × 12 mm découpées dans des chutes.",
+        "Faire des nœuds plats doubles et garder une tension identique.",
+        "Fixer les quatre rangées entre elles par des nœuds aux points de contact.",
+        "Ajouter les deux rubans de bordure en les nouant aux carrés extérieurs.",
+        "Égaliser les franges et vérifier que le chemin reste plat.",
+        "Variation décorative facultative : reprendre le thème « 伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露!丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」（めざましm » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser des tissus de même épaisseur afin que le chemin ne gondole pas. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "24 carrés de 100 × 100 mm; assemblage 4 × 6; attaches de 80 × 12 mm; format fini environ 600 × 400 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 100,
+          "height_mm": 100,
+          "label": "Carré tissu — répéter 24 en grille 4 × 6"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 110,
+          "y_mm": 0,
+          "width_mm": 80,
+          "height_mm": 12,
+          "label": "Bande d'attache — couper selon les jonctions"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "伊藤かずえ ハンドメイドした“意外なインテリア小物”を披露!丁寧な縫い目が際立つポップなフェルト作品に「凄くかわいい」「器用ですね」（めざましmedia） - Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5T1NDYUpHck0xVm9JMmQ1amR3S01TaEQwX3ZGU3dEbDJEcEtMamdJaGtzcTBVd1NUd01GLThBdHBHMHhGUEVqVnhrb21fNEkyZVpHTXFGY3J0V2JZTUIxYjZYOXd3NzRldkZTRHZYTG8tSHpnZk9aSm5EbWJUMmM?oc=5",
+        "publisher": "Yahoo!ニュース",
+        "published_at": "2026-12-26T06:02:15+00:00",
+        "discovered_at": "2026-12-29T13:37:02.438171+00:00",
+        "locale": "ja-JP",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
