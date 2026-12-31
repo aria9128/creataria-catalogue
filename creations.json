@@ -25605,6 +25605,85 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-astronomie-1c9372b3e3d228",
+      "family_id": "astronomie",
+      "kind": "project",
+      "category": "astronomie",
+      "title": "Maquette Terre-Lune pour visualiser les phases — variation : El municipio ideal para recorrer a pie sus 7 'Aldeas de Navidad' y su gr — variation : Artesanía, gastronomía y tradición en las ferias de Navidad de Balaguer — variation : Grupo Dinamia pone gastronomía, música y puestos de artesanía a la Navid",
+      "tags": [
+        "astronomie",
+        "Terre",
+        "Lune",
+        "maquette",
+        "inspiration en ligne",
+        "el municipio ideal para recorrer a pie sus 7 'aldeas de navidad' y su gr",
+        "artesanía, gastronomía y tradición en las ferias de navidad de balaguer",
+        "grupo dinamia pone gastronomía, música y puestos de artesanía a la navid"
+      ],
+      "minutes": 95,
+      "level": "Intermédiaire",
+      "time": "1 h 35",
+      "age": "Dès 12 ans; LED basse tension",
+      "materials": [
+        "Carton base : 300 × 200 mm",
+        "Boule légère de 30 mm : 1",
+        "Boule de 100 mm : 1",
+        "Tige bois : 250 mm",
+        "Lampe LED froide : 1",
+        "Peinture : 3 couleurs",
+        "Pâte adhésive : 1 morceau"
+      ],
+      "steps": [
+        "Fixer la boule de 100 mm sur la base pour représenter la Terre et la boule de 30 mm sur la tige comme Lune.",
+        "Placer une LED froide à environ 250 mm de la Terre pour représenter le Soleil; ne pas utiliser de flamme.",
+        "Dans une pièce assombrie, tenir la maquette de Lune à hauteur de la Terre et la déplacer autour d'elle.",
+        "Observer la partie éclairée depuis la position de la Terre à huit positions de la Lune.",
+        "Dessiner sur la base les huit apparences observées et leur position orbitale.",
+        "Écrire que la maquette n'est pas à l'échelle des diamètres ni des distances.",
+        "Variation décorative facultative : reprendre le thème « El municipio ideal para recorrer a pie sus 7 'Aldeas de Navidad' y su gr » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Artesanía, gastronomía y tradición en las ferias de Navidad de Balaguer » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Grupo Dinamia pone gastronomía, música y puestos de artesanía a la Navid » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "La phase vient de la portion éclairée visible depuis la Terre; ne pas confondre avec l'ombre de la Terre. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Base 300 × 200 mm; Terre Ø 100 mm; Lune Ø 30 mm; tige 250 mm; distance de démonstration 250 mm, non à l'échelle réelle.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 300,
+          "height_mm": 200,
+          "label": "Base de démonstration"
+        },
+        {
+          "type": "circle",
+          "x_mm": 100,
+          "y_mm": 50,
+          "diameter_mm": 100,
+          "label": "Terre — maquette Ø 100 mm"
+        },
+        {
+          "type": "circle",
+          "x_mm": 230,
+          "y_mm": 85,
+          "diameter_mm": 30,
+          "label": "Lune — maquette Ø 30 mm"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Grupo Dinamia pone gastronomía, música y puestos de artesanía a la Navidad en el puerto de Cartagena - Las Gastrocrónicas",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjNLdWltTTdBNTVYLTVzcVZjVzNHS3QwTXJyNmI5RVdSZDFWa1ZwRFk4Z2JLem1BRG5KbnlqZjJoaWtNaDJ1VU1CWmJSQ1VJdGJscUh4OUV5Z2NGTG8wQkItXzg4ZXVOenpJUDJZcDUwSVNWS3RIYXVhVFlsaXlFLVJiY096dDM5RDRSQUhqOVN3UXpPRkNxTGlCWE5wb09ZTFpfLWJOQTI4UU5hRldOU0NOaTg1ZUhCV3p5WF9MQmtnTXdESEN1UkhR?oc=5",
+        "publisher": "Las Gastrocrónicas",
+        "published_at": "2026-12-30T23:00:00+00:00",
+        "discovered_at": "2026-12-31T13:12:11.926886+00:00",
+        "locale": "es-ES",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }

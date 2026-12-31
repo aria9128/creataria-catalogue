@@ -27,7 +27,7 @@
     "textile": 12,
     "mosaique": 9,
     "photographie": 9,
-    "astronomie": 54,
+    "astronomie": 55,
     "echecs": 9
   },
   "cells": [
@@ -2263,7 +2263,8 @@
         "robot-astronomie-38a92d7c208b33",
         "robot-astronomie-0467127ec52e7a",
         "robot-astronomie-e3745176684e09",
-        "robot-astronomie-c20a62bbd2755b"
+        "robot-astronomie-c20a62bbd2755b",
+        "robot-astronomie-1c9372b3e3d228"
       ],
       "status": "complete"
     },
