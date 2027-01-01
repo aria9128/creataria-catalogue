@@ -10,12 +10,12 @@
     "tricot": 18,
     "broderie": 14,
     "papier": 22,
-    "bois": 41,
+    "bois": 43,
     "dessin": 15,
     "peinture": 23,
     "origami": 11,
     "scrapbooking": 10,
-    "bijoux": 18,
+    "bijoux": 19,
     "modelage": 17,
     "macrame": 12,
     "resine": 9,
@@ -24,7 +24,7 @@
     "recyclage": 13,
     "jeux": 9,
     "decoration": 41,
-    "textile": 12,
+    "textile": 13,
     "mosaique": 9,
     "photographie": 9,
     "astronomie": 55,
@@ -543,7 +543,8 @@
         "robot-bois-39723c78d1dea4",
         "robot-bois-30bf735938fd50",
         "robot-bois-9e2081eb4e8487",
-        "robot-bois-dbcd982a5db8bb"
+        "robot-bois-dbcd982a5db8bb",
+        "robot-bois-845a2431634665"
       ],
       "status": "complete"
     },
@@ -646,7 +647,8 @@
         "robot-bois-39b64ce4224aba",
         "robot-bois-aa54d80edb91f4",
         "robot-bois-4384f01a475724",
-        "robot-bois-1840bc6a993845"
+        "robot-bois-1840bc6a993845",
+        "robot-bois-6667398bcbeea8"
       ],
       "status": "complete"
     },
@@ -1074,7 +1076,8 @@
         "bijoux-intermediaire-court-bague-fil-memoire",
         "robot-bijoux-367480f17d21e0",
         "robot-bijoux-9563dad3bcb423",
-        "robot-bijoux-3463bb1f73f3e5"
+        "robot-bijoux-3463bb1f73f3e5",
+        "robot-bijoux-c8df0aec0cdc64"
       ],
       "status": "complete"
     },
@@ -1990,7 +1993,8 @@
       "duration_id": "to_60",
       "duration_label": "30 min à 1 h",
       "creation_ids": [
-        "textile-confirmé-to_60-8"
+        "textile-confirmé-to_60-8",
+        "robot-textile-0ef8cf0dec78c1"
       ],
       "status": "complete"
     },
