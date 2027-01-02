@@ -25961,6 +25961,86 @@
         "method": "Google News RSS; titre, lien et éditeur seulement"
       },
       "generated_by": "CREATARIA catalog robot"
+    },
+    {
+      "id": "robot-decoration-833a823ba5d7c4",
+      "family_id": "decoration",
+      "kind": "project",
+      "category": "decoration",
+      "title": "Cadre de miroir décoré de motifs répétitifs — variation : coração — variation : Barx da la bienvenida a la Navidad con un mercado de artesanía, gastrono — variation : home",
+      "tags": [
+        "décoration",
+        "miroir",
+        "cadre",
+        "motif",
+        "inspiration en ligne",
+        "coração",
+        "barx da la bienvenida a la navidad con un mercado de artesanía, gastrono",
+        "home"
+      ],
+      "minutes": 55,
+      "level": "Confirmé",
+      "time": "55 min + séchage",
+      "age": "Dès 14 ans; miroir incassable recommandé",
+      "materials": [
+        "Miroir acrylique : 100 × 150 mm",
+        "Carton rigide : 180 × 230 mm",
+        "Papier décoratif : 2 feuilles A5",
+        "Colle adaptée : 5 ml",
+        "Règle : 1",
+        "Ciseaux : 1 paire"
+      ],
+      "steps": [
+        "Tracer une ouverture de 100 × 150 mm au centre du carton, avec une marge de cadre de 40 mm.",
+        "Découper l'ouverture en arrondissant légèrement les angles.",
+        "Découper des motifs répétés dans le papier décoratif et les coller sur la face du cadre.",
+        "Fixer le miroir acrylique au dos avec une colle compatible, en laissant le film protecteur jusqu'au séchage.",
+        "Coller au dos une bande de carton de 20 × 150 mm comme pied chevalet, en laissant une charnière souple de 10 mm.",
+        "Retirer le film protecteur et vérifier la stabilité du cadre sur une table.",
+        "Variation décorative facultative : reprendre le thème « coração » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « Barx da la bienvenida a la Navidad con un mercado de artesanía, gastrono » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche.",
+        "Variation décorative facultative : reprendre le thème « home » uniquement dans les couleurs ou le motif de surface; conserver les matériaux, les mesures et les consignes de sécurité de cette fiche."
+      ],
+      "tip": "Utiliser un miroir acrylique léger et une colle explicitement compatible avec ce matériau. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA. Variation générée automatiquement à partir d'une idée repérée en ligne. Le lien est une piste d'inspiration, pas une source d'étapes ou de photo; les dimensions, quantités et consignes de cette fiche restent celles du patron CREATARIA.",
+      "pattern": "Cadre extérieur 180 × 230 mm; ouverture intérieure centrée 100 × 150 mm; marge 40 mm; pied 20 × 150 mm.",
+      "pattern_shapes": [
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 0,
+          "width_mm": 180,
+          "height_mm": 230,
+          "label": "Contour extérieur du cadre"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 40,
+          "y_mm": 40,
+          "width_mm": 100,
+          "height_mm": 150,
+          "label": "Ouverture miroir"
+        },
+        {
+          "type": "rectangle",
+          "x_mm": 0,
+          "y_mm": 240,
+          "width_mm": 20,
+          "height_mm": 150,
+          "label": "Pied chevalet"
+        }
+      ],
+      "photo": "",
+      "schematic": "",
+      "source": {
+        "title": "Thrift Store Decor DIY: Turn that Old Guitar into Home decor guitar - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0NYbmpHNVVyZ1pBMF93WEJKYmZvdWhKY3hTeHNBR3hrVUpYZlRWTEpocmFJWmE2YkxuRzI2Q3BzS0EwYWxCbkNCLXFVMGt0YVpfd09QckJ1SU15Q2RzZzY3ZjBaVDRmZ21FSEZsVzF4SEE5RHlGdTRyeXlZNUswd283bnpBekNv?oc=5",
+        "publisher": "Yahoo",
+        "published_at": "2027-01-01T18:00:00+00:00",
+        "discovered_at": "2027-01-02T12:19:49.060990+00:00",
+        "locale": "en-US",
+        "method": "Google News RSS; titre, lien et éditeur seulement"
+      },
+      "generated_by": "CREATARIA catalog robot"
     }
   ]
 }
